@@ -1,0 +1,31 @@
+name: Suggest a deal or report a change
+description: Share a seasonal offer, corrected price or expired coupon.
+body:
+  - type: dropdown
+    id: action
+    attributes:
+      label: What changed?
+      options:
+        - New offer
+        - Price or terms changed
+        - Expired or unavailable
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public offer URL
+      description: Link directly to the seller or its announcement.
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Offer or correction
+      description: Include product, region, price due, renewal, coupon and deadline where applicable.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your relationship to the seller, if any
