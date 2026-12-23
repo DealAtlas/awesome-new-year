@@ -239,11 +239,6 @@ brand('rackvector','RackVector','RackVector Starter VPS|RackVector Year-End VPS|
   'Compare four Linux VPS plans, bonus months and the first annual invoice on six dedicated GPUs. RackVector is affiliated with DealAtlas.',
   '', '', '', '', 'amd')
 
-  'During the promotion, select the licence for your device count and enter `NY50`. Confirm the discount and tax before payment.',
-  'How long can I try Pro?',
-  'The trial ends after seven days or five closed-lid runs of at least ten minutes each, whichever comes first.',
-  'No subscription. The first 1,000 founding customers get lifetime updates. Later purchases include 12 months of updates.', 'synium')
-
 brand('massed-compute','Massed Compute','Massed Compute RTX PRO 6000',
   'Rent a four or eight GPU instance with 384 GB or 768 GB of aggregate GPU memory.',
   'Select 4× or 8× RTX PRO 6000 Blackwell and apply `RTXP6K-YE26` before creating the instance. Existing deployments and smaller configurations are excluded.',
