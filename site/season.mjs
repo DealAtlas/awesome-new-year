@@ -28,7 +28,7 @@ export function rotate(markdown, now) {
       const fields = line.split('|')
       const label = fields.at(-3).trim().split(' to ').at(-1)
       if (name !== 'Expired offers' && boundary(label) > now) {
-        if (name !== 'Upcoming') return true
+        if (name !== 'Upcoming' || line.includes('https://rackvector.com/awesome-ny')) return true
         const opening = fields[3].trim().split(' to ')[0]
         if (boundary(opening, true) > now) return true
         fields.splice(3, 1, ' Direct web checkout ', ' ' + label + ' ')
@@ -42,7 +42,7 @@ export function rotate(markdown, now) {
     if (!active.length) return ''
     if (name !== 'Upcoming') {
       count += active.length
-      headings.push(`[${name} (${active.length})](#${name.toLowerCase().replaceAll(' ', '-')})`)
+      headings.push(`[${name} (${active.length})](#${name.toLowerCase().replaceAll('&', '').replaceAll(' ', '-')})`)
     }
     return lines.filter(line => !rows.includes(line) || active.includes(line)).join('\n')
   })
@@ -57,7 +57,7 @@ export function rotate(markdown, now) {
     sections.push('Expired offers\n\n| Product | Previous offer | Terms | Ended | Source check |\n| --- | --- | --- | --- | --- |\n' + expired.join('\n') + '\n')
     if (!intro.includes('(#expired-offers)')) intro = intro.replace('[GPU credits]', '[Archive](#expired-offers) · [GPU credits]')
   }
-  if (!sections.some(s => s.startsWith('Upcoming\n'))) intro = intro.replace('[January launches](#upcoming) · ', '')
+  if (!sections.some(s => s.startsWith('Upcoming\n'))) intro = intro.replace('[Upcoming deals](#upcoming) · ', '')
   intro = intro.replace(/\d+ seasonal deals/, count + ' seasonal deals')
     .replace(/### Browse by category\n\n.*\n/, '### Browse by category\n\n' + (headings.join(' · ') || 'The seasonal sale has closed. Browse the archive below.') + '\n')
   if (expired.length) intro = intro.replace(/### Three ways[\s\S]*?(?=\*\*2027 edition)/, '')

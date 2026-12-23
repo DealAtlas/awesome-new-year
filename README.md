@@ -2,13 +2,24 @@
 
 Compare New Year software deals, AI tools and hosting offers for 2027. Check the upfront price, renewal terms and deadline before you pay.
 
-**51 seasonal deals** · [January launches](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+**51 seasonal deals** · [Upcoming deals](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 **[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
 
+<!-- featured -->
+### Featured Exclusive Deals
+
+| RackVector × DealAtlas | What you pay | Code | Availability |
+| --- | --- | --- | --- |
+| **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time |
+| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$999 for the first year** on RTX 4090 · $500 off | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
+
+[Compare 4 VPS plans and 6 GPUs](deals/rackvector/) · RackVector is affiliated with DealAtlas.
+<!-- /featured -->
+
 ### Browse by category
 
-[AI and automation (5)](#ai-and-automation) · [Developer tools (10)](#developer-tools) · [Hosting and domains (11)](#hosting-and-domains) · [Design and video (5)](#design-and-video) · [Audio and music (9)](#audio-and-music) · [Business and productivity (8)](#business-and-productivity) · [Learning (3)](#learning)
+[AI and automation (5)](#ai-and-automation) · [Developer tools (10)](#developer-tools) · [Hosting and domains (10)](#hosting-and-domains) · [GPU & AI Infrastructure (1)](#gpu--ai-infrastructure) · [Design and video (5)](#design-and-video) · [Audio and music (9)](#audio-and-music) · [Business and productivity (8)](#business-and-productivity) · [Learning (3)](#learning)
 
 ### Compare the real cost
 
@@ -18,11 +29,11 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 
 | If you want to… | Compare these prices | Claim by |
 | --- | --- | --- |
-| [Launch a side project](#hosting-and-domains) | A Namecheap `.dev` plus RackVector Pro 2 GB costs **$48.98 upfront** for a year of registration and 18 months of hosting with the bonus. The domain renews first. | Dec 30 for the VPS, Dec 31 for the domain |
+| [Launch a side project](#hosting-and-domains) | With the announced `AWESOME-NY` offer, a Namecheap `.dev` ($10.98) and 18 months of Starter ($30.40) would cost **$41.38 upfront**. Check VPS availability before buying the domain. | Dec 31 for the domain, Jan 10 for the VPS |
 | [Build a pitch deck](#design-and-video) | PaneFlow Solo costs **$24 a year or $48 for lifetime access**. Two annual payments equal the lifetime price. | Jan 8 |
 | [Manage a team of five](#business-and-productivity) | Five annual t0ggles seats cost **$150 for year one**. Budget $300 for year two at the listed rate. | Jan 8 |
 
-**2027 edition.** DealAtlas links each offer to its source. “Listed” means we reviewed the published terms. Only “Checkout checked” means someone confirmed the discounted total at checkout. Prices use USD unless marked otherwise and may vary with local taxes. December dates are in 2026 and January dates are in 2027. The list includes an offer from RackVector, which is affiliated with this project.
+**2027 edition.** DealAtlas links each offer to its source. “Listed” means we reviewed the published terms. Only “Checkout checked” means someone confirmed the discounted total at checkout. Prices use USD unless marked otherwise and may vary with local taxes. December dates are in 2026 and January dates are in 2027. RackVector is affiliated with DealAtlas.
 
 ## AI and automation
 
@@ -57,19 +68,26 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [RackVector Linux VPS Pro](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe (project affiliate) | **Pay for 36 months, get 54.** 2 GB for **$67 upfront** ($1.24/mo effective) or 4 GB for **$100 upfront** ($1.85/mo effective). | 50% extra time on 1–3 year terms. 2 GB starts at $38 for 18 months. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
+| [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe (project affiliate) | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [Namecheap](https://www.namecheap.com/promos/coupons/) · domain registration and transfers | **$10.98 for year one** on a new `.dev` or `.app`, including the ICANN fee | `WRAPDOM`. Premium and aftermarket names are excluded. See the [regular renewal rates](https://www.namecheap.com/Domains/). | Dec 31 | Listed Dec 23, 2026 |
 | [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) · VPS | **$1 first month**, then $11.99/mo | New customers on monthly billing. One service per customer. | Dec 31 | Listed Dec 23, 2026 |
 | [QloudHost dedicated servers](https://qloudhost.com/holiday-hosting-sale) · bare metal | **10% off** the first term | `HOLIDAY26`. Monthly through annual billing where offered. Regular-price renewal. | Jan 3 · Amsterdam time | Listed Dec 23, 2026 |
 | [QloudHost VPS](https://qloudhost.com/holiday-hosting-sale) · annual or two-year VPS | **10% off** the first term, plus two bonus months on the two-year plan | `CHEERS10`. Renews at the regular price for the billing cycle. | Jan 3 · Amsterdam time | Listed Dec 23, 2026 |
 | [Ottomatic Pro](https://www.proof.sh/blog/proof-holiday-sale-2026) · hosted FileMaker servers | **20% off** the first year | Request a new Pro server by the deadline. Eligible new add-ons are included. | Jan 5 | Listed Dec 23, 2026 |
 | [OwnWebServers](https://ownwebservers.com/vps-new-year-offer) · Linux and Windows VPS | **50% off** the first month. Linux VPS-II is $4.50, then $9/mo. | `VPS50` for Linux or `WIN50` for Windows. The entry VPS-I plan is excluded. | Jan 7 · 11:59 p.m. ET | Listed Dec 23, 2026 |
-| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental (project affiliate) | **$999 first year** on RTX 4090, down from $1,499 | `AWESOME-GPU` takes $500 off the first invoice of a yearly GPU order on six models, entered at checkout. First year only; renews at the standard yearly price. | Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [Adapt Cloud](https://adapt.cloud/) · VPS and VDS | **27% off** the initial billing term on new orders | Activate `NEWYEAR27` in the dashboard before checkout. See the [billing terms](https://www.vpsbenchmarks.com/vps_coupons). | Jan 10 · UTC | Listed Dec 23, 2026 |
 | [ALTN Hosting](https://www.altnhosting.com/hosting-deals/) · Linux VPS and dedicated servers | **10% off** the first monthly or annual term | Follow the offer page's checkout link. Regular-price renewal. Listed prices exclude GST. | Jan 10 · India time | Listed Dec 23, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
 [Back to categories](#browse-by-category)
+
+## GPU & AI Infrastructure
+
+| Product | Deal | Terms and redemption | Ends | Source check |
+| --- | --- | --- | --- | --- |
+| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental (project affiliate) | **$999 first year** on RTX 4090, down from $1,499 | `AWESOME-GPU` takes $500 off the first invoice of a yearly GPU order on six models, entered at checkout. First year only. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout |
+
+[Compare all six GPUs](deals/rackvector/#dedicated-gpus) · [AMD developer credits](#ongoing-cloud-credits) · [Back to categories](#browse-by-category)
 
 ## Design and video
 
@@ -128,6 +146,7 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
+| [RackVector Starter VPS](https://rackvector.com/awesome-ny) · AMD EPYC Milan (project affiliate) | **$0.99/mo effective** · $53.60 upfront for 54 months. 2 GB RAM, 20 GB NVMe at eligible locations. `AWESOME-NY` · Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time | Dec 24 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
 
 ## Ongoing cloud credits

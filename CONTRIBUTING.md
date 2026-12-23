@@ -48,3 +48,7 @@ Issues and pull requests are public. Remove personal information, order numbers,
 ## How we compare prices
 
 Count all required payments before month 13 when comparing the first year. For longer prepaid plans, show the full invoice alongside the monthly equivalent. Divide by the total confirmed service months, including bonuses. State any steps needed to claim those months. Never infer a renewal rate from the initial discount.
+
+## Featured campaigns
+
+The featured panel links to the same offers as the directory and does not increase the seasonal count. Disclose the project relationship next to featured offers. Maintain the RackVector summary in `site/rackvector.mjs` and the full comparison in `deals/rackvector/README.md`. The publishing workflow checks the vendor page during the sale. It treats a missing Starter checkout link or changed price as unconfirmed. Run `node --test site/season.test.mjs` before publishing.

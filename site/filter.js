@@ -28,6 +28,8 @@ function qualifies(row, now) {
 function filter() {
   const now = Date.now()
   const query = search.value.trim().toLowerCase()
+  const featured = document.querySelector(".exclusive")
+  if (featured) featured.hidden = !!(query || category.value || when.value || now >= Number(featured.dataset.end))
   let total = 0
   for (const section of sections) {
     const matches = !category.value || category.value === section.dataset.category
