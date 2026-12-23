@@ -14,10 +14,7 @@ export function boundary(label, opening = false) {
 
 export function rotate(markdown, now) {
   const [first, ...parts] = markdown.split(/^## /m)
-  let intro = first
-  let count = 0
   const expired = []
-  const headings = []
   const launched = []
   const sections = parts.map(part => {
     const name = part.split('\n')[0]
@@ -40,10 +37,6 @@ export function rotate(markdown, now) {
       return false
     })
     if (!active.length) return ''
-    if (name !== 'Upcoming') {
-      count += active.length
-      headings.push(`[${name} (${active.length})](#${name.toLowerCase().replaceAll('&', '').replaceAll(' ', '-')})`)
-    }
     return lines.filter(line => !rows.includes(line) || active.includes(line)).join('\n')
   })
   if (launched.length) {
@@ -55,11 +48,6 @@ export function rotate(markdown, now) {
   }
   if (expired.length) {
     sections.push('Expired offers\n\n| Product | Previous offer | Terms | Ended | Source check |\n| --- | --- | --- | --- | --- |\n' + expired.join('\n') + '\n')
-    if (!intro.includes('(#expired-offers)')) intro = intro.replace('[GPU credits]', '[Archive](#expired-offers) · [GPU credits]')
   }
-  if (!sections.some(s => s.startsWith('Upcoming\n'))) intro = intro.replace('[Upcoming deals](#upcoming) · ', '')
-  intro = intro.replace(/\d+ seasonal deals/, count + ' seasonal deals')
-    .replace(/### Browse by category\n\n.*\n/, '### Browse by category\n\n' + (headings.join(' · ') || 'The seasonal sale has closed. Browse the archive below.') + '\n')
-  if (expired.length) intro = intro.replace(/### Three ways[\s\S]*?(?=\*\*2027 edition)/, '')
-  return intro + sections.filter(Boolean).map(section => '## ' + section).join('')
+  return first + sections.filter(Boolean).map(section => '## ' + section).join('')
 }

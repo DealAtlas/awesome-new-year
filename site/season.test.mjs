@@ -40,8 +40,8 @@ test('preview, launch, stock changes and expiration keep campaign rows separate'
     assert.equal(render(source), source)
     const active = source.split('## Expired offers')[0]
     assert.equal(active.match(/^\| \[RackVector Starter VPS\]/gm)?.length || 0, ['closed','ended'].includes(state) ? 0 : 1)
-    assert.equal(active.includes('Featured Exclusive Deals'), state !== 'ended')
-    assert.equal(active.includes('GPU & AI Infrastructure'), state !== 'ended')
+    assert.equal(active.includes('DealAtlas exclusives'), state !== 'ended')
+    assert.equal(active.includes('\n## GPU & AI Infrastructure\n'), state !== 'ended')
     assert.equal(active.split('## Hosting and domains\n')[1]?.split('\n## ')[0].includes('RackVector Starter VPS') || false, state === 'open')
   }
   assert.match(updateDetails('> **AWESOME-NY** · Preview','ended'), /Offer ended/)
@@ -68,4 +68,29 @@ test('each published product has one guide, including scheduled and archived off
       assert.equal(entries.find(e => e.slug === 'namecheap').statuses, 'Archived')
     }
   }
+})
+
+import { overview, feeds, readmeTop } from './overview.mjs'
+
+test('time windows exclude previews, credits and deals outside the exact cutoffs', () => {
+  const now = Date.parse('2026-12-25T00:00:00Z')
+  const hour = 3600000
+  const offer = { name:'A & B', id:'ab', price:'$1', terms:'Use <code>', checked:'Listed', status:'seasonal',
+    category:'Hosting and domains', categoryId:'hosting-and-domains', brand:'a', added:now-1, end:now+72*hour }
+  const data = [offer, {...offer, name:'older', added:now-168*hour,end:offer.end+1},
+    {...offer,status:'upcoming'}, {...offer,status:'ongoing',end:0}]
+  const view = overview(data, now)
+  assert.deepEqual(view.recent, [offer])
+  assert.deepEqual(view.closing, [offer])
+  const {rss,json} = feeds(data,view,'https://example.org/')
+  assert.equal(JSON.parse(json).offers.length,4)
+  assert.equal(rss.match(/<item>/g).length,2)
+  assert.ok(rss.includes('A &amp; B') && rss.includes('&lt;code&gt;'))
+  const header = '<!-- featured -->\n<!-- /featured -->'
+  const readme = readmeTop(header, data, [], view, false)
+  assert.match(readme,/### Ending soon/)
+  assert.match(readme,/Upcoming deals/)
+  const closed = readmeTop(header, [], [], overview([],now), true)
+  assert.match(closed,/Archive/)
+  assert.doesNotMatch(closed,/### Ending soon|### Recently added|Upcoming deals|### Editor/)
 })

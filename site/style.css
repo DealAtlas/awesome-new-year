@@ -92,3 +92,11 @@ th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); 
   .brands tr td:first-child { font-size: 17px; }
   .brands tr td:last-child { color: #525866; }
 }
+.picks { margin: 24px 0; }
+.picks h2 { margin: 0; border: 0; font-size: 20px; }
+.picks > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,265px),1fr)); gap: 10px; }
+.picks a { padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--ink); text-decoration: none; }
+.picks a:hover, .picks a:focus-visible { outline: 2px solid var(--blue); }
+.picks b { color: var(--blue); float: right; }
+.picks span { display:block; color:#525866; font-size:14px; }
+footer { flex-wrap:wrap; gap:12px; }

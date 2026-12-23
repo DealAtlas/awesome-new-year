@@ -42,11 +42,11 @@ export function feature(source, state) {
   const closed = state === 'closed' || state === 'ended'
   const label = status[state]
   const featured = state === 'ended' ? '[RackVector pricing archive](deals/rackvector/)' : [
-    '### Featured Exclusive Deals', '',
+    '### DealAtlas exclusives', '',
     '| RackVector × DealAtlas | What you pay | Code | Availability |',
     '| --- | --- | --- | --- |',
     ...closed ? [] : ['| **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | ' + label + ' |'],
-    '| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$999 for the first year** on RTX 4090 · $500 off | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |',
+    '| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$500 off** the first year · RTX 5090 $1,499 · A100 $2,699 · H100 $5,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |',
     '', '[Compare 4 VPS plans and 6 GPUs](deals/rackvector/)'
   ].join('\n')
   let result = source.replace(/<!-- featured -->[^]*?<!-- \/featured -->/, () =>
@@ -68,7 +68,6 @@ export function feature(source, state) {
   const upcoming = '| ' + product + ' | ' + price + ' `AWESOME-NY` · ' + label + ' | Dec 24 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |'
   if (!result.includes('## Upcoming\n')) {
     result = result.replace('## Ongoing cloud credits', '## Upcoming\n\n| Product | Announced offer | Deal window | Source check |\n| --- | --- | --- | --- |\n\n## Ongoing cloud credits')
-      .replace('[GPU credits]', '[Upcoming deals](#upcoming) · [GPU credits]')
   }
   return result.replace(/(## Upcoming\n[^]*?\n\| --- .*?\n)/, (_, header) => header + upcoming + '\n')
 }
@@ -76,14 +75,14 @@ export function feature(source, state) {
 export function highlights(state) {
   if (state === 'ended') return '<nav><a href="deals/rackvector/">RackVector pricing archive</a></nav>'
   return `<aside class="exclusive" data-end="${end}">
-    <h2>Featured Exclusive Deals</h2>
+    <h2>DealAtlas exclusives</h2>
     <div class="cards">
     ${state === 'closed' ? '' : `<a href="deals/rackvector/#linux-vps">
       <b>RackVector · Linux VPS</b><strong>$0.99/mo effective</strong>
       <span>$53.60 upfront for 54 months</span><span><code>AWESOME-NY</code></span><small>${status[state]}</small></a>`}
     <a href="deals/rackvector/#dedicated-gpus">
-      <b>RackVector · Dedicated GPU</b><strong>$999 for year one</strong>
-      <span>RTX 4090 · $500 off the first annual invoice</span><span><code>AWESOME-GPU</code></span><small>Ends Jan 10, 2027, Sydney time</small></a>
+      <b>RackVector · Dedicated GPU</b><strong>$500 off year one</strong>
+      <span>RTX 5090 $1,499 · A100 $2,699 · H100 $5,699</span><span><code>AWESOME-GPU</code></span><small>Ends Jan 10, 2027, Sydney time</small></a>
     </div>
     <small><a href="deals/rackvector/">Compare VPS and GPU plans →</a></small>
   </aside>`

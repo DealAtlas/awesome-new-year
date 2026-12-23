@@ -11,9 +11,10 @@ function qualifies(row, now) {
   const start = Number(row.dataset.start)
   if (end && now >= end) return false
   if (!when.value) return true
-  if (start > now) return false
+  if (start > now || row.closest('section').dataset.category === 'upcoming') return false
   const price = row.querySelector('.price').textContent
   switch (when.value) {
+    case 'recent': return end > 0 && Number(row.dataset.added) <= now && now - Number(row.dataset.added) < 7 * 86400000
     case 'soon': return end > 0 && end - now <= 72 * 3600000
     case 'credits': return !end
     case 'once': return /once|lifetime/i.test(price)
@@ -30,6 +31,11 @@ function filter() {
   const query = search.value.trim().toLowerCase()
   const featured = document.querySelector(".exclusive")
   if (featured) featured.hidden = !!(query || category.value || when.value || now >= Number(featured.dataset.end))
+  const picks = document.querySelector('.picks')
+  if (picks) {
+    for (const card of picks.querySelectorAll('a')) card.hidden = now >= Number(card.dataset.end)
+    picks.hidden = !!(query || category.value || when.value || !picks.querySelector('a:not([hidden])'))
+  }
   let total = 0
   for (const section of sections) {
     const matches = !category.value || category.value === section.dataset.category
