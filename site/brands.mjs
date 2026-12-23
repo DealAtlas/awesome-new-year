@@ -238,4 +238,11 @@ brand('amd','AMD Developer Cloud','AMD Developer Cloud',
 brand('rackvector','RackVector','RackVector Starter VPS|RackVector Year-End VPS|RackVector Yearly GPU',
   'Compare four Linux VPS plans, bonus months and the first annual invoice on six dedicated GPUs. RackVector is affiliated with DealAtlas.',
   '', '', '', '', 'amd')
+
+brand('lidnight','Lidnight','Lidnight',
+  'Compare one-time Lidnight Pro licences for running coding agents with a MacBook lid closed. Requires Apple silicon and macOS 13 or later.',
+  'During the promotion, select the licence for your device count and enter `NY50`. Confirm the discount and tax before payment.',
+  'How long can I try Pro?',
+  'The trial ends after seven days or five closed-lid runs of at least ten minutes each, whichever comes first.',
+  'No subscription. The first 1,000 founding customers get lifetime updates. Later purchases include 12 months of updates.', 'synium')
 brands.sort((a,b) => a.name.localeCompare(b.name, 'en'))
