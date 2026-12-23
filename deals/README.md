@@ -28,7 +28,7 @@ Browse 34 brand guides. Each guide lists prices, eligibility, sources and what t
 | [pointblank](pointblank/) | pointblank Basic Audio Programming | Seasonal |
 | [Proof](proof/) | Proof developer tools | Seasonal |
 | [QloudHost](qloudhost/) | QloudHost dedicated servers, QloudHost VPS | Seasonal |
-| [RackVector](rackvector/) | RackVector Year-End VPS, RackVector Yearly GPU, RackVector Starter VPS | Seasonal · Upcoming |
+| [RackVector](rackvector/) | RackVector Year-End VPS, RackVector Starter VPS, RackVector Yearly GPU | Seasonal |
 | [serverserv](serverserv/) | serverserv KVM Mini | Seasonal |
 | [Shapekode](shapekode/) | RT Mega Menu | Seasonal |
 | [Slanted](slanted/) | Slanted Warehouse Sale | Seasonal |
