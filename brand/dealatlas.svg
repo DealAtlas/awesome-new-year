@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="DealAtlas">
+  <rect width="128" height="128" rx="31" fill="#2546ed"/>
+  <path fill="#fff" d="M26 23h36a41 41 0 0 1 0 82H26z"/>
+  <path fill="#112154" d="M88 38 73 75 41 90 54 54Z"/>
+  <path fill="#16de91" d="M88 38 73 75 54 54Z"/>
+  <circle cx="63.5" cy="64.5" r="5.8" fill="#fff"/>
+</svg>

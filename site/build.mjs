@@ -82,6 +82,7 @@ const title = 'Awesome New Year Deals 2027 | Software, AI and VPS promo codes'
 const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList',
   name: title, itemListElement: items }).replaceAll('<', '\\u003c')
 const details = intro.split('\n').find(line => line.startsWith('**2027 edition'))
+const brandMark = await readFile('brand/dealatlas.svg', 'utf8')
 const css = await readFile('site/style.css', 'utf8')
 const script = await readFile('site/filter.js', 'utf8')
 await mkdir('dist', { recursive: true })
@@ -94,13 +95,18 @@ const layout = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="${escape(base)}dealatlas.svg">
+<link rel="apple-touch-icon" href="${escape(base)}avatar.png">
 <meta name="google-site-verification" content="VzILJymI7P5JiiFO3XYhMuL94gh35xcSUf-L8z1qBkg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${escape(intro.split('\n')[2])}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${escape(intro.split('\n')[2])}">
-<meta property="og:image" content="${escape(base)}share.png">
+<meta property="og:image" content="${escape(base)}dealatlas-2027.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DealAtlas New Year Deals 2027">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
 ${base ? `<link rel="canonical" href="${escape(base)}"><meta property="og:url" content="${escape(base)}">` : ''}
@@ -108,7 +114,7 @@ ${base ? `<link rel="canonical" href="${escape(base)}"><meta property="og:url" c
 <style>${css}</style>
 </head>
 <body>
-<header><b>✳ &nbsp; DEALATLAS</b>
+<header><a class="brand-home" aria-label="DealAtlas home" href="${escape(base)}index.html">${brandMark}DealAtlas</a>
 ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.yml">Submit a deal ↗</a>` : ''}
 </header>
 <main>
@@ -167,6 +173,11 @@ for (const b of entries) {
   await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand')
 }
 await writeFile('dist/index.html', layout)
-await writeFile('dist/share.png', await readFile('site/share.png'))
+const social = await readFile('brand/social.png')
+await writeFile('dist/share.png', social)
+await writeFile('dist/dealatlas-2027.png', social)
+await writeFile('dist/dealatlas.svg', brandMark)
+await writeFile('dist/avatar.png', await readFile('brand/avatar.png'))
+await writeFile('dist/banner.png', await readFile('brand/banner.png'))
 await writeFile('dist/sitemap.xml', `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => '<url><loc>' + escape(url) + '</loc></url>').join('')}</urlset>`)
 if (process.argv.includes('--rotate') && source !== readme) await writeFile('README.md', readme)
