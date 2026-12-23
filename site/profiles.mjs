@@ -72,6 +72,7 @@ export function profiles(sections) {
       '## ' + (['slanted','pointblank','great-learning','amd'].includes(b.slug) ? 'Access and extra costs' : 'Renewal and licence terms'),
       b.renewal,
       '---',
+      '[Download the '+b.name+' sharing kit](https://dealatlas.github.io/awesome-new-year/deals/'+b.slug+'/#share-kit)',
       '[All brands](../) · [Explore ' + related.name + '](../' + related.slug + '/) · [Report a correction](' + report + ')',
       'Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.'
     ].join('\n\n') + '\n'

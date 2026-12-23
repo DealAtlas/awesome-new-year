@@ -1,6 +1,13 @@
 {
   "name": "awesome-new-year",
   "private": true,
-  "scripts": { "build": "node site/build.mjs" },
-  "dependencies": { "marked": "18.4.4" }
+  "scripts": {
+    "build": "node site/build.mjs"
+  },
+  "dependencies": {
+    "@fontsource/geist": "5.3.1",
+    "@napi-rs/canvas": "1.2.1",
+    "fflate": "0.8.4",
+    "marked": "18.4.4"
+  }
 }

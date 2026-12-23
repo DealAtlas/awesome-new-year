@@ -70,6 +70,8 @@ One-time pricing does not specify future major upgrades. Rowpunk covers one Mac,
 
 ---
 
+[Download the Fore Studio sharing kit](https://dealatlas.github.io/awesome-new-year/deals/fore/#share-kit)
+
 [All brands](../) · [Explore Synium Software](../synium/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

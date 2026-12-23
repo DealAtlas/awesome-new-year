@@ -1,9 +1,14 @@
 # DealAtlas brand assets
 
+[![Featured on DealAtlas 2027](featured.svg)](https://dealatlas.github.io/awesome-new-year/share/)
+
+[Get your brand kit](https://dealatlas.github.io/awesome-new-year/share/) · [Embed examples and announcement template](../CONTRIBUTING.md#share-a-listing)
+
 ![DealAtlas banner](banner.png)
 
 | Asset | Format | Use |
 | --- | --- | --- |
+| [Featured badge](featured.svg) | SVG · 240 × 64 | Optional badge for listed brands |
 | [Compass D](dealatlas.svg) | SVG | Favicon and navigation |
 | [Avatar](avatar.png) | PNG · 512 × 512 | Square or round profile pictures |
 | [Horizontal logo](wordmark.png) | Transparent PNG · 778 × 172 | Light backgrounds |

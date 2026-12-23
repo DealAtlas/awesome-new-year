@@ -58,3 +58,5 @@ At the listed rates, an RTX 4090 costs $999 for the first year and $1,499 for th
 Both promotions have a Jan 10, 2027 deadline in Sydney (12:59 UTC on Jan 10). The VPS promotion may close sooner. Prices reviewed Dec 23, 2026. The VPS figures come from the announced plans. GPU totals were visible at public checkout for one GPU. No purchase was made.
 
 [Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [All brands](../) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+
+[Download the RackVector sharing kit](https://dealatlas.github.io/awesome-new-year/deals/rackvector/#share-kit)

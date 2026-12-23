@@ -145,3 +145,26 @@ dialog label { display:block;margin:14px 0 }
  #matrix td,#matrix th { padding:8px }
  #shortcuts small { margin-left:0 }
 }
+
+#share-kit { margin-top:38px;padding:24px;background:#f5f7ff;border:1px solid #d6dffb;border-radius:16px;scroll-margin-top:18px }
+#share-kit h2 { margin:0;font-size:23px;overflow-wrap:anywhere }
+#share-kit p { font-size:15px;margin:12px 0 18px }
+.kit-download { display:inline-block;color:#fff;background:#2546d9;padding:10px 15px;text-decoration:none;border-radius:7px;font-size:14px;font-weight:bold }
+.kit-cards { display:grid;grid-template-columns:1.9fr 1fr .57fr;gap:14px;margin:16px 0 24px }
+.kit-cards img { display:block;width:100%;height:auto;border-radius:8px;margin-bottom:6px }
+.kit-cards a { font-size:14px;text-decoration:none;font-weight:bold }
+.kit-cards small { display:block;font-size:12px;font-weight:400 }
+.kit-cards a:hover,.kit-download:hover { text-decoration:underline }
+.kit-badge { display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 8px }
+.kit-badge img { max-width:100%;height:auto }
+.kit-field { display:grid;grid-template-columns:1fr auto;align-items:center;gap:7px;margin-top:16px }
+.kit-field label { font-weight:bold }
+.kit-field button { font-size:13px;color:var(--blue);padding:7px 10px }
+.kit-field textarea { grid-column:1/-1;resize:vertical;width:100%;border:1px solid #ccd4ec;border-radius:7px;font:14px/1.45 monospace;padding:10px;color:#152347;background:white }
+.kit-notice { color:#146248;font-size:14px;margin-top:8px }
+@media(max-width:620px) {
+ #share-kit { padding:14px }
+ .kit-cards { grid-template-columns:1fr .5625fr;gap:12px }
+ .kit-cards a:first-child { grid-column:1/-1 }
+ .kit-field textarea { font-size:16px }
+}

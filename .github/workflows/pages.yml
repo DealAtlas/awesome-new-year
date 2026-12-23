@@ -29,6 +29,7 @@ jobs:
       - run: node site/build.mjs --rotate
         env:
           PAGE_URL: ${{ steps.pages.outputs.base_url }}/
+      - run: node site/check-kits.mjs
       - name: Archive ended offers
         run: |
           if ! git diff --quiet -- README.md GUIDES.md deals/; then

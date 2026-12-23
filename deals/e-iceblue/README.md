@@ -30,6 +30,8 @@ Check how long technical support and version upgrades are included and what exte
 
 ---
 
+[Download the E-ICEBLUE sharing kit](https://dealatlas.github.io/awesome-new-year/deals/e-iceblue/#share-kit)
+
 [All brands](../) · [Explore Proof](../proof/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

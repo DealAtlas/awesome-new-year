@@ -30,6 +30,8 @@ Confirm the update period and support renewal for each plugin. The offer does no
 
 ---
 
+[Download the Themewinter sharing kit](https://dealatlas.github.io/awesome-new-year/deals/themewinter/#share-kit)
+
 [All brands](../) · [Explore Wpmet](../wpmet/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

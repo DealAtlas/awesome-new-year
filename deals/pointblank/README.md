@@ -30,6 +30,8 @@ The listing does not specify an extension fee. Check whether the course has a co
 
 ---
 
+[Download the pointblank sharing kit](https://dealatlas.github.io/awesome-new-year/deals/pointblank/#share-kit)
+
 [All brands](../) · [Explore Great Learning](../great-learning/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

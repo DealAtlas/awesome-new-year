@@ -30,6 +30,8 @@ Confirm activation limits and whether updates beyond version 3 are included.
 
 ---
 
+[Download the Melody Sauce sharing kit](https://dealatlas.github.io/awesome-new-year/deals/melody-sauce/#share-kit)
+
 [All brands](../) · [Explore IK Multimedia](../ik-multimedia/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.
