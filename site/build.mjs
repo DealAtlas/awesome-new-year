@@ -1,3 +1,4 @@
+import { kitBuilder, kitDirectory } from './sharing.mjs'
 import { firstSeen, overview, readmeTop, summary, policy, feeds } from './overview.mjs'
 import { profiles, makeDirectory, owner, linkCategories } from './profiles.mjs'
 import { availability, feature, highlights, updateDetails } from './rackvector.mjs'
@@ -164,30 +165,36 @@ ${highlights(state)}
 <small>${escape(policy)}</small>
 ${directory}
 </main>
-<footer><a href="#">Back to top ↑</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
+<footer><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Vendor kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
 </body></html>`
 const articles = (await documentSource('GUIDES.md')).split(/^## /m).slice(1)
 const urls = [base]
-async function page(folder, markdown, description, kind = 'guide') {
+const renderKit = await kitBuilder(base)
+const shareScript = await readFile('site/share.js','utf8')
+async function page(folder, markdown, description, kind = 'guide', brand) {
+  const extras = brand ? await renderKit(brand) : ''
   const heading = escape(markdown.split('\n')[0].slice(2))
   const depth = folder.split('/').length - 1
   const back = '../'.repeat(depth)
   const crumb = kind === 'brand' ? ' · <a href="../">All brands</a>' : ''
   const input = kind === 'brands' ? '<div class="brand-search" hidden><input id="brand-filter" type="search" aria-label="Search brands and products" placeholder="Search brands and products"><output id="brand-count" aria-live="polite"></output></div>' : ''
-  const searchScript = kind === 'brands' ? '<script>' + await readFile('site/brand-search.js','utf8') + '</script>' : ''
+  const searchScript = brand ? '<script>'+shareScript+'</script>' : kind === 'brands' ? '<script>' + await readFile('site/brand-search.js','utf8') + '</script>' : ''
   const snapshot = kind === 'guide' ? '<p>Price snapshot · December 23, 2026 · USD before taxes. Promotions may have ended.</p>' : ''
-  const body = marked.parse(markdown)
+  const body = marked.parse(brand ? markdown.replace(/^\[Download the .* sharing kit\]\(.*\)$/m, '') : markdown)
     .replace(/<h2>(Linux VPS|Dedicated GPUs)<\/h2>/g, (_, name) => `<h2 id="${slug(name)}">${name}</h2>`)
     .replace('<table>', () => input + '<table>')
-  const html = layout.replaceAll(escape(base) + '"', escape(base + folder) + '"')
+  const html = layout
+    .replace('dealatlas-2027.png', brand ? folder + brand.slug + '-social.jpg' : 'dealatlas-2027.png')
+    .replace('content="DealAtlas New Year Deals 2027"', () => 'content="'+(brand ? escape(brand.name)+' · ' : '')+'DealAtlas New Year Deals 2027"')
+    .replaceAll(escape(base) + '"', escape(base + folder) + '"')
     .replaceAll(title, () => heading + (kind === 'guide' ? ' | New Year Deals 2027' : ' | DealAtlas'))
     .replaceAll(escape(summary), () => escape(description))
     .replace(/<script type="application\/ld\+json">.*?<\/script>/, '')
     .replace(/<main>[\s\S]*?<\/main>/, () => `<main class="guide ${kind}">
-    <a href="${back}">← All deals</a>${crumb}
-    ${snapshot}${body}</main>`)
+    <a href="${back}">← All deals</a>${crumb}${brand ? ' · <a href="#share-kit">Share kit ↓</a>' : ''}
+    ${snapshot}${body}${extras}</main>`)
     .replace(/<script>[\s\S]*?<\/script>/, () => searchScript)
   await mkdir('dist/' + folder, { recursive: true })
   await writeFile('dist/' + folder + 'index.html', html)
@@ -197,9 +204,10 @@ for (const [index, guide] of guides.entries()) {
   await page('2027/' + guide.slug + '/', '# ' + articles[index], guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
 }
 await page('deals/', brandDirectory, 'Find software, VPS, GPU, learning and audio deals by brand or product. Browse prices, coupon codes, deadlines and renewal terms.', 'brands')
+await page('share/', kitDirectory(entries), 'Download DealAtlas badges, social images and announcement templates for each brand.', 'brands')
 for (const b of entries) {
   const markdown = b.slug === 'rackvector' ? await documentSource('deals/rackvector/README.md') : b.md
-  await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand')
+  await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand', b)
 }
 const {rss, json} = feeds(records, view, base)
 await writeFile('dist/feed.xml', rss)

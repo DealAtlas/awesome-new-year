@@ -30,6 +30,8 @@ Linux VPS-II returns to $9 in month two. Check the recurring rate separately for
 
 ---
 
+[Download the OwnWebServers sharing kit](https://dealatlas.github.io/awesome-new-year/deals/ownwebservers/#share-kit)
+
 [All brands](../) · [Explore serverserv](../serverserv/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

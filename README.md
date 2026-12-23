@@ -215,6 +215,6 @@ Use **Save** to bookmark offers in this browser. Use **Compare** on two to four 
 
 [<img src="https://avatars.githubusercontent.com/u/312163839?s=72" alt="vincentkest" width="36" height="36">](https://github.com/vincentkest) · [All contributors](https://github.com/DealAtlas/awesome-new-year/graphs/contributors) · [Star history](https://www.star-history.com/#DealAtlas/awesome-new-year&Date)
 
-[JSON feed](https://dealatlas.github.io/awesome-new-year/deals.json) · [Feed documentation](CONTRIBUTING.md#data-feeds) · [Brand assets](brand/) · [Listing badge](CONTRIBUTING.md#share-a-listing)
+[JSON feed](https://dealatlas.github.io/awesome-new-year/deals.json) · [Feed documentation](CONTRIBUTING.md#data-feeds) · [Brand assets](brand/) · [Vendor kits and badges](https://dealatlas.github.io/awesome-new-year/share/)
 
 The 2027 edition is the first in this series. No repository-wide licence has been selected. Product names and trademarks belong to their respective owners.

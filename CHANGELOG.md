@@ -2,6 +2,8 @@
 
 ## December 23, 2026
 
+Published [vendor sharing kits](https://dealatlas.github.io/awesome-new-year/share/) with an SVG badge, embed snippets, announcement copy and three social image sizes per brand.
+
 Added 24-hour and 7-day click rankings, weekly additions and 72-hour countdowns. Visitors can save deals locally and share side-by-side comparisons of up to four offers.
 
 Added RackVector’s $500 first-year discount on yearly dedicated GPU rentals.

@@ -30,6 +30,8 @@ Check whether you are buying a new licence or an upgrade and which updates it in
 
 ---
 
+[Download the Tokyo Dawn Labs sharing kit](https://dealatlas.github.io/awesome-new-year/deals/tokyo-dawn-labs/#share-kit)
+
 [All brands](../) · [Explore Acon Digital](../acon-digital/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

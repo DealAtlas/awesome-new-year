@@ -46,6 +46,8 @@ Check the extension, mailbox and certificate separately. The domain price alread
 
 ---
 
+[Download the Namecheap sharing kit](https://dealatlas.github.io/awesome-new-year/deals/namecheap/#share-kit)
+
 [All brands](../) · [Explore Truobox](../truobox/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

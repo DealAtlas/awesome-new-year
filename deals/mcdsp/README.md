@@ -30,6 +30,8 @@ Verify whether a licence exchange is required and whether older sessions remain 
 
 ---
 
+[Download the McDSP sharing kit](https://dealatlas.github.io/awesome-new-year/deals/mcdsp/#share-kit)
+
 [All brands](../) · [Explore Acon Digital](../acon-digital/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

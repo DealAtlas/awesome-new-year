@@ -35,11 +35,31 @@ For a scheduled offer, use the Upcoming table with an explicit start and end in 
 
 ## Share a listing
 
-Copy a product link from the [directory](https://dealatlas.github.io/awesome-new-year/) or use this optional badge once your listing is published.
+[Find your vendor kit](https://dealatlas.github.io/awesome-new-year/share/) after publication. Each brand page includes HTML and Markdown, a short social post, an announcement with the offer terms and three JPG cards. Download the ZIP to get them all with the [official SVG](https://dealatlas.github.io/awesome-new-year/featured.svg).
+
+Sharing is voluntary and does not affect acceptance or ranking. The badge marks inclusion in this edition. It does not certify the seller or guarantee a discount. You may use the supplied images and badge to share your listing. Check availability, dates, renewal terms and any affiliation disclosure before posting.
+
+### Embed examples
+
+Replace `rackvector` with your brand slug or copy the ready-made snippet from your brand page.
+
+```html
+<a href="https://dealatlas.github.io/awesome-new-year/deals/rackvector/">
+  <img src="https://dealatlas.github.io/awesome-new-year/featured.svg" alt="Featured on DealAtlas 2027" width="240" height="64">
+</a>
+```
 
 ```markdown
-[![Listed in Awesome New Year Deals 2027](https://img.shields.io/badge/DealAtlas-Listed-2546d9)](https://dealatlas.github.io/awesome-new-year/)
+[![Featured on DealAtlas 2027](https://dealatlas.github.io/awesome-new-year/featured.svg)](https://dealatlas.github.io/awesome-new-year/deals/rackvector/)
 ```
+
+### Announcement template
+
+> [Brand] is featured in the DealAtlas New Year 2027 guide.
+>
+> From [start date and time zone] through [end date and time zone], [eligible customers] can get [product and plan] for [currency and upfront total] covering [service period]. Use [code] at [official offer URL]. [Renewal terms, restrictions and relevant disclosures.]
+>
+> See the full DealAtlas listing at [brand guide URL].
 
 ## Protect your privacy
 

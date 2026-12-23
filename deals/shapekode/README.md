@@ -30,6 +30,8 @@ Check the cost of continued plugin updates, support and additional site activati
 
 ---
 
+[Download the Shapekode sharing kit](https://dealatlas.github.io/awesome-new-year/deals/shapekode/#share-kit)
+
 [All brands](../) · [Explore Wpmet](../wpmet/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

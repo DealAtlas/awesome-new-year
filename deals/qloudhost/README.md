@@ -38,6 +38,8 @@ Budget the regular price for the chosen billing cycle after the first term. The 
 
 ---
 
+[Download the QloudHost sharing kit](https://dealatlas.github.io/awesome-new-year/deals/qloudhost/#share-kit)
+
 [All brands](../) · [Explore ALTN Hosting](../altn-hosting/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

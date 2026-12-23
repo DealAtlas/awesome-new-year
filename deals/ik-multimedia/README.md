@@ -30,6 +30,8 @@ Check download access, installation space and future version upgrades before buy
 
 ---
 
+[Download the IK Multimedia sharing kit](https://dealatlas.github.io/awesome-new-year/deals/ik-multimedia/#share-kit)
+
 [All brands](../) · [Explore Melody Sauce](../melody-sauce/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

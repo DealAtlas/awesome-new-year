@@ -95,3 +95,24 @@ test('time windows exclude previews, credits and deals outside the exact cutoffs
   assert.match(closed,/Archive/)
   assert.doesNotMatch(closed,/### Ending soon|### Recently added|Upcoming deals|### Editor/)
 })
+
+import { kitText } from './sharing.mjs'
+
+test('brand badges point to the correct listing and templates respect offer status', () => {
+  const base = 'https://example.org/directory/'
+  const md = readFileSync('README.md','utf8')
+  for (const b of profiles(md.split(/^## /m).slice(1))) {
+    const kit = kitText(b,base)
+    const url = base + 'deals/' + b.slug + '/'
+    assert.ok(kit.html.includes('href="'+url+'"'))
+    assert.ok(kit.markdown.endsWith(']('+url+')'))
+    assert.ok(kit.social.endsWith(url))
+    assert.ok(kit.announcement.endsWith(url))
+    assert.ok(kit.social.includes(kit.url))
+  }
+  const b = {slug:'demo',name:'Demo',rows:[{status:'Upcoming',name:'Plan',values:['Plan','**$10** once','Jan 1 to Jan 3','Listed']}]}
+  assert.match(kitText(b,base).announcement,/Scheduled for Jan 1 to Jan 3\n\$10 once/)
+  b.rows[0].status='Archived'
+  assert.match(kitText(b,base).announcement,/window has closed/)
+  assert.doesNotMatch(kitText(b,base).announcement,/\$10/)
+})
