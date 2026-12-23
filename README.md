@@ -1,41 +1,55 @@
 # Awesome New Year Deals 2027
 
-Compare New Year software deals, AI tools and hosting offers for 2027. Check the upfront price, renewal terms and deadline before you pay.
+[![DealAtlas · Software deals. Clear terms.](brand/banner.png)](https://dealatlas.github.io/awesome-new-year/)
 
-[![DealAtlas • Software deals. Clear terms.](brand/banner.png)](https://dealatlas.github.io/awesome-new-year/)
+A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-**51 seasonal deals** · [Upcoming deals](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+[![51 deals](https://img.shields.io/badge/deals-51-2546ed?style=flat-square)](#browse-by-category) [![34 brands](https://img.shields.io/badge/brands-34-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.23 latest check](https://img.shields.io/badge/latest%20check-2026.12.23-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
-**[Browse all brands A–Z](deals/)** · **[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
+**[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
+
+### Browse by category
+
+| Build & deploy | Create & work |
+| --- | --- |
+| 🤖 [AI and automation (5)](#ai-and-automation) | 🎨 [Design and video (5)](#design-and-video) |
+| 🛠️ [Developer tools (10)](#developer-tools) | 🎧 [Audio and music (9)](#audio-and-music) |
+| ☁️ [Hosting and domains (10)](#hosting-and-domains) | 📋 [Business and productivity (8)](#business-and-productivity) |
+| ⚡ [GPU & AI Infrastructure (1)](#gpu--ai-infrastructure) | 📚 [Learning (3)](#learning) |
+
+[Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
+
+### Editor’s picks
+
+Selected for clear upfront costs and practical use cases. Follow the product links for terms and sources.
+
+| Goal | Pay upfront | What to know |
+| --- | --- | --- |
+| **[Namecheap](deals/namecheap/)** · Register a .dev domain | **$10.98** | First year with `WRAPDOM`, including the ICANN fee. Ends Dec 31. |
+| **[Rowpunk](deals/fore/)** · Inspect local CSV and Parquet files | **$7.99 once** | One Mac per licence. Ends Jan 8. |
+| **[PaneFlow](deals/paneflow/)** · Build a presentation | **$24/year** | Two annual payments equal the $48 lifetime licence. Ends Jan 8. |
+| **[t0ggles](deals/t0ggles/)** · Manage a team of five | **$150** | Five annual seats renew at $300 total at the listed rate. Ends Jan 8. |
+| **[Truobox VPS Pro M](deals/truobox/)** · Host a project with daily backups | **$83.40** | One year on the 8 GB plan. Same listed price at renewal. Ends Jan 18. |
+| **[AtlasMCP Pro](deals/atlasaidev/)** · Connect WordPress to an MCP client | **$4.19** | First month for new customers, then $5.99/month. Ends Jan 10 · 11:59 p.m. PT. |
+
+[Compare VPS costs](GUIDES.md#what-does-a-1-vps-cost-over-a-year) · [Annual vs lifetime](GUIDES.md#when-does-a-lifetime-software-licence-pay-off) · [Budget for five seats](GUIDES.md#what-does-project-management-cost-for-five-people)
 
 <!-- featured -->
-### Featured Exclusive Deals
+### DealAtlas exclusives
 
 | RackVector × DealAtlas | What you pay | Code | Availability |
 | --- | --- | --- | --- |
 | **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time |
-| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$999 for the first year** on RTX 4090 · $500 off | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
+| **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$500 off** the first year · RTX 5090 $1,499 · A100 $2,699 · H100 $5,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
 
 [Compare 4 VPS plans and 6 GPUs](deals/rackvector/) · RackVector is affiliated with DealAtlas.
 <!-- /featured -->
 
-### Browse by category
+### Recently added · UTC
 
-[AI and automation (5)](#ai-and-automation) · [Developer tools (10)](#developer-tools) · [Hosting and domains (10)](#hosting-and-domains) · [GPU & AI Infrastructure (1)](#gpu--ai-infrastructure) · [Design and video (5)](#design-and-video) · [Audio and music (9)](#audio-and-music) · [Business and productivity (8)](#business-and-productivity) · [Learning (3)](#learning)
+[RackVector Yearly GPU](deals/rackvector/) (Dec 23) · [Acon Digital](deals/acon-digital/) (Dec 22) · [Adapt Cloud](deals/adapt-cloud/) (Dec 22) · [ALTN Hosting](deals/altn-hosting/) (Dec 22) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
-### Compare the real cost
-
-[What does a $1 VPS cost over a year?](GUIDES.md#what-does-a-1-vps-cost-over-a-year) · [Lifetime vs annual](GUIDES.md#when-does-a-lifetime-software-licence-pay-off) · [Five-seat team budget](GUIDES.md#what-does-project-management-cost-for-five-people)
-
-### Three ways to use the sale
-
-| If you want to… | Compare these prices | Claim by |
-| --- | --- | --- |
-| [Launch a side project](#hosting-and-domains) | With the announced `AWESOME-NY` offer, a Namecheap `.dev` ($10.98) and 18 months of Starter ($30.40) would cost **$41.38 upfront**. Check VPS availability before buying the domain. | Dec 31 for the domain, Jan 10 for the VPS |
-| [Build a pitch deck](#design-and-video) | PaneFlow Solo costs **$24 a year or $48 for lifetime access**. Two annual payments equal the lifetime price. | Jan 8 |
-| [Manage a team of five](#business-and-productivity) | Five annual t0ggles seats cost **$150 for year one**. Budget $300 for year two at the listed rate. | Jan 8 |
-
-**2027 edition.** DealAtlas links each offer to its source. “Listed” means we reviewed the published terms. Only “Checkout checked” means someone confirmed the discounted total at checkout. Prices use USD unless marked otherwise and may vary with local taxes. December dates are in 2026 and January dates are in 2027. RackVector is affiliated with DealAtlas.
+**How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. RackVector is affiliated with DealAtlas. [Review policy](CONTRIBUTING.md#review-policy).
 
 ## AI and automation
 
@@ -93,7 +107,7 @@ Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-h
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental (project affiliate) | **$999 first year** on RTX 4090, down from $1,499 | `AWESOME-GPU` takes $500 off the first invoice of a yearly GPU order on six models, entered at checkout. First year only. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout |
+| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental (project affiliate) | **$500 off the first year** · RTX 5090 $1,499, A100 $2,699, H100 $5,699 | `AWESOME-GPU` applies to the first annual invoice on six models. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout |
 
 Brand guides · [RackVector](deals/rackvector/)
 
@@ -179,4 +193,22 @@ Brand guides · [AMD Developer Cloud](deals/amd/)
 
 ## Submit a deal
 
-Readers and makers can [open the submission form](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) or [send a pull request](CONTRIBUTING.md). Include a dated offer from the seller, the price and billing term, and any eligibility or regional limits. Each entry links to the source used to check the listing.
+[Suggest a deal or report a change](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Send a pull request](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+
+Include the seller’s public offer, upfront price, renewal terms, eligibility and deadline. If you work for the seller, please say so. Listing is free.
+
+### FAQ
+
+**Can I contribute without editing code?** Yes. Use the issue form above. Please omit order numbers, private codes and payment details.
+
+**What if a code fails?** Check the region, plan and billing period. Report the problem with the source link and the amount shown before payment.
+
+**Do I need to star this repo?** No. Star it if you want to find it again, or [follow the RSS feed](https://dealatlas.github.io/awesome-new-year/feed.xml) for seasonal offers.
+
+### Contributors and reuse
+
+[<img src="https://avatars.githubusercontent.com/u/312163839?s=72" alt="vincentkest" width="36" height="36">](https://github.com/vincentkest) · [All contributors](https://github.com/DealAtlas/awesome-new-year/graphs/contributors) · [Star history](https://www.star-history.com/#DealAtlas/awesome-new-year&Date)
+
+[JSON feed](https://dealatlas.github.io/awesome-new-year/deals.json) · [Feed documentation](CONTRIBUTING.md#data-feeds) · [Brand assets](brand/) · [Listing badge](CONTRIBUTING.md#share-a-listing)
+
+The 2027 edition is the first in this series. No repository-wide licence has been selected. Product names and trademarks belong to their respective owners.

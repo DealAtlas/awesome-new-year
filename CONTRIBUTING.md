@@ -21,7 +21,7 @@ Open **Issues → New issue → Suggest a deal or report a change** on GitHub. A
 
 ## Preview the directory
 
-The website uses the tables in README.md. Keep one offer per row. Use the existing month abbreviations and list the deadline before the source check. Update the category counts and seasonal total when adding or removing rows. Check the three comparisons for affected prices.
+The website uses the tables in README.md. Keep one offer per row. Use the existing month abbreviations and list the deadline before the source check. The introduction, category counts, picks and time-sensitive lists are generated from the tables. Edit their layout in `site/overview.mjs`. Check the three comparisons for affected prices.
 
 With Node.js 22 or later, run `npm ci` and `npm run build`. Open `dist/index.html` to preview the searchable directory. The optional Pages workflow builds from the default branch after changes to main, on schedule or when manually launched after GitHub Pages is configured for GitHub Actions.
 
@@ -38,7 +38,7 @@ For a scheduled offer, use the Upcoming table with an explicit start and end in 
 Copy a product link from the [directory](https://dealatlas.github.io/awesome-new-year/) or use this optional badge once your listing is published.
 
 ```markdown
-[![Listed in Awesome New Year Deals 2027](https://img.shields.io/badge/New_Year_Deals_2027-Listed-2546d9)](https://dealatlas.github.io/awesome-new-year/)
+[![Listed in Awesome New Year Deals 2027](https://img.shields.io/badge/DealAtlas-Listed-2546d9)](https://dealatlas.github.io/awesome-new-year/)
 ```
 
 ## Protect your privacy
@@ -58,3 +58,11 @@ The featured panel links to the same offers as the directory and does not increa
 Each product in the main table maps to one brand in `site/brands.mjs`. Add the exact product label to its brand, or create a guide with a stable slug, an original buying example, redemption steps, renewal notes and a related brand. Keep observations separate from hypothetical prices. Add each product only once.
 
 Run `node site/build.mjs --rotate` to refresh the Markdown and HTML, then `node --test site/season.test.mjs`. Review the diff before submitting. Edit the main table and brand data rather than generated guide files. The RackVector comparison is maintained directly in `deals/rackvector/README.md` because it has a dedicated availability check. Keep the original URL and archive the listing at expiry.
+
+## Data feeds
+
+- [JSON](https://dealatlas.github.io/awesome-new-year/deals.json) includes seasonal, upcoming and ongoing listings. Filter `offers` by `status`, `brand` or `categoryId`. Prices and terms are display text. Dates are in UTC. Null means no known timestamp. The end timestamp is exclusive.
+- [RSS](https://dealatlas.github.io/awesome-new-year/feed.xml) includes active seasonal deals, newest additions first. An offer keeps the same identifier when its terms change.
+- The first commit containing the product row supplies its addition date. Clone with full history to reproduce these dates. The recent list covers the past seven days. The closing list appears when any seasonal offers end within 72 hours. Both refresh at publish time.
+
+Editor’s picks are selected for transparent first payments and practical use cases. Check the listed amounts against the source when updating a pick. Affiliated promotions appear separately. The contributor link leads to the complete GitHub contributors list.

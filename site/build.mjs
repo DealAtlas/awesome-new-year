@@ -1,3 +1,4 @@
+import { firstSeen, overview, readmeTop, summary, policy, feeds } from './overview.mjs'
 import { profiles, makeDirectory, owner, linkCategories } from './profiles.mjs'
 import { availability, feature, highlights, updateDetails } from './rackvector.mjs'
 import { rotate, boundary } from './season.mjs'
@@ -9,14 +10,14 @@ const now = Date.now()
 const publish = process.argv.includes('--rotate')
 const state = await availability(now, publish, source)
 console.log('RackVector Starter:', state)
-const readme = linkCategories(rotate(feature(source, state), now))
+const rotated = linkCategories(rotate(feature(source, state), now))
 async function documentSource(path) {
   const original = await readFile(path, 'utf8')
   const updated = updateDetails(original, state)
   if (publish && original !== updated) await writeFile(path, updated)
   return updated
 }
-const [intro, ...sections] = readme.split(/^## /m)
+const [intro, ...sections] = rotated.split(/^## /m)
 const entries = profiles(sections)
 const brandDirectory = await makeDirectory(entries, publish)
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
@@ -27,6 +28,9 @@ let seasonal = 0
 let position = 0
 const items = []
 const categories = []
+const records = []
+const added = firstSeen()
+const plain = text => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*|`/g,'')
 
 function inline(cell) {
   marked.walkTokens(cell.tokens, token => {
@@ -46,10 +50,7 @@ const directory = sections.map(section => {
   const id = slug(name)
   if (id === 'expired-offers') return '<p><a href="https://github.com/DealAtlas/awesome-new-year#expired-offers">Browse expired offers on GitHub ↗</a></p>'
   const standard = !['upcoming', 'ongoing-cloud-credits'].includes(id)
-  if (standard) {
-    seasonal += table.rows.length
-    if (!intro.includes(`[${name} (${table.rows.length})](#${id})`)) throw Error('Check category count for ' + name)
-  }
+  if (standard) seasonal += table.rows.length
   categories.push(`<option value="${escape(id)}">${escape(name)} (${table.rows.length})</option>`)
   const rows = table.rows.map(cells => {
     const product = cells[0].tokens[0]
@@ -58,13 +59,23 @@ const directory = sections.map(section => {
     if (!key || ids.has(key)) throw Error('Duplicate or invalid product ' + key)
     ids.add(key)
     items.push({ '@type': 'ListItem', position: ++position, name: product.text, url: product.href })
+    const values = cells.map(c => plain(c.text))
     const checked = inline(cells.pop())
     const [title, offer, terms, deadline] = cells.map(inline)
     const window = id === 'upcoming' ? cells[2].text.split(' to ') : []
     const start = window.length ? boundary(window[0], true) : 0
     const end = deadline || window.length ? boundary(window[1] || cells[3].text) : 0
     const date = window.length ? terms : deadline && 'Ends ' + deadline
-    return `<article id="${key}" data-start="${start}" data-end="${end}">
+    const record = {
+      id: key, name: product.text, source: product.href, brand: owner(product.text).slug,
+      category: name, categoryId: id, price: values[1], terms: window.length ? '' : values[2],
+      deadline: window[1] || (deadline ? values[3] : null), checked: values.at(-1),
+      checkedAt: Date.parse((values.at(-1).match(/[A-Z][a-z]{2} \d{1,2}, \d{4}/)?.[0] || '') + ' UTC'),
+      status: standard ? 'seasonal' : window.length ? 'upcoming' : 'ongoing',
+      added: added.get(product.text) || 0, start, end
+    }
+    records.push(record)
+    return `<article data-added="${record.added}" id="${key}" data-start="${start}" data-end="${end}">
       <div class="product">${title.replace(' · ', '<br>')}<br><a class="brandlink" href="deals/${owner(product.text).slug}/">View details →</a></div>
       <div class="price">${offer}</div>
       <div class="terms">${id === 'upcoming' ? '' : terms}</div>
@@ -74,14 +85,18 @@ const directory = sections.map(section => {
   })
   return `<section data-category="${escape(id)}"><h2>${escape(name)}</h2>${rows.join('\n')}</section>`
 }).join('\n')
-if (!intro.includes(`**${seasonal} seasonal deals**`)) throw Error('Update the seasonal total')
+const view = overview(records, now)
+if (view.active.length !== seasonal) throw Error('Incorrect seasonal count')
+const readme = readmeTop(intro, records, entries, view, sections.some(s => s.startsWith('Expired offers\n')))
+  + sections.map(section => '## ' + section).join('')
+const picks = view.picks.length ? `<aside class="picks"><h2>Editor’s picks</h2><div>${view.picks.map(p =>
+  `<a data-end="${p.end}" href="deals/${p.brand}/"><strong>${escape(p.name)}</strong><b>${escape(p.price)}</b><span>${escape(p.goal)}</span></a>`).join('')}</div></aside>` : ''
 
 const repo = process.env.GITHUB_REPOSITORY || 'DealAtlas/awesome-new-year'
 const base = (process.env.PAGE_URL || 'https://dealatlas.github.io/awesome-new-year/').replace(/\/+$/, '') + '/'
 const title = 'Awesome New Year Deals 2027 | Software, AI and VPS promo codes'
 const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList',
   name: title, itemListElement: items }).replaceAll('<', '\\u003c')
-const details = intro.split('\n').find(line => line.startsWith('**2027 edition'))
 const brandMark = await readFile('brand/dealatlas.svg', 'utf8')
 const css = await readFile('site/style.css', 'utf8')
 const script = await readFile('site/filter.js', 'utf8')
@@ -98,11 +113,12 @@ const layout = `<!doctype html>
 <link rel="icon" type="image/svg+xml" href="${escape(base)}dealatlas.svg">
 <link rel="apple-touch-icon" href="${escape(base)}avatar.png">
 <meta name="google-site-verification" content="VzILJymI7P5JiiFO3XYhMuL94gh35xcSUf-L8z1qBkg">
+<link rel="alternate" type="application/rss+xml" title="DealAtlas New Year Deals" href="${escape(base)}feed.xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="${escape(intro.split('\n')[2])}">
+<meta name="description" content="${escape(summary)}">
 <meta property="og:title" content="${title}">
-<meta property="og:description" content="${escape(intro.split('\n')[2])}">
+<meta property="og:description" content="${escape(summary)}">
 <meta property="og:image" content="${escape(base)}dealatlas-2027.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -119,23 +135,24 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 </header>
 <main>
 <h1>New Year Deals <em>2027</em></h1>
-<p>${escape(intro.split('\n')[2])}</p>
+<p>${escape(summary)}</p>
 <nav><a href="deals/">Browse ${entries.length} brands →</a>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
-${highlights(state)}
 <div class="tools" hidden>
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
 <select aria-label="Category"><option value="">All categories</option>${categories.join('')}</select>
 <select id="when" aria-label="Offer type">
-<option value="">All offers</option><option value="soon">Ending in 72 hours</option>
+<option value="">All offers</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
 <option value="credits">Free credits</option></select>
 <button id="share">Share view ↗</button>
 </div>
+${picks}
+${highlights(state)}
 <div class="summary"><output aria-live="polite"></output><button id="reset" hidden>Clear filters</button></div>
-<small>${marked.parseInline(details)}</small>
+<small>${escape(policy)}</small>
 ${directory}
 </main>
-<footer><a href="#">Back to top ↑</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
+<footer><a href="#">Back to top ↑</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
 </body></html>`
@@ -154,7 +171,7 @@ async function page(folder, markdown, description, kind = 'guide') {
     .replace('<table>', () => input + '<table>')
   const html = layout.replaceAll(escape(base) + '"', escape(base + folder) + '"')
     .replaceAll(title, () => heading + (kind === 'guide' ? ' | New Year Deals 2027' : ' | DealAtlas'))
-    .replaceAll(escape(intro.split('\n')[2]), () => escape(description))
+    .replaceAll(escape(summary), () => escape(description))
     .replace(/<script type="application\/ld\+json">.*?<\/script>/, '')
     .replace(/<main>[\s\S]*?<\/main>/, () => `<main class="guide ${kind}">
     <a href="${back}">← All deals</a>${crumb}
@@ -172,6 +189,9 @@ for (const b of entries) {
   const markdown = b.slug === 'rackvector' ? await documentSource('deals/rackvector/README.md') : b.md
   await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand')
 }
+const {rss, json} = feeds(records, view, base)
+await writeFile('dist/feed.xml', rss)
+await writeFile('dist/deals.json', json)
 await writeFile('dist/index.html', layout)
 const social = await readFile('brand/social.png')
 await writeFile('dist/share.png', social)
