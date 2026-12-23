@@ -49,7 +49,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[RackVector Starter VPS](deals/rackvector/) (Dec 23) · [RackVector Yearly GPU](deals/rackvector/) (Dec 23) · [Acon Digital](deals/acon-digital/) (Dec 22) · [Adapt Cloud](deals/adapt-cloud/) (Dec 22) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[Arahoster hosting](deals/arahoster/) (Dec 23) · [Arahoster VPS](deals/arahoster/) (Dec 23) · [Arahoster WHMCS tools](deals/arahoster/) (Dec 23) · [DomainMarket new hosting](deals/domainmarket/) (Dec 23) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
