@@ -1,4 +1,4 @@
-export const start = Date.parse('2026-12-23T13:00:00Z')
+export const start = Date.parse('2026-12-23T08:05:00Z')
 export const end = Date.parse('2027-01-10T13:00:00Z')
 const url = 'https://rackvector.com/awesome-ny'
 const plan = 'RackVector Starter VPS'
@@ -6,7 +6,7 @@ const terms = 'Use `AWESOME-NY` for 20% off and 18 bonus months on the three-yea
 const price = '**$0.99/mo effective** · $53.60 upfront for 54 months. 2 GB RAM, 20 GB NVMe at eligible locations.'
 const product = '[' + plan + '](' + url + ') · AMD EPYC Milan'
 const status = {
-  preview: 'Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time',
+  preview: 'Preview · Scheduled for Dec 23, 2026 at 19:05 Sydney time',
   open: 'Starter available at last check · Ends Jan 10, 2027, Sydney time',
   pending: 'Availability unconfirmed · Check RackVector before ordering',
   closed: 'All 100 offers claimed',
@@ -16,7 +16,7 @@ const status = {
 export function detect(html) {
   if (html.includes('All 100 offers claimed')) return 'closed'
   if (html.includes('Campaign preview')) return 'pending'
-  const starter = html.match(/<article\b[^>]*>[^]*?<\/article>/g)?.find(card => card.includes('Choose Starter'))
+  const starter = html.replaceAll('<!-- -->', '').match(/<article\b[^>]*>[^]*?<\/article>/g)?.find(card => card.includes('Choose Starter'))
   return starter?.includes('/checkout/core-vps-pro-2?') && starter.includes('offer=awesome-ny') &&
     starter.includes('$53.60') && starter.includes('$0.99') ? 'open' : 'pending'
 }
@@ -65,7 +65,7 @@ export function feature(source, state) {
     })
   }
   if (closed) return result
-  const upcoming = '| ' + product + ' | ' + price + ' `AWESOME-NY` · ' + label + ' | Dec 24 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |'
+  const upcoming = '| ' + product + ' | ' + price + ' `AWESOME-NY` · ' + label + ' | Dec 23 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |'
   if (!result.includes('## Upcoming\n')) {
     result = result.replace('## Ongoing cloud credits', '## Upcoming\n\n| Product | Announced offer | Deal window | Source check |\n| --- | --- | --- | --- |\n\n## Ongoing cloud credits')
   }
