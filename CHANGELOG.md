@@ -9,3 +9,5 @@ Opened the 2027 edition with 50 seasonal listings, one scheduled promotion and a
 Replaced the Linux-Core example with the Pro plans shown on RackVector’s offer page. Updated the domain and VPS total and added a comparison of all three prepaid terms.
 
 Published the 2027 edition under DealAtlas. Added direct links for budget, deadline and licence filters, plus guidance for reporting prices without sharing private order details.
+
+Added Featured Exclusive Deals and a [RackVector price comparison](deals/rackvector/) covering 12 VPS prices and six yearly GPU plans. The $0.99 monthly equivalent requires $53.60 upfront. Starter stays outside the active count until the seller lists the matching order link. GPU rentals now have their own category.

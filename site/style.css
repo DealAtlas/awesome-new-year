@@ -45,3 +45,25 @@ article > div { overflow-wrap: anywhere; }
 .guide p { margin-top: 20px; }
 table { display: block; overflow: auto; border-collapse: collapse; }
 th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); }
+.exclusive { margin: 0 0 28px; }
+.exclusive h2 { margin: 0; border: 0; font-size: 20px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; margin-bottom: 8px; }
+.cards > a { display: grid; gap: 6px; padding: 20px 22px; border-radius: 12px; text-decoration: none; color: var(--ink); background: #e5ebff; border: 1px solid #cbd5ff; }
+.cards > a:last-child { background: #e0f3eb; border-color: #bedecd; }
+.cards > a:hover, .cards > a:focus-visible { outline: 2px solid var(--blue); }
+.cards b { font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+.cards b::after { content: ' ↗'; float: right; font-size: 18px; }
+.cards strong { font: bold clamp(26px, 3vw, 37px)/1.15 Georgia, serif; letter-spacing: -.04em; }
+.cards code { display: inline-block; margin: 5px 0; padding: 3px 8px; background: #fff; border-radius: 4px; font-weight: bold; }
+.cards small { color: #354152; }
+.guide blockquote { margin: 18px 0; padding: 14px 18px; background: #e5ebff; border-left: 4px solid var(--blue); }
+.guide blockquote p { margin: 0; font-size: 16px; }
+.guide h2 { scroll-margin-top: 20px; }
+.guide table { background: white; }
+.guide th { background: #e9edfb; }
+.guide td { white-space: nowrap; }
+@media(max-width: 760px) {
+  .cards > a { padding: 16px; }
+  .cards { gap: 10px; }
+  .guide th, .guide td { padding: 10px; font-size: 14px; white-space: normal; min-width: 76px; }
+}

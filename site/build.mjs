@@ -1,14 +1,24 @@
+import { availability, feature, highlights, updateDetails } from './rackvector.mjs'
 import { rotate, boundary } from './season.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { marked } from 'marked'
 
 const source = await readFile('README.md', 'utf8')
 const now = Date.now()
-const readme = rotate(source, now)
+const publish = process.argv.includes('--rotate')
+const state = await availability(now, publish, source)
+console.log('RackVector Starter:', state)
+const readme = rotate(feature(source, state), now)
+async function documentSource(path) {
+  const original = await readFile(path, 'utf8')
+  const updated = updateDetails(original, state)
+  if (publish && original !== updated) await writeFile(path, updated)
+  return updated
+}
 const [intro, ...sections] = readme.split(/^## /m)
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;')
-const slug = name => name.toLowerCase().replaceAll(' ', '-')
+const slug = name => name.toLowerCase().replaceAll('&', '').replaceAll(' ', '-')
 const ids = new Set()
 let seasonal = 0
 let position = 0
@@ -102,6 +112,7 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 <h1>New Year Deals <em>2027</em></h1>
 <p>${escape(intro.split('\n')[2])}</p>
 <nav>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
+${highlights(state)}
 <div class="tools" hidden>
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
 <select aria-label="Category"><option value="">All categories</option>${categories.join('')}</select>
@@ -119,20 +130,24 @@ ${directory}
 <div role="status" hidden></div>
 <script>${script}</script>
 </body></html>`
-const articles = (await readFile('GUIDES.md', 'utf8')).split(/^## /m).slice(1)
+const articles = (await documentSource('GUIDES.md')).split(/^## /m).slice(1)
+guides.push({ slug: 'rackvector', label: 'RackVector VPS and GPU offers' })
+articles.push((await documentSource('deals/rackvector/README.md')).slice(2))
 const urls = [base]
 for (const [index, guide] of guides.entries()) {
-  const folder = '2027/' + guide.slug + '/'
+  const folder = (guide.slug === 'rackvector' ? 'deals/' : '2027/') + guide.slug + '/'
   const heading = escape(articles[index].split('\n')[0])
-  const description = escape(guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
+  const description = guide.slug === 'rackvector'
+    ? 'Compare RackVector VPS prices for 18, 36 and 54 months, plus annual GPU rental discounts, first invoices and renewal rates.'
+    : escape(guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
   const html = layout.replaceAll(escape(base) + '"', escape(base + folder) + '"')
-    .replaceAll(title, heading + ' | New Year Deals 2027')
+    .replaceAll(title, heading + (guide.slug === 'rackvector' ? ' | DealAtlas' : ' | New Year Deals 2027'))
     .replaceAll(escape(intro.split('\n')[2]), description)
     .replace(/<script type="application\/ld\+json">.*?<\/script>/, '')
     .replace(/<main>[\s\S]*?<\/main>/, () => `<main class="guide">
     <a href="../../index.html">← All deals</a>
     <p>Price snapshot · December 23, 2026 · USD before taxes. Promotions may have ended.</p>
-    ${marked.parse('# ' + articles[index])}</main>`)
+    ${marked.parse('# ' + articles[index]).replace(/<h2>(Linux VPS|Dedicated GPUs)<\/h2>/g, (_, name) => `<h2 id="${slug(name)}">${name}</h2>`)}</main>`)
     .replace(/<script>[\s\S]*?<\/script>/, '')
   await mkdir('dist/' + folder, { recursive: true })
   await writeFile('dist/' + folder + 'index.html', html)

@@ -11,23 +11,27 @@ A first-month discount applies to one invoice. For monthly plans, add eleven ren
 | [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) | $1 | $11.99 monthly from month two | $132.89 |
 | [OwnWebServers Linux VPS-II](https://ownwebservers.com/vps-new-year-offer) | $4.50 | $9 monthly from month two | $103.50 |
 | [Truobox Pro M](https://www.truobox.com/en/new-year/) | $83.40 | $83.40 after 12 months | $83.40 |
-| [RackVector Pro 2 GB](https://rackvector.com/year-end-special) | $38 | After 18 months with the bonus | $38 |
+| [RackVector Year-End, 10 GB NVMe](https://rackvector.com/year-end-special) | $38 | Standard rate after 18 months | $38 |
+| [RackVector Starter, 18 months](https://rackvector.com/awesome-ny) | $30.40 | Standard rate after 18 months | $30.40 |
+| [RackVector Starter, 54 months](https://rackvector.com/awesome-ny) | $53.60 | Standard rate after 54 months | $53.60 |
 
-The $1 option costs $29.39 more over a year than the $4.50 option. For a one-month experiment it saves $3.50. Compare RAM, region and cancellation terms before choosing. These plans have different hardware and billing terms.
+The $1 first-month plan costs $29.39 more over a year than the $4.50 introductory plan. For a one-month experiment it saves $3.50. Compare the RAM, location and cancellation terms too.
 
-### What does another $29 buy on the same VPS?
+### How much do you actually pay for a $0.99 VPS?
 
-On [RackVector Pro 2 GB](https://rackvector.com/year-end-special), moving from $38 to $67 upfront adds 36 months of service with the bonus. All three terms include one fair-shared AMD EPYC Milan core, 10 GB NVMe and 1 TB of monthly transfer.
+> **AWESOME-NY** · Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time.
 
-| Paid term | Bonus | Total service | Due upfront | Effective monthly cost |
-| --- | --- | --- | --- | --- |
-| 12 months | 6 months | 18 months | $38 | $2.11 |
-| 24 months | 12 months | 36 months | $58 | $1.61 |
-| 36 months | 18 months | 54 months | $67 | $1.24 |
+The advertised $0.99 is **$53.60 divided by 54 months**, rounded to cents. If you stop using the server after a year, you have spent $4.47 per month of actual use. The 18-month option costs $23.20 less upfront for the same Starter hardware.
 
-The $67 option only beats the $38 option on cost per month used if you use at least 32 months, assuming you use all 18 months of the shorter plan. For twice the RAM, the 4 GB plan costs $100 for 54 months ($1.85 per month effective).
+| Paid months | Bonus months | Total service | Cash due | Cost per month if fully used |
+| ---: | ---: | ---: | ---: | ---: |
+| 12 | 6 | 18 months | $30.40 | $1.69 |
+| 24 | 12 | 36 months | $46.40 | $1.29 |
+| 36 | 18 | 54 months | $53.60 | $0.99 |
 
-The offer ends Dec 30, 2026, Sydney time. It covers the first eligible purchase or renewal for one VPS per account. Send support your order number after payment to claim the bonus. Regular billing resumes after the extended term.
+Going from 36 to 54 months of service costs another $7.20. That works out to $0.40 for each of the 18 extra months if you use them all.
+
+[Compare all four VPS plans](https://dealatlas.github.io/awesome-new-year/deals/rackvector/#linux-vps). Starter includes 2 GB RAM and promotional 20 GB NVMe at eligible locations. The separate $38 Year-End offer has 10 GB NVMe and requires a support request for the bonus by the seller’s terms. Its payment deadline is Dec 30, 2026. The DealAtlas offer ends Jan 10, 2027 or after 100 redemptions. Both dates use Sydney time.
 
 ## When does a lifetime software licence pay off?
 
