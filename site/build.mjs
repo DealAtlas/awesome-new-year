@@ -75,8 +75,9 @@ const directory = sections.map(section => {
       added: added.get(product.text) || 0, start, end
     }
     records.push(record)
-    return `<article data-added="${record.added}" id="${key}" data-start="${start}" data-end="${end}">
-      <div class="product">${title.replace(' · ', '<br>')}<br><a class="brandlink" href="deals/${owner(product.text).slug}/">View details →</a></div>
+    return `<article data-specs="${escape(values[0].split(' · ').slice(1).join(' · ') || name)}" data-kind="${record.status}" data-added="${record.added}" id="${key}" data-start="${start}" data-end="${end}">
+      <div class="product">${title.replace(' · ', '<br>')}<br><a class="brandlink" href="deals/${owner(product.text).slug}/">View details →</a>
+      <div class="actions" hidden><button class="save" aria-pressed="false">☆ Save</button><button class="compare" aria-pressed="false">+ Compare</button></div></div>
       <div class="price">${offer}</div>
       <div class="terms">${id === 'upcoming' ? '' : terms}</div>
       <div class="date">${date || 'Ongoing'}<br><small>${checked}</small></div>
@@ -143,11 +144,22 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 <select id="when" aria-label="Offer type">
 <option value="">All offers</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
-<option value="credits">Free credits</option></select>
+<option value="saved">Saved deals</option><option value="credits">Free credits</option></select>
 <button id="share">Share view ↗</button>
+</div>
+<div id="shortcuts" hidden><button id="saved">Saved (0)</button><button id="choose">Compare deals</button><small>Saved on this device</small></div>
+<div id="pulse" hidden>
+<div id="trending"><div class="line"><h2>Trending deals</h2><div><button data-period="day" aria-pressed="true">24h</button><button data-period="week" aria-pressed="false">7d</button></div></div>
+<div id="popular">Loading rankings…</div><small>Ranked by seller clicks. <a href="https://github.com/DealAtlas/awesome-new-year#how-trending-works">How it works</a></small></div>
+<div><div class="line"><h2>Recently added</h2><a href="#type=recent">Last 7 days →</a></div><div id="latest"></div></div>
+<div><div class="line"><h2>Ending soon</h2><a href="#type=soon">Next 72h →</a></div><div id="closing"></div></div>
 </div>
 ${picks}
 ${highlights(state)}
+<div id="tray" hidden><span></span><button id="review">Compare</button><button id="clear">Clear</button></div>
+<dialog aria-labelledby="compare-title"><div class="line"><h2 id="compare-title">Compare deals</h2><button id="close">Close ×</button></div>
+<label>Add up to four offers <select id="add"></select></label>
+<div id="matrix"></div><div class="line"><button id="link">Copy comparison link</button><small id="feedback" role="status"></small></div></dialog>
 <div class="summary"><output aria-live="polite"></output><button id="reset" hidden>Clear filters</button></div>
 <small>${escape(policy)}</small>
 ${directory}

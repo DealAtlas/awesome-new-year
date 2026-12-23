@@ -2,6 +2,8 @@
 
 ## December 23, 2026
 
+Added 24-hour and 7-day click rankings, weekly additions and 72-hour countdowns. Visitors can save deals locally and share side-by-side comparisons of up to four offers.
+
 Added RackVector’s $500 first-year discount on yearly dedicated GPU rentals.
 
 Opened the 2027 edition with 50 seasonal listings, one scheduled promotion and a GPU credit program. Added comparisons for server rentals, lifetime licences and team software. [Review the pricing examples](GUIDES.md).

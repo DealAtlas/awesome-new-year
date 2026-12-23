@@ -17,7 +17,7 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 | ☁️ [Hosting and domains (11)](#hosting-and-domains) | 📋 [Business and productivity (8)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (1)](#gpu--ai-infrastructure) | 📚 [Learning (3)](#learning) |
 
-[Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
+[Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
 
 ### Editor’s picks
 
@@ -204,6 +204,12 @@ Include the seller’s public offer, upfront price, renewal terms, eligibility a
 **What if a code fails?** Check the region, plan and billing period. Report the problem with the source link and the amount shown before payment.
 
 **Do I need to star this repo?** No. Star it if you want to find it again, or [follow the RSS feed](https://dealatlas.github.io/awesome-new-year/feed.xml) for seasonal offers.
+
+### How Trending works
+
+[Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) ranks active seasonal offers by clicks on seller names in the directory and comparison table over the last 24 hours or 7 days. We count a deal once per page load. One visitor may click again after reloading. Purchases are not tracked. The counter stores totals by minute and offer for up to 7 days plus one cleanup hour. Cloudflare processes requests and limits repeated submissions by IP.
+
+Use **Save** to bookmark offers in this browser. Use **Compare** on two to four offers and **Copy comparison link** to share your selection. The link includes only the deal IDs and opens the latest available terms.
 
 ### Contributors and reuse
 

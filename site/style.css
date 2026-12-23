@@ -27,7 +27,7 @@ code { background: #e6eafa; color: #172f99; padding: 2px 4px; }
 .copy, #reset { color: var(--blue); background: none; border: none; padding: 0; align-self: start; }
 .copy { font-size: 23px; }
 button:hover { text-decoration: underline; }
-[role=status] { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: white; padding: 10px 22px; border-radius: 8px; }
+body > [role=status] { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: white; padding: 10px 22px; border-radius: 8px; }
 @media(max-width: 760px) {
   header { font-size: 11px; }
   .tools { flex-wrap: wrap; }
@@ -100,3 +100,48 @@ th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); 
 .picks b { color: var(--blue); float: right; }
 .picks span { display:block; color:#525866; font-size:14px; }
 footer { flex-wrap:wrap; gap:12px; }
+
+#shortcuts,.actions,.line,#tray { display:flex;align-items:center;gap:8px;flex-wrap:wrap }
+#shortcuts { margin:12px 0 24px }
+#shortcuts small { margin-left:auto }
+.actions { margin-top:10px;gap:5px }
+.actions button,#shortcuts button,#pulse button,dialog button,#tray button { font-size:14px;font-weight:600;padding:7px 10px;color:var(--blue);background:white }
+.actions button { font-size:13px;padding:6px }
+button[aria-pressed=true],#pulse button[aria-pressed=true],#link,#review,#saved[aria-pressed=true] { color:white;background:var(--blue);border-color:var(--blue) }
+button:disabled { opacity:.5;cursor:default }
+.line { justify-content:space-between }
+.line h2 { font-size:19px;margin:0;border:none;padding:0 }
+#pulse { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px;color:#525866 }
+#pulse > div { border:1px solid var(--line);border-radius:12px;padding:15px;background:#f8faff;scroll-margin-top:16px }
+#pulse .line { color:var(--ink);margin-bottom:12px;min-height:30px }
+#pulse button { padding:4px 8px;font-size:12px }
+#pulse small { display:block;font-size:12px }
+#popular + small { margin-top:10px }
+#pulse > div > div:not(.line) > div { display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid #dde3ef;padding:6px 0 }
+#pulse a { text-decoration:none;font-weight:bold;overflow-wrap:anywhere }
+#pulse a:hover { text-decoration:underline }
+#pulse time,#pulse small { flex-shrink:0 }
+time { font-variant-numeric:tabular-nums;color:#a5410a }
+#tray { position:sticky;top:6px;z-index:2;justify-content:center;background:#101d44;color:white;padding:10px;border-radius:10px;font-size:14px }
+article { scroll-margin-top:90px }
+article:has(.compare[aria-pressed=true]) { background:#f3f6ff }
+dialog { border:0;border-radius:16px;width:min(1000px,95vw);max-width:95vw;color:var(--ink);padding:22px }
+dialog::backdrop { background:#101d4480 }
+dialog select { max-width:100%;padding:8px }
+dialog label { display:block;margin:14px 0 }
+#matrix { overflow:auto;margin:18px 0;font-size:15px }
+#matrix table { display:table;width:100%;table-layout:fixed }
+#matrix th,#matrix td { vertical-align:top;overflow-wrap:anywhere }
+#matrix th:first-child { width:108px;background:#f3f6ff;position:sticky;left:0 }
+#matrix button { border:0;font-size:12px;padding:4px 0 }
+#matrix .price { color:#193898 }
+#matrix tr:first-child th { border-bottom:2px solid var(--blue) }
+@media(max-width:980px) {
+ #pulse { grid-template-columns:1fr }
+ #matrix table { table-layout:auto }
+ #matrix td { min-width:160px }
+ #matrix th:first-child { min-width:80px;max-width:80px;font-size:13px }
+ dialog { padding:14px }
+ #matrix td,#matrix th { padding:8px }
+ #shortcuts small { margin-left:0 }
+}

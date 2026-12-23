@@ -68,6 +68,7 @@ export function readmeTop(intro, records, entries, view, archived) {
   const mini = (rows, date) => rows.slice(0,4).map(r => `[${r.name}](deals/${r.brand}/) (${date(r)})`).join(' · ')
   const latest = Math.max(0,...records.map(r => r.checkedAt || 0))
   const quick = [
+    '[Trending deals](' + website + '#trending)', '[Compare deals](' + website + '#compare)', '[Saved deals](' + website + '#type=saved)',
     '[Under $25 upfront](' + website + '#type=cheap)', '[One-time purchases](' + website + '#type=once)',
     '[Ending in 72 hours](' + website + '#type=soon)', '[GPU credits](#ongoing-cloud-credits)',
     ...(records.some(r => r.status === 'upcoming') ? ['[Upcoming deals](#upcoming)'] : []),
