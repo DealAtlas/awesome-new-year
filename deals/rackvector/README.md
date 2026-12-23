@@ -10,7 +10,7 @@ Compare four AMD EPYC Linux VPS plans and six dedicated GPUs. RackVector is affi
 
 ## Linux VPS
 
-> **AWESOME-NY** · Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time.
+> **AWESOME-NY** · Starter available at last check · Ends Jan 10, 2027, Sydney time.
 
 **$0.99/month effective** means paying **$53.60 upfront** for Starter. You pay for 36 months at 20% off and receive another 18 months. The monthly figure is rounded. There is no $0.99 monthly payment option.
 

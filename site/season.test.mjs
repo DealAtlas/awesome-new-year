@@ -25,6 +25,7 @@ import { start, end, feature, detect, updateDetails } from './rackvector.mjs'
 test('a live price requires a Starter order link and a matching price', () => {
   const card = '<article>$0.99 $53.60 <a href="/checkout/core-vps-pro-2?term=36&amp;offer=awesome-ny&amp;location=ams">Choose Starter</a></article>'
   assert.equal(detect(card), 'open')
+  assert.equal(detect(card.replace('Choose Starter','Choose <!-- -->Starter')), 'open')
   assert.equal(detect(card.replace('$53.60','$59.00')), 'pending')
   assert.equal(detect('Campaign preview' + card), 'pending')
   assert.equal(detect('All 100 offers claimed'), 'closed')
