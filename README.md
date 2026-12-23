@@ -4,7 +4,7 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 
 **51 seasonal deals** · [Upcoming deals](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
-**[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
+**[Browse all brands A–Z](deals/)** · **[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
 
 <!-- featured -->
 ### Featured Exclusive Deals
@@ -45,6 +45,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [Revoye](https://degird.com/blog/degird-new-year-deals-2027) · model API and desktop app | **60% off** paid plans | `NEWYEAR60`. Select a cloud or desktop plan before applying the code. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Flowvdo](https://degird.com/blog/degird-new-year-deals-2027) · Google Flow video workflow | **60% off** paid plans | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 
+Brand guides · [Degird](deals/degird/) · [Synium Software](deals/synium/)
+
 [Back to categories](#browse-by-category)
 
 ## Developer tools
@@ -61,6 +63,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [Vitals](https://fore.studio/) · resource monitoring by app | **$14.99 once**, down from $49 | Requires macOS 15 or later. | Jan 8 | Listed Dec 23, 2026 |
 | [AtlasMCP Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress MCP integration | **From $4.19 for the first month**, then $5.99/mo | `XMAS2026`. New customers. The code takes 30% off the first payment for eligible licences. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [E-ICEBLUE Spire](https://www.e-iceblue.com/christmas-sale.html) · document SDKs | **10% off** eligible SDKs and bundles | `GIFT10`. Buy directly from E-ICEBLUE. | Jan 15 | Listed Dec 23, 2026 |
+
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Themewinter](deals/themewinter/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -79,6 +83,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [ALTN Hosting](https://www.altnhosting.com/hosting-deals/) · Linux VPS and dedicated servers | **10% off** the first monthly or annual term | Follow the offer page's checkout link. Regular-price renewal. Listed prices exclude GST. | Jan 10 · India time | Listed Dec 23, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/)
+
 [Back to categories](#browse-by-category)
 
 ## GPU & AI Infrastructure
@@ -86,6 +92,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
 | [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$999 first year** on RTX 4090, down from $1,499 | `AWESOME-GPU` takes $500 off the first invoice of a yearly GPU order on six models, entered at checkout. First year only. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout |
+
+Brand guides · [RackVector](deals/rackvector/)
 
 [Compare all six GPUs](deals/rackvector/#dedicated-gpus) · [AMD developer credits](#ongoing-cloud-credits) · [Back to categories](#browse-by-category)
 
@@ -98,6 +106,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [PaneFlow](https://paneflow.com/blog/christmas-new-year-sale-2027) · presentations and interactive slides | **$48 once** for Solo Lifetime, down from $96 | Auto-applied. Solo subscriptions also drop to $4/mo or $24/year, with the discount retained while subscribed. | Jan 8 | Listed Dec 23, 2026 |
 | [Tubeup](https://degird.com/blog/degird-new-year-deals-2027) · desktop YouTube publishing automation | **$29.60 once**, down from $74 | `NEWYEAR60`. Price is for the Solo licence on one device. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [TT Odellia](https://typetype.org/fonts/tt-odellia/) · 16-style serif family | **From $19.50** for one style or **$99.50** for the family | 50% off listed prices. Cost varies with usage rights and licence term. | Jan 15 | Listed Dec 23, 2026 |
+
+Brand guides · [Degird](deals/degird/) · [PaneFlow](deals/paneflow/) · [Synium Software](deals/synium/) · [TypeType](deals/typetype/)
 
 [Back to categories](#browse-by-category)
 
@@ -115,6 +125,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [McDSP upgrades](https://www.pluginboutique.com/deals/24795) · audio plugins | **Up to 88% off** | Eligible v6 owners upgrading to v7 through Plugin Boutique. | Jan 8 | Listed Dec 23, 2026 |
 | [Tokyo Dawn Labs](https://www.pluginboutique.com/deals/24929) · mixing and mastering plugins | **Up to 70% off** | Plugin Boutique sale. The retailer advertises selected plugins from £8 or $9, depending on storefront. | Jan 8 | Listed Dec 23, 2026 |
 
+Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiothing/) · [Eventide](deals/eventide/) · [Fore Studio](deals/fore/) · [IK Multimedia](deals/ik-multimedia/) · [McDSP](deals/mcdsp/) · [Melody Sauce](deals/melody-sauce/) · [Soundtoys](deals/soundtoys/) · [Tokyo Dawn Labs](deals/tokyo-dawn-labs/)
+
 [Back to categories](#browse-by-category)
 
 ## Business and productivity
@@ -130,6 +142,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [AtlasVoice Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress text to speech | **$41.30 first year** or **$139.30 lifetime** | `XMAS2026`. New customers, one site, first payment only. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Cliezoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · WordPress client portal | **60% off** Pro | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/)
+
 [Back to categories](#browse-by-category)
 
 ## Learning
@@ -140,6 +154,8 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [pointblank Basic Audio Programming](https://www.pluginboutique.com/deals/24989) · four-hour course | **£14.99** advertised UK sale price | Sold through Plugin Boutique. Use your storefront for the local price. | Jan 4 | Listed Dec 23, 2026 |
 | [Slanted Warehouse Sale](https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/) · design books and magazines | **From €5** | Selected physical publications, online while supplies last. | Jan 6 | Listed Dec 23, 2026 |
 
+Brand guides · [Great Learning](deals/great-learning/) · [pointblank](deals/pointblank/) · [Slanted](deals/slanted/)
+
 [Back to categories](#browse-by-category)
 
 ## Upcoming
@@ -149,11 +165,15 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [RackVector Starter VPS](https://rackvector.com/awesome-ny) · AMD EPYC Milan | **$0.99/mo effective** · $53.60 upfront for 54 months. 2 GB RAM, 20 GB NVMe at eligible locations. `AWESOME-NY` · Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time | Dec 24 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
 
+Brand guides · [CopVPN](deals/copvpn/) · [RackVector](deals/rackvector/)
+
 ## Ongoing cloud credits
 
 | Program | Credit | Eligibility | Source check |
 | --- | --- | --- | --- |
 | [AMD Developer Cloud](https://www.amd.com/en/developer/resources/technical-articles/2026/deploying-modelscope-models-on-amd.html) | **$100** in GPU cloud credit | Qualified AMD AI Developer Program members. AMD publishes this as a standing benefit. | Listed Dec 23, 2026 |
+
+Brand guides · [AMD Developer Cloud](deals/amd/)
 
 ## Submit a deal
 

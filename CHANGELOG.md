@@ -11,3 +11,5 @@ Replaced the Linux-Core example with the Pro plans shown on RackVector’s offer
 Published the 2027 edition under DealAtlas. Added direct links for budget, deadline and licence filters, plus guidance for reporting prices without sharing private order details.
 
 Added Featured Exclusive Deals and a [RackVector price comparison](deals/rackvector/) covering 12 VPS prices and six yearly GPU plans. The $0.99 monthly equivalent requires $53.60 upfront. Starter stays outside the active count until the seller lists the matching order link. GPU rentals now have their own category.
+
+Published a [brand directory](deals/) covering 34 brands. Each listing now leads to a guide with redemption steps, a cost or eligibility comparison and source links. Expired listings retain their guide URLs.

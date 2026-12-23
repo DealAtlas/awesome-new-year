@@ -4,6 +4,10 @@ Compare four AMD EPYC Linux VPS plans and six dedicated GPUs. Prices are in USD 
 
 **[VPS plans](#linux-vps)** · **[Dedicated GPUs](#dedicated-gpus)** · [Check the VPS offer](https://rackvector.com/awesome-ny) · [Check the GPU offer](https://rackvector.com/awesome-gpu)
 
+## Year-End VPS
+
+[Standard Year-End offer](https://rackvector.com/year-end-special) · Through Dec 30, 2026, Sydney time. The 2 GB plan with 10 GB NVMe costs $38 for 18 months including the bonus. Send your order number to support after your first eligible purchase or renewal. One VPS per account. Compare the separate promotion below before paying.
+
 ## Linux VPS
 
 > **AWESOME-NY** · Preview · Scheduled for Dec 24, 2026 at 00:00 Sydney time.
@@ -53,4 +57,4 @@ At the listed rates, an RTX 4090 costs $999 for the first year and $1,499 for th
 
 Both promotions have a Jan 10, 2027 deadline in Sydney (12:59 UTC on Jan 10). The VPS promotion may close sooner. Prices reviewed Dec 23, 2026. The VPS figures come from the announced plans. GPU totals were visible at public checkout for one GPU. No purchase was made.
 
-[Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+[Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [All brands](../) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)

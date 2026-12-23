@@ -103,7 +103,7 @@ function track(event) {
 }
 document.addEventListener('click', event => {
   const link = event.target.closest('a')
-  if (link?.closest('article')) track('seller_click')
+  if (link?.closest('article')) track(link.classList.contains('brandlink') ? 'brand_click' : 'seller_click')
   if (link?.href.includes('/issues/new/')) track('open_submission')
 })
 setInterval(filter, 60000)

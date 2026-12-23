@@ -46,3 +46,26 @@ test('preview, launch, stock changes and expiration keep campaign rows separate'
   }
   assert.match(updateDetails('> **AWESOME-NY** · Preview','ended'), /Offer ended/)
 })
+
+import { profiles, linkCategories, owner } from './profiles.mjs'
+import { brands } from './brands.mjs'
+
+test('each published product has one guide, including scheduled and archived offers', () => {
+  let md = readFileSync('README.md','utf8')
+  for (const date of ['2026-12-23','2026-12-28','2027-01-02','2027-01-19']) {
+    const now = Date.parse(date + 'T05:00Z')
+    md = linkCategories(rotate(md, now))
+    assert.equal(linkCategories(md), md)
+    const entries = profiles(md.split(/^## /m).slice(1))
+    assert.equal(entries.length, brands.length)
+    assert.equal(entries.flatMap(entry => entry.rows).length, md.match(/^\| \[.*?\]\(https:\/\//gm).length)
+    for (const e of entries) {
+      assert.ok(e.rows.length)
+      for (const row of e.rows) assert.equal(owner(row.name).slug, e.slug)
+    }
+    if (date === '2027-01-19') {
+      assert.equal(entries.find(e => e.slug === 'amd').statuses, 'Ongoing')
+      assert.equal(entries.find(e => e.slug === 'namecheap').statuses, 'Archived')
+    }
+  }
+})
