@@ -52,3 +52,9 @@ Count all required payments before month 13 when comparing the first year. For l
 ## Featured campaigns
 
 The featured panel links to the same offers as the directory and does not increase the seasonal count. Disclose the project relationship next to featured offers. Maintain the RackVector summary in `site/rackvector.mjs` and the full comparison in `deals/rackvector/README.md`. The publishing workflow checks the vendor page during the sale. It treats a missing Starter checkout link or changed price as unconfirmed. Run `node --test site/season.test.mjs` before publishing.
+
+## Brand guides
+
+Each product in the main table maps to one brand in `site/brands.mjs`. Add the exact product label to its brand, or create a guide with a stable slug, an original buying example, redemption steps, renewal notes and a related brand. Keep observations separate from hypothetical prices. Add each product only once.
+
+Run `node site/build.mjs --rotate` to refresh the Markdown and HTML, then `node --test site/season.test.mjs`. Review the diff before submitting. Edit the main table and brand data rather than generated guide files. The RackVector comparison is maintained directly in `deals/rackvector/README.md` because it has a dedicated availability check. Keep the original URL and archive the listing at expiry.

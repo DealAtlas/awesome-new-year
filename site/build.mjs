@@ -1,3 +1,4 @@
+import { profiles, makeDirectory, owner, linkCategories } from './profiles.mjs'
 import { availability, feature, highlights, updateDetails } from './rackvector.mjs'
 import { rotate, boundary } from './season.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
@@ -8,7 +9,7 @@ const now = Date.now()
 const publish = process.argv.includes('--rotate')
 const state = await availability(now, publish, source)
 console.log('RackVector Starter:', state)
-const readme = rotate(feature(source, state), now)
+const readme = linkCategories(rotate(feature(source, state), now))
 async function documentSource(path) {
   const original = await readFile(path, 'utf8')
   const updated = updateDetails(original, state)
@@ -16,6 +17,8 @@ async function documentSource(path) {
   return updated
 }
 const [intro, ...sections] = readme.split(/^## /m)
+const entries = profiles(sections)
+const brandDirectory = await makeDirectory(entries, publish)
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;')
 const slug = name => name.toLowerCase().replaceAll('&', '').replaceAll(' ', '-')
@@ -62,7 +65,7 @@ const directory = sections.map(section => {
     const end = deadline || window.length ? boundary(window[1] || cells[3].text) : 0
     const date = window.length ? terms : deadline && 'Ends ' + deadline
     return `<article id="${key}" data-start="${start}" data-end="${end}">
-      <div class="product">${title.replace(' · ', '<br>')}</div>
+      <div class="product">${title.replace(' · ', '<br>')}<br><a class="brandlink" href="deals/${owner(product.text).slug}/">View details →</a></div>
       <div class="price">${offer}</div>
       <div class="terms">${id === 'upcoming' ? '' : terms}</div>
       <div class="date">${date || 'Ongoing'}<br><small>${checked}</small></div>
@@ -111,7 +114,7 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 <main>
 <h1>New Year Deals <em>2027</em></h1>
 <p>${escape(intro.split('\n')[2])}</p>
-<nav>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
+<nav><a href="deals/">Browse ${entries.length} brands →</a>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
 ${highlights(state)}
 <div class="tools" hidden>
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
@@ -131,27 +134,37 @@ ${directory}
 <script>${script}</script>
 </body></html>`
 const articles = (await documentSource('GUIDES.md')).split(/^## /m).slice(1)
-guides.push({ slug: 'rackvector', label: 'RackVector VPS and GPU offers' })
-articles.push((await documentSource('deals/rackvector/README.md')).slice(2))
 const urls = [base]
-for (const [index, guide] of guides.entries()) {
-  const folder = (guide.slug === 'rackvector' ? 'deals/' : '2027/') + guide.slug + '/'
-  const heading = escape(articles[index].split('\n')[0])
-  const description = guide.slug === 'rackvector'
-    ? 'Compare RackVector VPS prices for 18, 36 and 54 months, plus annual GPU rental discounts, first invoices and renewal rates.'
-    : escape(guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
+async function page(folder, markdown, description, kind = 'guide') {
+  const heading = escape(markdown.split('\n')[0].slice(2))
+  const depth = folder.split('/').length - 1
+  const back = '../'.repeat(depth)
+  const crumb = kind === 'brand' ? ' · <a href="../">All brands</a>' : ''
+  const input = kind === 'brands' ? '<div class="brand-search" hidden><input id="brand-filter" type="search" aria-label="Search brands and products" placeholder="Search brands and products"><output id="brand-count" aria-live="polite"></output></div>' : ''
+  const searchScript = kind === 'brands' ? '<script>' + await readFile('site/brand-search.js','utf8') + '</script>' : ''
+  const snapshot = kind === 'guide' ? '<p>Price snapshot · December 23, 2026 · USD before taxes. Promotions may have ended.</p>' : ''
+  const body = marked.parse(markdown)
+    .replace(/<h2>(Linux VPS|Dedicated GPUs)<\/h2>/g, (_, name) => `<h2 id="${slug(name)}">${name}</h2>`)
+    .replace('<table>', () => input + '<table>')
   const html = layout.replaceAll(escape(base) + '"', escape(base + folder) + '"')
-    .replaceAll(title, heading + (guide.slug === 'rackvector' ? ' | DealAtlas' : ' | New Year Deals 2027'))
-    .replaceAll(escape(intro.split('\n')[2]), description)
+    .replaceAll(title, () => heading + (kind === 'guide' ? ' | New Year Deals 2027' : ' | DealAtlas'))
+    .replaceAll(escape(intro.split('\n')[2]), () => escape(description))
     .replace(/<script type="application\/ld\+json">.*?<\/script>/, '')
-    .replace(/<main>[\s\S]*?<\/main>/, () => `<main class="guide">
-    <a href="../../index.html">← All deals</a>
-    <p>Price snapshot · December 23, 2026 · USD before taxes. Promotions may have ended.</p>
-    ${marked.parse('# ' + articles[index]).replace(/<h2>(Linux VPS|Dedicated GPUs)<\/h2>/g, (_, name) => `<h2 id="${slug(name)}">${name}</h2>`)}</main>`)
-    .replace(/<script>[\s\S]*?<\/script>/, '')
+    .replace(/<main>[\s\S]*?<\/main>/, () => `<main class="guide ${kind}">
+    <a href="${back}">← All deals</a>${crumb}
+    ${snapshot}${body}</main>`)
+    .replace(/<script>[\s\S]*?<\/script>/, () => searchScript)
   await mkdir('dist/' + folder, { recursive: true })
   await writeFile('dist/' + folder + 'index.html', html)
   urls.push(base + folder)
+}
+for (const [index, guide] of guides.entries()) {
+  await page('2027/' + guide.slug + '/', '# ' + articles[index], guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
+}
+await page('deals/', brandDirectory, 'Find software, VPS, GPU, learning and audio deals by brand or product. Browse prices, coupon codes, deadlines and renewal terms.', 'brands')
+for (const b of entries) {
+  const markdown = b.slug === 'rackvector' ? await documentSource('deals/rackvector/README.md') : b.md
+  await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand')
 }
 await writeFile('dist/index.html', layout)
 await writeFile('dist/share.png', await readFile('site/share.png'))

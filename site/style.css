@@ -67,3 +67,26 @@ th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); 
   .cards { gap: 10px; }
   .guide th, .guide td { padding: 10px; font-size: 14px; white-space: normal; min-width: 76px; }
 }
+.product a.brandlink { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 500; }
+.brands { max-width: 960px; }
+.brands table { display: table; width: 100%; }
+.brands tbody tr:hover { background: #edf2ff; }
+.brands td { white-space: normal; overflow-wrap: anywhere; vertical-align: top; }
+.brands td:first-child { width: 24%; font-weight: 700; }
+.brands td:last-child { width: 19%; font-size: 14px; }
+.brand-search { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+.brand-search input { min-width: 0; }
+.brand-search output { font-size: 14px; }
+.brand h2 { margin-top: 28px; }
+.brand h3 { margin: 22px 0 0; }
+.brand p { margin: 12px 0 18px; }
+.brand blockquote p { margin: 0; }
+.brand hr { margin: 32px 0 18px; border: 0; border-top: 1px solid var(--line); }
+@media(max-width: 620px) {
+  .brands table, .brands tbody { display: block; }
+  .brands thead { display: none; }
+  .brands tr:not([hidden]) { display: block; padding: 12px; border-bottom: 1px solid var(--line); }
+  .brands tr td, .brands tr td:first-child, .brands tr td:last-child { display: block; width: 100%; padding: 3px 0; border: 0; }
+  .brands tr td:first-child { font-size: 17px; }
+  .brands tr td:last-child { color: #525866; }
+}
