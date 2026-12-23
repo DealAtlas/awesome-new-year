@@ -180,6 +180,7 @@ Brand guides · [Great Learning](deals/great-learning/) · [pointblank](deals/po
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-dealat) · macOS menu bar app keeping MacBook awake with lid closed for AI coding agents | **$5.00 once** (1-Mac, down from $9.99) or **$7.50 once** (3-Mac, down from $14.99) — 50% off with code `NY50`; 7-day / 5-lid free trial; no renewal (maker submission) | Jan 1 – Jan 14, 2027 UTC | Listed Dec 23, 2026 |
 
 Brand guides · [CopVPN](deals/copvpn/)
 
