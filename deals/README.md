@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 34 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 35 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -19,6 +19,7 @@ Browse 34 brand guides. Each guide lists prices, eligibility, sources and what t
 | [Fore Studio](fore/) | Rowpunk, Vitals, SoundBar, Flit, Levers, Tabcast | Seasonal |
 | [Great Learning](great-learning/) | Great Learning | Seasonal |
 | [IK Multimedia](ik-multimedia/) | IK Multimedia Total VI Max 2 | Seasonal |
+| [Lidnight](lidnight/) | Lidnight | Upcoming |
 | [McDSP](mcdsp/) | McDSP upgrades | Seasonal |
 | [Melody Sauce](melody-sauce/) | Melody Sauce 3 | Seasonal |
 | [Namecheap](namecheap/) | Namecheap High Assurance SSL, Namecheap, Namecheap Business Email | Seasonal |

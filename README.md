@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![52 deals](https://img.shields.io/badge/deals-52-2546ed?style=flat-square)](#browse-by-category) [![34 brands](https://img.shields.io/badge/brands-34-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.23 latest check](https://img.shields.io/badge/latest%20check-2026.12.23-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![52 deals](https://img.shields.io/badge/deals-52-2546ed?style=flat-square)](#browse-by-category) [![35 brands](https://img.shields.io/badge/brands-35-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -180,9 +180,9 @@ Brand guides · [Great Learning](deals/great-learning/) · [pointblank](deals/po
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
-| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-dealat) · macOS menu bar app keeping MacBook awake with lid closed for AI coding agents | **$5.00 once** (1-Mac, down from $9.99) or **$7.50 once** (3-Mac, down from $14.99) — 50% off with code `NY50`; 7-day / 5-lid free trial; no renewal (maker submission) | Jan 1 – Jan 14, 2027 UTC | Listed Dec 23, 2026 |
+| [Lidnight](https://lidnight.app/en/buy/) · MacBook utility for running AI coding agents with the lid closed | **$5.00 once** for 1 Mac (normally $9.99) or **$7.50 once** for 3 Macs (normally $14.99), before tax. Use `NY50` for 50% off. No subscription. Maker submission. | Jan 1 · 00:00 UTC to Jan 14 · 23:59 UTC | Needs review Dec 24, 2026 |
 
-Brand guides · [CopVPN](deals/copvpn/)
+Brand guides · [CopVPN](deals/copvpn/) · [Lidnight](deals/lidnight/)
 
 ## Ongoing cloud credits
 
