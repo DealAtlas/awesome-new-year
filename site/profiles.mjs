@@ -59,7 +59,7 @@ export function profiles(sections) {
     const statuses = [...new Set(rows.map(r => r.status))].join(' · ')
     const archive = statuses === 'Archived'
     const md = [
-      '# ' + b.name + (statuses === 'Ongoing' ? ' GPU credits' : ' New Year deals 2027'),
+      '# ' + b.name + (statuses === 'Ongoing' ? (b.slug === 'amd' ? ' GPU credits' : ' cloud credits') : ' New Year deals 2027'),
       b.summary,
       '> **' + (archive ? 'Archived · The advertised window has closed. Prices below are historical.' : statuses) + '**',
       '## ' + (rows.length > 1 ? 'Compare the offers' : 'Offer details'),
@@ -69,7 +69,7 @@ export function profiles(sections) {
       b.how,
       '## ' + b.question,
       b.answer,
-      '## ' + (['slanted','pointblank','great-learning','amd'].includes(b.slug) ? 'Access and extra costs' : 'Renewal and licence terms'),
+      '## ' + (statuses === 'Ongoing' || ['slanted','pointblank','great-learning','learners-ink'].includes(b.slug) ? 'Access and extra costs' : 'Renewal and licence terms'),
       b.renewal,
       '---',
       '[Download the '+b.name+' sharing kit](https://dealatlas.github.io/awesome-new-year/deals/'+b.slug+'/#share-kit)',

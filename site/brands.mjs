@@ -25,15 +25,15 @@ brand('degird','Degird','Cliedesk Pro|Replyzoo Pro|Revoye|Flowvdo|Tubeup|Cliezoo
   'Tubeup Solo drops from $74 to **$29.60** for one device, saving $44.40. For a percentage-only offer, multiply the eligible subtotal by 0.40 before tax.',
   'Tubeup Solo is listed as a one-time purchase. For the other products, check whether the code applies again at renewal and whether usage is billed separately.', 'atlasaidev')
 
-brand('shapekode','Shapekode','RT Mega Menu',
-  'RT Mega Menu adds navigation tools to WordPress. Compare the licence for your site count against the advertised maximum discount.',
+brand('shapekode','Shapekode','RT Mega Menu|ShapeTranslate|ShapeBlock|ShapeOptions|ShapeKode Combo Pack',
+  'Compare the ShapeKode plugin bundle with individual licences. The same campaign page lists a separate RT Mega Menu promotion from Themewant.',
   'Choose the licence for your domains on the sale page. Match the term and site allowance before comparing the crossed-out price.',
-  'Does every plan cost 15% of its regular price?',
+  'Does every RT Mega Menu plan cost 15% of its regular price?',
   'Only a tier receiving the full 85% discount would cost $15 on a $100 base. A single-site licence with a smaller discount may still be cheaper.',
   'Check the cost of continued plugin updates, support and additional site activations before committing.', 'wpmet')
 
-brand('wpmet','Wpmet','ShopEngine Pro|Wpmet 11-in-1 Bundle',
-  'Compare ShopEngine Pro on its own with the 11-in-1 WordPress bundle for a WooCommerce project.',
+brand('wpmet','Wpmet','ShopEngine Pro|Wpmet 11-in-1 Bundle|ElementsKit|GutenKit|Dynamic Fields Engine|MetForm|TableKit|Rox Appointment Booking|PopupKit|EmailKit|WP Social',
+  'Compare standalone WordPress tools for page building, forms, commerce and booking with the Wpmet bundle.',
   'Open the sale page and compare the automatically discounted totals for the same number of sites and the same licence period.',
   'Would I buy ShopEngine twice?',
   'The bundle includes ShopEngine. Subtract the standalone price from the bundle price. That difference is what the other plugins, such as ElementsKit and MetForm, need to be worth to you.',
@@ -81,12 +81,12 @@ brand('e-iceblue','E-ICEBLUE','E-ICEBLUE Spire',
   'When both choices qualify for the same 10% discount, their relative cost stays the same. Compare the bundle against the sum of only the components you need.',
   'Check how long technical support and version upgrades are included and what extending them costs.', 'proof')
 
-brand('serverserv','serverserv','serverserv KVM Mini',
-  'The KVM Mini introductory invoice is designed for a short VPS trial. Compare the second bill before using it for a long-running service.',
-  'Choose KVM Mini as a new customer on monthly billing. Verify that the first invoice is $1 and note the next billing date.',
-  'What will the first three months cost?',
+brand('serverserv','serverserv','serverserv KVM Mini|serverserv n8n|serverserv OpenClaw|serverserv Windows RDP 1|serverserv Web Hosting Starter|serverserv KVM 1',
+  'Compare first-month hosting for websites, Windows desktops, AI agents and workflows. The introductory rate is limited to one service per new customer.',
+  'Choose one eligible monthly plan as a new customer. Verify that the first invoice is $1 and note the next billing date.',
+  'What will the first three months of KVM Mini cost?',
   'The first three invoices total **$24.98**. Twelve months cost **$132.89**, or about $11.07 per month averaged across a year.',
-  'The second invoice is $11.99 at the published rate. Confirm cancellation timing if you only need the first month.', 'ownwebservers')
+  'The second KVM Mini invoice is $11.99. Other plans have different rates. Confirm cancellation timing if you only need the first month.', 'ownwebservers')
 
 brand('qloudhost','QloudHost','QloudHost dedicated servers|QloudHost VPS',
   'Two codes cover different types of infrastructure. The two extra months apply to the two-year VPS option.',
@@ -130,10 +130,10 @@ brand('paneflow','PaneFlow','PaneFlow',
   'Six monthly payments of $4 equal a $24 annual payment. Two annual payments equal the $48 lifetime cost. Over three years the lifetime option saves **$24** against continuous annual billing.',
   'The discounted subscription price is retained while subscribed. Check the terms before cancelling and restarting.', 'typetype')
 
-brand('typetype','TypeType','TT Odellia',
-  'Choose individual TT Odellia serif styles or the full 16-style family for a design project.',
+brand('typetype','TypeType','TT Odellia|TT Espina|TT Fors|TT Carvist|TT Ricordi Greto|TT Trailers|TT Paplane|TT Regins|TT Livret',
+  'Compare single-style and family prices across the winter font sale. Each typeface has its own deadline.',
   'Set the same usage rights and licence duration for both quotes. Compare the set of styles used in your files with the full family.',
-  'At what point is the family cheaper?',
+  'When is the full TT Odellia family cheaper?',
   'At the listed starting prices, five individual styles total $97.50. Six cost $117, or **$17.50 more** than the $99.50 family. This only holds when the rights match.',
   'Licence term and usage rights affect pricing. Check web, desktop and client handoff permissions individually.', 'slanted')
 
@@ -245,4 +245,173 @@ brand('lidnight','Lidnight','Lidnight',
   'How long can I try Pro?',
   'The trial ends after seven days or five closed-lid runs of at least ten minutes each, whichever comes first.',
   'No subscription. The first 1,000 founding customers get lifetime updates. Later purchases include 12 months of updates.', 'synium')
+
+brand('massed-compute','Massed Compute','Massed Compute RTX PRO 6000',
+  'Rent a four or eight GPU instance with 384 GB or 768 GB of aggregate GPU memory.',
+  'Select 4× or 8× RTX PRO 6000 Blackwell and apply `RTXP6K-YE26` before creating the instance. Existing deployments and smaller configurations are excluded.',
+  'What does an eight-hour job cost?',
+  'Using the published instance rates, budget **$63.76** for four GPUs or **$127.52** for eight. The advertised per-GPU rate is rounded.',
+  'The launch rate stays with that instance. Stopping it leaves billing active. Save your outputs before deleting the instance to end charges.', 'modal')
+
+brand('ibm-cloud','IBM Cloud','IBM Cloud regional VPC|IBM Cloud bare metal|IBM Cloud container runtimes|IBM Cloud Backup and Recovery|IBM Cloud trial',
+  'Compare regional compute discounts, temporary service credits and the standard new-account trial.',
+  'Pick the service and region first. Use the corresponding code on the IBM redemption page and check the billing dashboard before launching resources.',
+  'Which code applies to a GPU container?',
+  'The container promotion excludes GPU profiles. The bare metal credit targets a separate product. Confirm machine eligibility with IBM before estimating any savings.',
+  'The redemption deadline differs from the usage window. Track both dates and check pay-as-you-go charges. Do not assume the offers combine.', 'aws')
+
+brand('arahoster','Arahoster','Arahoster VPS|Arahoster hosting|Arahoster WHMCS tools',
+  'Different holiday rates apply to shared hosting, virtual machines and WHMCS add-ons.',
+  'Choose yearly billing. Match the code to the product and verify the first invoice against the same plan at renewal.',
+  'Does the maximum hosting discount cover a VPS?',
+  'The VPS rate is 20% off. For example, a qualifying $100 annual VPS invoice would cost $80 for year one before tax.',
+  'Budget for the regular price from year two. Check licence costs separately for WHMCS.', 'host4biz')
+
+brand('host4biz','Host4Biz','Host4Biz VPS|Host4Biz hosting',
+  'Compare the promotional rate with the normal rate for the same prepaid term.',
+  'Select a supported location and term. The campaign links add the code to your cart. One code per order.',
+  'Why is the headline saving larger than the coupon?',
+  'The headline also counts the lower base rate for longer commitments. Compare two quotes for the same number of months to isolate the coupon saving.',
+  'No stacking or existing service renewals. The next invoice uses the normal price for the term.', 'arahoster')
+
+brand('domainmarket','DomainMarket','DomainMarket renewal|DomainMarket new hosting',
+  'Compare three incentives for new annual hosting and a separate code for existing customers.',
+  'Choose one gift on a qualifying new purchase. For an existing service, check for unpaid invoices before entering the renewal code.',
+  'Which gift costs less per month?',
+  'At a hypothetical €100 annual base, €70 over 12 months averages €5.83. The extra-time option works out to €80 over 15 months, or €5.33 per month before VAT.',
+  'Only the 10% option continues on the same active plan. The underlying list price can change.', 'host4biz')
+
+brand('vividvps','VividVPS','VividVPS Linux VPS 1024',
+  'A small Linux server for testing services with modest memory requirements.',
+  'Open the Linux VPS section, pick the 1024 plan and switch to annual billing. Check the full total before ordering.',
+  'Is $7.93 the amount due today?',
+  'The displayed monthly equivalent is rounded. The advertised year requires $95.19 upfront.',
+  'Confirm the next annual invoice separately. The seasonal plan price is independent of any prize draw.', 'serverserv')
+
+brand('xlc','XLC','XLC dedicated servers',
+  'Compare dedicated hardware across three cities and two introductory periods.',
+  'Pick an in-stock server. Verify the location, network route and number of discounted invoices at checkout.',
+  'How much does the second discounted month save?',
+  'At the same base rate it saves another half of one monthly invoice. Two half-price months equal one regular month in total.',
+  'Check standard monthly rates and any configuration costs before ordering.', 'host4biz')
+
+brand('zsolnet','Zsolnet','Zsolnet Business Web Hosting|Zsolnet Business WordPress Hosting|Zsolnet Business Email Hosting',
+  'First-term discounts on web hosting, WordPress hosting and separate business email.',
+  'Use the Christmas plan buttons and verify the automatic discount. The seller lists a separate New Year deadline. These entries use the earlier Christmas cutoff.',
+  'Do I need separate mailboxes?',
+  'Both hosting plans already include 30 email accounts. The standalone email plan works out to $4 per mailbox for the first year if all 15 are used.',
+  'Review the regular renewal in the cart and any domain renewal charges.', 'namecheap')
+
+brand('getgenie','GetGenie AI','GetGenie AI',
+  'Compare the WordPress writing and SEO offer against the tools included with a Wpmet bundle.',
+  'Follow the GetGenie link in the Wpmet campaign. Check the allowance and billing period on the selected tier.',
+  'What should I check if I already own a bundle?',
+  'The Wpmet announcement mentions three months of GetGenie with its bundle. Confirm your access dates before buying a separate subscription.',
+  'Check the regular renewal and the usage limits for writing and analysis.', 'wpmet')
+
+brand('learners-ink','Learners Ink','Learners Ink',
+  'Instructor-led training with scheduled online sessions across multiple time zones.',
+  'Choose a live online cohort and apply `HOLIDAYS15` before paying. Confirm your country and currency on the enrolment page.',
+  'What should I budget for certification?',
+  'Multiply eligible tuition by 0.85 and add any exam voucher or materials billed separately. Check which costs are included with your chosen course.',
+  'Check rescheduling terms and how long course materials remain available.', 'great-learning')
+
+brand('native-instruments','Native Instruments','Native Instruments Kontakt 8|Native Instruments Session Series',
+  'Compare Kontakt software with individual Session Series instruments sold through Plugin Boutique.',
+  'Choose your instrument and read the required player version. If upgrading Kontakt, verify the licence already registered to your account.',
+  'Does buying an instrument include the full sampler?',
+  'Review the compatibility section for the instrument. Some libraries work with a player, while others require a separate sampler licence.',
+  'Treat software upgrades and additional instrument libraries as separate purchases unless included in your chosen edition.', 'ik-multimedia')
+
+brand('plugin-boutique','Plugin Boutique','Plugin Boutique Holiday Sale',
+  'A seasonal selection of music software and expansion packs from the retailer.',
+  'Choose an individual product from the campaign and check the local storefront total.',
+  'Can I use an expansion by itself?',
+  'Look for the required host or instrument. Include that purchase in your total if you do not own a compatible licence.',
+  'Review activation limits and future update rights for each title.', 'native-instruments')
+
+brand('freqtube','FreqTube','FreqTube FT1-EMU',
+  'A software tube emulation for audio production.',
+  'Select the FT1-EMU software listing at Plugin Boutique. Check your host and operating system before ordering.',
+  'Which version is discounted?',
+  'The listing covers the software plugin. A hardware unit is outside this offer.',
+  'Confirm the activation method, number of machines and major-version upgrade terms.', 'soundtoys')
+
+brand('aws','AWS','AWS Free Tier|AWS Activate',
+  'Compare the new-customer Free Tier with AWS Activate for startup teams.',
+  'For Activate, apply with a paid account and select the funding track. Companies must be pre-Series B, founded within ten years and new to the program or requesting a larger grant.',
+  'Can I budget for the maximum credit on day one?',
+  'The Free Tier starts with $100. Additional credits depend on activities. Activate evaluates applications separately. Never add both maximums to a project budget.',
+  'Check award expiry and service eligibility in Billing. Paid accounts can incur costs above the credit balance.', 'google-cloud')
+
+brand('google-cloud','Google Cloud','Google Cloud Free Trial|Google for Startups Cloud Program',
+  'Compare the proof-of-concept trial with the two-year startup program.',
+  'Check trial eligibility before opening billing. For the startup track, verify funding stage and company age on the application page.',
+  'How does the second year work?',
+  'The first year covers eligible usage up to $100,000 or $250,000 for qualifying AI startups. In year two, $1,000 in eligible usage would receive $200 in credits if sufficient allowance remains.',
+  'The trial restricts GPU access. Upgrading to paid billing can expose usage outside the credit allowance.', 'aws')
+
+brand('azure','Microsoft Azure','Azure free account|Azure for Students',
+  'Compare Azure trial options for individual developers and university students.',
+  'Use your academic email for the student route. For a standard trial, verify the account and review eligible services.',
+  'Which window fits a semester?',
+  'The student credit runs for a year. A project spanning three months would exceed the standard 30-day trial even if it used less than $200.',
+  'Check remaining credit and eligibility before upgrading. Pay-as-you-go bills for usage outside included allowances.', 'google-cloud')
+
+brand('oracle-cloud','Oracle Cloud','Oracle Cloud Free Tier',
+  'Test OCI workloads with a time-limited trial and separate Always Free quotas.',
+  'Register for Free Tier and check which resources carry the Always Free label in your region.',
+  'Will the trial fund an entire year?',
+  'The credit lasts up to 30 days. Use Always Free quotas when estimating what can continue beyond the trial.',
+  'Review storage and compute separately. Paid upgrades can introduce charges outside the included quotas.', 'azure')
+
+brand('modal','Modal','Modal Starter',
+  'Estimate serverless GPU costs with a monthly Starter compute allowance.',
+  'Select the GPU type and estimate active seconds, CPU and memory before running a job.',
+  'How far does $30 go on an H100?',
+  'At the listed H100 SXM5 rate of $0.001192 per second, the GPU alone costs about **$4.29 per hour**. A $30 balance covers just under seven GPU hours before other resources.',
+  'Monitor the workspace budget. Compute beyond included credits is billed by usage.', 'massed-compute')
+
+brand('cloudflare','Cloudflare','Cloudflare for Startups',
+  'Credits for eligible usage across the Cloudflare developer platform.',
+  'Check funding, partner and product criteria before applying. Review the approved balance in your dashboard.',
+  'What determines the top tier?',
+  'The $350,000 tier requires at least $5 million raised and funding from an affiliated partner. The $100,000 tier targets partner-backed teams below that threshold.',
+  'Check service caps and the one-year expiry. Domain registration and renewal fees are excluded.', 'neon')
+
+brand('neon','Neon','Neon for Startups',
+  'Database credits for early-stage products with separate routes for self-funded and venture-backed teams.',
+  'Select the relevant startup track and provide funding or accelerator information with the application.',
+  'Is the largest award all Postgres credit?',
+  'The venture track quotes a combined Neon and Databricks benefit. Confirm the portion available for your database before choosing a compute size.',
+  'Review the award period and estimate database compute and storage after the credits expire.', 'cloudflare')
+
+brand('railway','Railway','Railway Free',
+  'A small recurring hosting allowance for projects that can sleep between requests.',
+  'Review the trial limits and the Free plan limits before deploying. Check the workspace usage page after the first day.',
+  'Can I save credits for a later launch?',
+  'Unused monthly credit resets at the next billing cycle. The initial trial grant is separate.',
+  'Confirm resource limits before switching plans. A paid workspace has its own minimum charge.', 'azure')
+
+brand('akamai','Akamai Cloud','Akamai Cloud trial',
+  'Try qualifying cloud compute, storage and load balancing services.',
+  'Register through the offer and confirm the trial dates in your account before provisioning.',
+  'Can I use this for GPU inference?',
+  'GPU plans are excluded. Eligible costs can include CPU compute, block storage, object storage and NodeBalancers.',
+  'Unused credit expires at the end of the trial. Check billing for usage above the grant and remove resources you no longer need.', 'oracle-cloud')
+
+brand('myfonts','MyFonts','Linotype BioPlasm',
+  'A display typeface offered for a single desktop user in the Pantone Color of the Year campaign.',
+  'Follow the BioPlasm link, choose a one-user desktop licence and enter `AQUASPLASH`. Verify a zero balance before ordering.',
+  'Can I embed the font on a website?',
+  'The advertised licence covers desktop use. Check the separate webfont licence before embedding the font files.',
+  'Additional users and other media may need separate licences. Keep a copy of the applicable terms.', 'typetype')
+
+brand('dxo','DxO','DxO holiday sale',
+  'Compare standalone photography software and upgrade prices with the holiday bundle exclusions.',
+  'Choose an eligible licence or upgrade. Check the offer email promptly if you qualify for the Canva benefit.',
+  'How long can I wait to claim the bonus?',
+  'Claim within three days of buying from DxO, then redeem by May 11, 2027. One code per order. Refunding the purchase cancels its code.',
+  'Check what happens after the three Canva months and whether your current DxO version qualifies for upgrade pricing.', 'synium')
+
 brands.sort((a,b) => a.name.localeCompare(b.name, 'en'))

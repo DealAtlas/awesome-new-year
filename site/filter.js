@@ -20,8 +20,9 @@ function qualifies(row, now, mode = when.value) {
     case 'credits': return !end
     case 'once': return /once|lifetime/i.test(price)
     case 'cheap': {
+      if (!end || /credits?\b|\/hr\b/i.test(price)) return false
       const usd = price.match(/\$([\d.]+) upfront/) || price.match(/^(?:From )?\$([\d.]+)/)
-      return usd && Number(usd[1]) < 25
+      return !!usd && Number(usd[1]) < 25
     }
   }
   return true
