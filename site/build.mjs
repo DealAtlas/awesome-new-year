@@ -145,7 +145,7 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 <select id="when" aria-label="Offer type">
 <option value="">All offers</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
-<option value="saved">Saved deals</option><option value="credits">Free credits</option></select>
+<option value="saved">Saved deals</option><option value="credits">Cloud credits</option></select>
 <button id="share">Share view ↗</button>
 </div>
 <div id="shortcuts" hidden><button id="saved">Saved (0)</button><button id="choose">Compare deals</button><small>Saved on this device</small></div>

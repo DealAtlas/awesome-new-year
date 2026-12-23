@@ -4,6 +4,8 @@ import test from 'node:test'
 import { boundary, rotate } from './season.mjs'
 
 test('deadlines include the final minute in the published time zone', () => {
+  assert.equal(boundary('Dec 25 · Gulf Standard Time'), Date.parse('2026-12-25T20:00Z'))
+  assert.equal(boundary('Jan 14 · Warsaw time'), Date.parse('2027-01-14T23:00Z'))
   assert.equal(boundary('Dec 30 · Sydney time'), Date.parse('2026-12-30T13:00Z'))
   assert.equal(boundary('Jan 10 · 11:59 p.m. PT'), Date.parse('2027-01-11T08:00Z'))
 })

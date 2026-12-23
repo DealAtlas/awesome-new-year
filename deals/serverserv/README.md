@@ -1,10 +1,26 @@
 # serverserv New Year deals 2027
 
-The KVM Mini introductory invoice is designed for a short VPS trial. Compare the second bill before using it for a long-running service.
+Compare first-month hosting for websites, Windows desktops, AI agents and workflows. The introductory rate is limited to one service per new customer.
 
 > **Seasonal**
 
-## Offer details
+## Compare the offers
+
+### [serverserv n8n](https://serverserv.com/new-year-hosting-deals) · self-hosted workflow automation
+
+**Ends Dec 31** · Listed Dec 24, 2026
+
+**$1 first month**
+
+Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically.
+
+### [serverserv OpenClaw](https://serverserv.com/new-year-hosting-deals) · personal AI agent hosting
+
+**Ends Dec 31** · Listed Dec 24, 2026
+
+**$1 first month**
+
+Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically.
 
 ### [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) · VPS
 
@@ -14,19 +30,43 @@ The KVM Mini introductory invoice is designed for a short VPS trial. Compare the
 
 New customers on monthly billing. One service per customer.
 
+### [serverserv Windows RDP 1](https://serverserv.com/new-year-hosting-deals) · remote Windows desktop
+
+**Ends Dec 31** · Listed Dec 24, 2026
+
+**$1 first month**
+
+Then $33.19/mo. New customers on monthly billing. One introductory service per customer, applied automatically.
+
+### [serverserv Web Hosting Starter](https://serverserv.com/new-year-hosting-deals) · shared web hosting
+
+**Ends Dec 31** · Listed Dec 24, 2026
+
+**$1 first month**
+
+Then $11.99/mo. New customers on monthly billing. One introductory service per customer, applied automatically.
+
+### [serverserv KVM 1](https://serverserv.com/new-year-hosting-deals) · virtual private server
+
+**Ends Dec 31** · Listed Dec 24, 2026
+
+**$1 first month**
+
+Then $19.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem
 
-Choose KVM Mini as a new customer on monthly billing. Verify that the first invoice is $1 and note the next billing date.
+Choose one eligible monthly plan as a new customer. Verify that the first invoice is $1 and note the next billing date.
 
-## What will the first three months cost?
+## What will the first three months of KVM Mini cost?
 
 The first three invoices total **$24.98**. Twelve months cost **$132.89**, or about $11.07 per month averaged across a year.
 
 ## Renewal and licence terms
 
-The second invoice is $11.99 at the published rate. Confirm cancellation timing if you only need the first month.
+The second KVM Mini invoice is $11.99. Other plans have different rates. Confirm cancellation timing if you only need the first month.
 
 ---
 

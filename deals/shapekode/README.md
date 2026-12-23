@@ -1,10 +1,10 @@
 # Shapekode New Year deals 2027
 
-RT Mega Menu adds navigation tools to WordPress. Compare the licence for your site count against the advertised maximum discount.
+Compare the ShapeKode plugin bundle with individual licences. The same campaign page lists a separate RT Mega Menu promotion from Themewant.
 
 > **Seasonal**
 
-## Offer details
+## Compare the offers
 
 ### [RT Mega Menu](https://shapekode.com/shapekode-holiday-new-year-sale/) · WordPress navigation
 
@@ -14,13 +14,45 @@ RT Mega Menu adds navigation tools to WordPress. Compare the licence for your si
 
 Sale price on eligible plans.
 
+### [ShapeTranslate](https://shapekode.com/shapekode-holiday-new-year-sale/) · WordPress translation
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**50% off**
+
+No code needed. The combo includes ShapeTranslate, ShapeBlock and ShapeOptions.
+
+### [ShapeBlock](https://shapekode.com/shapekode-holiday-new-year-sale/) · WordPress block editing
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**67% off**
+
+No code needed. The combo includes ShapeTranslate, ShapeBlock and ShapeOptions.
+
+### [ShapeOptions](https://shapekode.com/shapekode-holiday-new-year-sale/) · WooCommerce product options
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**65% off**
+
+No code needed. The combo includes ShapeTranslate, ShapeBlock and ShapeOptions.
+
+### [ShapeKode Combo Pack](https://shapekode.com/shapekode-holiday-new-year-sale/) · three-plugin licence
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 80% off**
+
+No code needed. The combo includes ShapeTranslate, ShapeBlock and ShapeOptions.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem
 
 Choose the licence for your domains on the sale page. Match the term and site allowance before comparing the crossed-out price.
 
-## Does every plan cost 15% of its regular price?
+## Does every RT Mega Menu plan cost 15% of its regular price?
 
 Only a tier receiving the full 85% discount would cost $15 on a $100 base. A single-site licence with a smaller discount may still be cheaper.
 

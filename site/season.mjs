@@ -1,4 +1,4 @@
-const offsets = { 'Sydney time': 11, 'India time': 5.5, 'Amsterdam time': 1, PT: -8, ET: -5, UTC: 0 }
+const offsets = { 'Sydney time': 11, 'India time': 5.5, 'Amsterdam time': 1, 'Warsaw time': 1, 'Gulf Standard Time': 4, PT: -8, ET: -5, UTC: 0 }
 
 // The season spans two calendar years. Unknown zones use UTC for directory rotation.
 export function boundary(label, opening = false) {

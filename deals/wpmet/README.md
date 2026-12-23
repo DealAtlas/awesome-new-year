@@ -1,6 +1,6 @@
 # Wpmet New Year deals 2027
 
-Compare ShopEngine Pro on its own with the 11-in-1 WordPress bundle for a WooCommerce project.
+Compare standalone WordPress tools for page building, forms, commerce and booking with the Wpmet bundle.
 
 > **Seasonal**
 
@@ -21,6 +21,78 @@ Auto-applied. Also available in the Wpmet bundle.
 **Up to 87% off**
 
 Auto-applied. The discount depends on the selected plan. Includes tools such as ElementsKit, MetForm, and ShopEngine.
+
+### [ElementsKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · Elementor widgets and layouts
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 57% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [GutenKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · Gutenberg blocks and templates
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 35% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [Dynamic Fields Engine](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · custom fields and content types
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 73% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [MetForm](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress form builder
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 57% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [TableKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress data and product tables
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 35% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [Rox Appointment Booking](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · scheduling and deposits
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 57% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [PopupKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress popups
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 35% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [EmailKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress email templates
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 35% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
+
+### [WP Social](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · social login and sharing
+
+**Ends Jan 5** · Listed Dec 24, 2026
+
+**Up to 35% off**
+
+Automatic on eligible tiers. Check the licence period and renewal rate before paying.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

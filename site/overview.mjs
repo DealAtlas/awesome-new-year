@@ -19,6 +19,8 @@ export function firstSeen() {
 }
 
 const choices = [
+  ['Massed Compute RTX PRO 6000', 'Rent four Blackwell GPUs', '$7.97/hr', 'New 4× instances with `RTXP6K-YE26`. Billing continues while stopped.'],
+  ['Linotype BioPlasm', 'Try a display typeface', 'Free', 'Single-user desktop licence with `AQUASPLASH`.'],
   ['Namecheap', 'Register a .dev domain', '$10.98', 'First year with `WRAPDOM`, including the ICANN fee.'],
   ['Rowpunk', 'Inspect local CSV and Parquet files', '$7.99 once', 'One Mac per licence.'],
   ['PaneFlow', 'Build a presentation', '$24/year', 'Two annual payments equal the $48 lifetime licence.'],
@@ -70,12 +72,13 @@ export function readmeTop(intro, records, entries, view, archived) {
   const quick = [
     '[Trending deals](' + website + '#trending)', '[Compare deals](' + website + '#compare)', '[Saved deals](' + website + '#type=saved)',
     '[Under $25 upfront](' + website + '#type=cheap)', '[One-time purchases](' + website + '#type=once)',
-    '[Ending in 72 hours](' + website + '#type=soon)', '[GPU credits](#ongoing-cloud-credits)',
+    '[Ending in 72 hours](' + website + '#type=soon)', '[Cloud & GPU credits](#ongoing-cloud-credits)',
     ...(records.some(r => r.status === 'upcoming') ? ['[Upcoming deals](#upcoming)'] : []),
     ...(archived ? ['[Archive](#expired-offers)'] : [])
   ]
   const counts = [
     badge('deals',active.length,'2546ed','#browse-by-category'),
+    badge('credit%20programs',records.filter(r => r.status === 'ongoing').length,'6045be','#ongoing-cloud-credits').replace('credit%20programs]', 'credit programs]'),
     badge('brands',entries.length,'147357','deals/'),
     badge('categories',categories.length,'101d44','#browse-by-category'),
     ...(latest ? [badge('latest%20check',new Date(latest).toISOString().slice(0,10).replaceAll('-','.'),'495872','CONTRIBUTING.md#review-policy').replace('latest%20check]', 'latest check]')] : [])
@@ -88,8 +91,8 @@ export function readmeTop(intro, records, entries, view, archived) {
     '### Browse by category',
     categories.length ? table.join('\n') : 'The seasonal sale has closed. Browse the archive or ongoing cloud credits below.',
     quick.join(' · '),
-    ...(!picks.length ? [] : ["### Editor’s picks", 'Selected for clear upfront costs and practical use cases. Follow the product links for terms and sources.',
-      ['| Goal | Pay upfront | What to know |','| --- | --- | --- |',
+    ...(!picks.length ? [] : ["### Editor’s picks", 'Selected for clear pricing and practical use cases. Follow the product links for terms and sources.',
+      ['| Goal | Listed price | What to know |','| --- | --- | --- |',
         ...picks.map(r => `| **[${r.name}](deals/${r.brand}/)** · ${r.goal} | **${r.price}** | ${r.note} Ends ${r.deadline}. |`)].join('\n')]),
     '[Compare VPS costs](GUIDES.md#what-does-a-1-vps-cost-over-a-year) · [Annual vs lifetime](GUIDES.md#when-does-a-lifetime-software-licence-pay-off) · [Budget for five seats](GUIDES.md#what-does-project-management-cost-for-five-people)',
     panel,
