@@ -2,6 +2,8 @@
 
 Compare New Year software deals, AI tools and hosting offers for 2027. Check the upfront price, renewal terms and deadline before you pay.
 
+[![DealAtlas • Software deals. Clear terms.](brand/banner.png)](https://dealatlas.github.io/awesome-new-year/)
+
 **51 seasonal deals** · [Upcoming deals](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 **[Browse all brands A–Z](deals/)** · **[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
