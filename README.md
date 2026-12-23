@@ -2,13 +2,13 @@
 
 Compare New Year software deals, AI tools and hosting offers for 2027. Check the upfront price, renewal terms and deadline before you pay.
 
-**50 seasonal deals** · [January launches](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+**51 seasonal deals** · [January launches](#upcoming) · [GPU credits](#ongoing-cloud-credits) · [Submit a deal or flag a price](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 
 **[Search all offers](https://dealatlas.github.io/awesome-new-year/)** · [Under $25](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Lifetime licences](https://dealatlas.github.io/awesome-new-year/#type=once) · [Review policy](CONTRIBUTING.md#review-policy) · [Changelog](CHANGELOG.md)
 
 ### Browse by category
 
-[AI and automation (5)](#ai-and-automation) · [Developer tools (10)](#developer-tools) · [Hosting and domains (10)](#hosting-and-domains) · [Design and video (5)](#design-and-video) · [Audio and music (9)](#audio-and-music) · [Business and productivity (8)](#business-and-productivity) · [Learning (3)](#learning)
+[AI and automation (5)](#ai-and-automation) · [Developer tools (10)](#developer-tools) · [Hosting and domains (11)](#hosting-and-domains) · [Design and video (5)](#design-and-video) · [Audio and music (9)](#audio-and-music) · [Business and productivity (8)](#business-and-productivity) · [Learning (3)](#learning)
 
 ### Compare the real cost
 
@@ -64,6 +64,7 @@ Compare New Year software deals, AI tools and hosting offers for 2027. Check the
 | [QloudHost VPS](https://qloudhost.com/holiday-hosting-sale) · annual or two-year VPS | **10% off** the first term, plus two bonus months on the two-year plan | `CHEERS10`. Renews at the regular price for the billing cycle. | Jan 3 · Amsterdam time | Listed Dec 23, 2026 |
 | [Ottomatic Pro](https://www.proof.sh/blog/proof-holiday-sale-2026) · hosted FileMaker servers | **20% off** the first year | Request a new Pro server by the deadline. Eligible new add-ons are included. | Jan 5 | Listed Dec 23, 2026 |
 | [OwnWebServers](https://ownwebservers.com/vps-new-year-offer) · Linux and Windows VPS | **50% off** the first month. Linux VPS-II is $4.50, then $9/mo. | `VPS50` for Linux or `WIN50` for Windows. The entry VPS-I plan is excluded. | Jan 7 · 11:59 p.m. ET | Listed Dec 23, 2026 |
+| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$999 first year** on RTX 4090, down from $1,499 | `AWESOME-GPU` takes $500 off the first invoice of a yearly GPU order on six models, entered at checkout. First year only; renews at the standard yearly price. | Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [Adapt Cloud](https://adapt.cloud/) · VPS and VDS | **27% off** the initial billing term on new orders | Activate `NEWYEAR27` in the dashboard before checkout. See the [billing terms](https://www.vpsbenchmarks.com/vps_coupons). | Jan 10 · UTC | Listed Dec 23, 2026 |
 | [ALTN Hosting](https://www.altnhosting.com/hosting-deals/) · Linux VPS and dedicated servers | **10% off** the first monthly or annual term | Follow the offer page's checkout link. Regular-price renewal. Listed prices exclude GST. | Jan 10 · India time | Listed Dec 23, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
