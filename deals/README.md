@@ -31,7 +31,6 @@ Browse 59 brand guides. Each guide lists prices, eligibility, sources and what t
 | [IBM Cloud](ibm-cloud/) | IBM Cloud container runtimes, IBM Cloud regional VPC, IBM Cloud bare metal, IBM Cloud Backup and Recovery, IBM Cloud trial | Seasonal · Ongoing |
 | [IK Multimedia](ik-multimedia/) | IK Multimedia Total VI Max 2 | Seasonal |
 | [Learners Ink](learners-ink/) | Learners Ink | Seasonal |
-| [Lidnight](lidnight/) | Lidnight | Upcoming |
 | [Massed Compute](massed-compute/) | Massed Compute RTX PRO 6000 | Seasonal |
 | [McDSP](mcdsp/) | McDSP upgrades | Seasonal |
 | [Melody Sauce](melody-sauce/) | Melody Sauce 3 | Seasonal |
