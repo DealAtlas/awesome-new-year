@@ -238,6 +238,7 @@ Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/
 | --- | --- | --- | --- |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
 
+Brand guides · [CopVPN](deals/copvpn/)
 
 ## Ongoing cloud credits
 
