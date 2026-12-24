@@ -221,13 +221,13 @@ bench.onclose=()=>{
 }
 
 // Votes use a random key per browser and deal. Share links never include it.
-let voteTotals=null
+let voteTotals=null, votesLoading=true, voteRevision=0
 const votesKey='dealatlas:2027:votes'
 let votesStored={}
 try { votesStored=JSON.parse(localStorage.getItem(votesKey)||'{}')||{} } catch {}
 function showLeaders() {
   space.replaceChildren()
-  if (!voteTotals) {space.textContent='Community totals unavailable. Try again later.';return}
+  if (!voteTotals) {space.textContent=votesLoading?'Loading community votes…':'Community totals unavailable. Try again later.';return}
   const leaders=[...deals.values()].filter(r=>live(r)&&voteTotals.get(r.id)>0)
     .sort((a,b)=>voteTotals.get(b.id)-voteTotals.get(a.id)||titleOf(a).localeCompare(titleOf(b)))
   if (!leaders.length) space.textContent='No votes yet. Choose a deal in the directory to cast the first one.'
@@ -249,13 +249,18 @@ function drawVote(btn,id) {
   btn.title=active?'Undo your vote':'Upvote this deal'
 }
 async function loadVotes() {
+  const revision=voteRevision
   try {
     const res=await fetch(api+'/votes',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)})
     if(!res.ok) return
-    voteTotals=new Map((await res.json()).map(r=>[r.id,r.total]))
+    const totals=await res.json()
+    if (revision!==voteRevision) return
+    voteTotals=new Map(totals.map(r=>[r.id,r.total]))
     for (const btn of document.querySelectorAll('.vote')) drawVote(btn,btn.closest('article').id)
+  } catch {} finally {
+    votesLoading=false
     if(bench.open&&mode==='votes') showLeaders()
-  } catch {}
+  }
 }
 function notice(text) {
   statusBox.textContent=text
@@ -272,6 +277,7 @@ async function vote(btn,id) {
     const res=await fetch(api+'/vote?id='+id,{method:'POST',body:item.token+':'+(item.on?0:1),credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(8000)})
     if(!res.ok) { notice(res.status===429?'Too many votes. Try again in a minute.':'Vote unavailable. Please try later.');return }
     const result=await res.json()
+    voteRevision++
     item.on=!item.on
     localStorage.setItem(votesKey,JSON.stringify(votesStored))
     if (!voteTotals) voteTotals=new Map()
