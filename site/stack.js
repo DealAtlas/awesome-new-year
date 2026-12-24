@@ -159,7 +159,7 @@ function renderBench() {
   space.replaceChildren()
   $('#picker').hidden=votes||mode==='starter'
   $('#bench-actions').hidden=votes
-  $('#use-stack').hidden=mode==='stack'||working.has('')
+  $('#use-stack').hidden=votes||mode==='stack'||working.has('')
   $('#use-stack').textContent=calc?'Add to my stack':'Merge into my stack'
   $('#copy-stack').hidden=calc
   $('#reset-stack').hidden=mode==='starter'
