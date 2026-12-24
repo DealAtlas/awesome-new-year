@@ -116,6 +116,12 @@ const shortcuts = (back = '') => `<nav aria-label="Deal shortcuts" class="quick-
 <a href="${back}#type=soon"><span aria-hidden="true">⚡</span>Ending Soon</a>
 <a class="submit-deal" href="https://github.com/${escape(repo)}/issues/new?template=deal.yml"><span aria-hidden="true">＋</span>Submit a Deal</a>
 </nav>`
+// Public Web Analytics site ID. Skip local previews and forks.
+const analytics = process.env.GITHUB_ACTIONS === 'true' &&
+  process.env.GITHUB_REPOSITORY?.toLowerCase() === 'dealatlas/awesome-new-year' &&
+  new URL(base).hostname === 'dealatlas.github.io'
+  ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ca0177ee5f5b4249a61a9883a56895f1"}'></script>`
+  : ''
 const layout = `<!doctype html>
 <html lang="en">
 <head>
@@ -181,6 +187,7 @@ ${directory}
 <footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Vendor kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
+${analytics}
 </body></html>`
 const articles = (await documentSource('GUIDES.md')).split(/^## /m).slice(1)
 const urls = [base]
