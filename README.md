@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![327 listings](https://img.shields.io/badge/listings-327-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![143 seasonal](https://img.shields.io/badge/seasonal-143-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![206 brands](https://img.shields.io/badge/brands-206-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![328 listings](https://img.shields.io/badge/listings-328-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![144 seasonal](https://img.shields.io/badge/seasonal-144-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![207 brands](https://img.shields.io/badge/brands-207-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -16,7 +16,7 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 
 | Build & deploy | Create & work |
 | --- | --- |
-| 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
+| 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (16)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
 | ☁️ [Hosting and domains (31)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
@@ -57,7 +57,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[007 First Light](deals/epic-games/) (Dec 24) · [Alan Wake 2](deals/epic-games/) (Dec 24) · [ASO Atlas](deals/aso-atlas/) (Dec 24) · [DEVONagent Pro](deals/devontechnologies/) (Dec 24) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[image2ai](deals/image2ai/) (Dec 24) · [007 First Light](deals/epic-games/) (Dec 24) · [Alan Wake 2](deals/epic-games/) (Dec 24) · [ASO Atlas](deals/aso-atlas/) (Dec 24) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
@@ -188,7 +188,7 @@ Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/ra
 | [TT Livret](https://typetype.org/fonts/tt-livret/) · 32-style font family | **From $23.40 per style** | Family from $209.40. Match licence use and duration when comparing quotes. | Jan 29 | Listed Dec 24, 2026 |
 | [Linotype BioPlasm](https://www.myfonts.com/blogs/typography-culture/the-font-for-pantone-color-of-the-year-2027-get-bioplasm-free/) · display font | **Free desktop licence** | Apply `AQUASPLASH` at MyFonts for one desktop user. Check other rights separately. | Jan 31 | Listed Dec 24, 2026 |
 
-Brand guides · [Degird](deals/degird/) · [DxO](deals/dxo/) · [MyFonts](deals/myfonts/) · [PaneFlow](deals/paneflow/) · [Synium Software](deals/synium/) · [TypeType](deals/typetype/)
+Brand guides · [Degird](deals/degird/) · [DxO](deals/dxo/) · [image2ai](deals/image2ai/) · [MyFonts](deals/myfonts/) · [PaneFlow](deals/paneflow/) · [Synium Software](deals/synium/) · [TypeType](deals/typetype/)
 
 [Back to categories](#browse-by-category)
 

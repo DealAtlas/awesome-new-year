@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 206 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 207 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -103,6 +103,7 @@ Browse 206 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Icons8](icons8/) | Icons8 Student | Student benefit |
 | [IconScout](iconscout/) | IconScout Student | Student benefit |
 | [IK Multimedia](ik-multimedia/) | IK Multimedia Total VI Max 2 | Seasonal |
+| [image2ai](image2ai/) | image2ai | Seasonal |
 | [Imgbot](imgbot/) | Imgbot Student | Student benefit |
 | [Interview Cake](interview-cake/) | Interview Cake Student | Student benefit |
 | [Kiro](kiro/) | Kiro Free | Free tier |
