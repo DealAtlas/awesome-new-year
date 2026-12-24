@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![103 deals](https://img.shields.io/badge/deals-103-2546ed?style=flat-square)](#browse-by-category) [![14 credit programs](https://img.shields.io/badge/credit%20programs-14-6045be?style=flat-square)](#ongoing-cloud-credits) [![59 brands](https://img.shields.io/badge/brands-59-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![103 deals](https://img.shields.io/badge/deals-103-2546ed?style=flat-square)](#browse-by-category) [![14 credit programs](https://img.shields.io/badge/credit%20programs-14-6045be?style=flat-square)](#ongoing-cloud-credits) [![58 brands](https://img.shields.io/badge/brands-58-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 

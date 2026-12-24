@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 59 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 58 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
