@@ -108,6 +108,12 @@ const guides = [
   { slug: 'lifetime-software', label: 'Lifetime vs annual' },
   { slug: 'team-software', label: 'Team budgets' }
 ]
+const shortcuts = (back = '') => `<nav aria-label="Deal shortcuts" class="quick-links">
+<a href="${back}#trending"><span aria-hidden="true">🔥</span>Trending Deals</a>
+<a href="${back}#type=free"><span aria-hidden="true">🎁</span>Free Deals</a>
+<a href="${back}#type=soon"><span aria-hidden="true">⚡</span>Ending Soon</a>
+<a class="submit-deal" href="https://github.com/${escape(repo)}/issues/new?template=deal.yml"><span aria-hidden="true">＋</span>Submit a Deal</a>
+</nav>`
 const layout = `<!doctype html>
 <html lang="en">
 <head>
@@ -132,8 +138,10 @@ ${base ? `<link rel="canonical" href="${escape(base)}"><meta property="og:url" c
 <style>${css}</style>
 </head>
 <body>
-<header><a class="brand-home" aria-label="DealAtlas home" href="${escape(base)}index.html">${brandMark}DealAtlas</a>
-${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.yml">Submit a deal ↗</a>` : ''}
+<header class="masthead">
+<a class="brand-home" aria-label="DealAtlas home" href="${escape(base)}index.html">${brandMark}DealAtlas</a>
+${shortcuts()}
+<a class="star-repo" href="https://github.com/${escape(repo)}" target="_blank" rel="noopener"><span aria-hidden="true">⭐</span>Star on GitHub</a>
 </header>
 <main>
 <h1>New Year Deals <em>2027</em></h1>
@@ -143,7 +151,7 @@ ${repo ? `<a href="https://github.com/${escape(repo)}/issues/new?template=deal.y
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
 <select aria-label="Category"><option value="">All categories</option>${categories.join('')}</select>
 <select id="when" aria-label="Offer type">
-<option value="">All offers</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
+<option value="">All offers</option><option value="free">Free deals</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
 <option value="saved">Saved deals</option><option value="credits">Cloud credits</option></select>
 <button id="share">Share view ↗</button>
@@ -161,7 +169,8 @@ ${highlights(state)}
 <dialog aria-labelledby="compare-title"><div class="line"><h2 id="compare-title">Compare deals</h2><button id="close">Close ×</button></div>
 <label>Add up to four offers <select id="add"></select></label>
 <div id="matrix"></div><div class="line"><button id="link">Copy comparison link</button><small id="feedback" role="status"></small></div></dialog>
-<div class="summary"><output aria-live="polite"></output><button id="reset" hidden>Clear filters</button></div>
+<div class="summary" tabindex="-1"><output aria-live="polite"></output><button id="reset" hidden>Clear filters</button></div>
+<div id="free-note" hidden>Free licences and selected free plans or trials. Check eligibility, usage limits and billing before activating a service.</div>
 <small>${escape(policy)}</small>
 ${directory}
 </main>
@@ -186,6 +195,7 @@ async function page(folder, markdown, description, kind = 'guide', brand) {
     .replace(/<h2>(Linux VPS|Dedicated GPUs)<\/h2>/g, (_, name) => `<h2 id="${slug(name)}">${name}</h2>`)
     .replace('<table>', () => input + '<table>')
   const html = layout
+    .replace(shortcuts(), () => shortcuts(back))
     .replace('dealatlas-2027.png', brand ? folder + brand.slug + '-social.jpg' : 'dealatlas-2027.png')
     .replace('content="DealAtlas New Year Deals 2027"', () => 'content="'+(brand ? escape(brand.name)+' · ' : '')+'DealAtlas New Year Deals 2027"')
     .replaceAll(escape(base) + '"', escape(base + folder) + '"')

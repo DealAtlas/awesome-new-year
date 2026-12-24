@@ -6,6 +6,10 @@ const statusBox = document.querySelector('body > [role=status]')
 const sections = document.querySelectorAll('section')
 document.querySelector('.tools').hidden = false
 
+// Curate free access explicitly so bonuses bundled with a purchase never count.
+const freePrograms = new Set(['linotype-bioplasm', 'aws-free-tier', 'azure-for-students', 'azure-free-account',
+  'google-cloud-free-trial', 'oracle-cloud-free-tier', 'railway-free'])
+
 function qualifies(row, now, mode = when.value) {
   const end = Number(row.dataset.end)
   const start = Number(row.dataset.start)
@@ -17,6 +21,7 @@ function qualifies(row, now, mode = when.value) {
   switch (mode) {
     case 'recent': return end > 0 && Number(row.dataset.added) <= now && now - Number(row.dataset.added) < 7 * 86400000
     case 'soon': return end > 0 && end - now <= 72 * 3600000
+    case 'free': return freePrograms.has(row.id)
     case 'credits': return !end
     case 'once': return /once|lifetime/i.test(price)
     case 'cheap': {
@@ -52,8 +57,15 @@ function filter() {
     section.hidden = count === 0
     total += count
   }
-  document.querySelector('output').textContent = total ? total + (total === 1 ? ' offer' : ' offers') : 'No matching offers'
-  if (!total && when.value==='saved') document.querySelector('output').textContent = 'No saved offers match. Use ☆ Save on a deal to keep it here.'
+  let label = total ? total + (total === 1 ? ' offer' : ' offers') : 'No matching offers'
+  if (!total && when.value==='saved') label = 'No saved offers match. Use ☆ Save on a deal to keep it here.'
+  const shortcut = when.value === 'free' ? 'Free Deals' : when.value === 'soon' ? 'Ending Soon · 72h' : ''
+  document.querySelector('output').textContent = shortcut ? shortcut + ' · ' + label : label
+  document.querySelector('#free-note').hidden = when.value !== 'free'
+  for (const a of document.querySelectorAll('.quick-links a[href^="#"]')) {
+    if (a.hash === location.hash) a.setAttribute('aria-current', 'location')
+    else a.removeAttribute('aria-current')
+  }
   reset.hidden = !category.value && !query && !when.value
 }
 
@@ -69,6 +81,11 @@ function restore() {
   } else if (dialog.open) dialog.close()
   const target = document.getElementById(location.hash.slice(1))
   if (target?.matches('article,#trending')) target.scrollIntoView()
+  if (['#type=soon','#type=free'].includes(location.hash)) {
+    const results = document.querySelector('.summary')
+    results.focus({preventScroll:true})
+    results.scrollIntoView()
+  }
 }
 
 function update() {
@@ -118,7 +135,9 @@ function track(event) {
 document.addEventListener('click', event => {
   const link = event.target.closest('a')
   if (link?.closest('article')) track(link.classList.contains('brandlink') ? 'brand_click' : 'seller_click')
-  if (link?.href.includes('/issues/new/')) track('open_submission')
+  if (link?.matches('.submit-deal')) track('open_submission')
+  if (link?.matches('.star-repo')) track('github_star_click')
+  if (link?.matches('.quick-links a[href^="#"]') && link.hash === location.hash) restore()
 })
 
 const $ = selector => document.querySelector(selector)
