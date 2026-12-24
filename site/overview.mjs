@@ -1,3 +1,4 @@
+import { collections, standing } from './collections.mjs'
 import { execFileSync } from 'node:child_process'
 
 const excludedFromPicks = new Set(['rackvector'])
@@ -34,7 +35,7 @@ const website = 'https://dealatlas.github.io/awesome-new-year/'
 const repository = 'https://github.com/DealAtlas/awesome-new-year'
 const icons = {
   'AI and automation': '🤖', 'Developer tools': '🛠️', 'Hosting and domains': '☁️', 'GPU & AI Infrastructure': '⚡',
-  'Design and video': '🎨', 'Audio and music': '🎧', 'Business and productivity': '📋', Learning: '📚'
+  'Design and video': '🎨', 'Audio and music': '🎧', 'Business and productivity': '📋', Learning: '📚', Hardware:'⌨️', Gaming:'🎮', 'Security and storage':'🔒', 'Marketing and sales':'📈'
 }
 const stamp = ms => new Date(ms).toLocaleDateString('en-US', {timeZone:'UTC',month:'short',day:'numeric'})
 const badge = (label, value, color, href) => `[![${value} ${label}](https://img.shields.io/badge/${label}-${value}-${color}?style=flat-square)](${href})`
@@ -45,13 +46,16 @@ export function overview(records, now) {
     .sort((a,b) => b.added - a.added || a.name.localeCompare(b.name,'en'))
   const closing = active.filter(r => r.end > now && r.end - now <= 72 * 3600000)
     .sort((a,b) => a.end - b.end)
+  const picked = new Map()
   const picks = choices.flatMap(([name, goal, price, note]) => {
     const r = active.find(item => item.name === name && !excludedFromPicks.has(item.brand))
-    if (!r) return []
+    if (!r || picked.get(r.brand)>=2) return []
     const expected = { t0ggles: ['$30 per seat','$60'], PaneFlow: ['$24/year','$48'], 'AtlasMCP Pro': ['$4.19','$5.99/mo'] }
     const terms = r.price + ' ' + r.terms
     const amounts = expected[name] || [price.split(' ')[0]]
-    return amounts.every(value => terms.includes(value)) ? [{...r, goal, price, note}] : []
+    if (!amounts.every(value => terms.includes(value))) return []
+    picked.set(r.brand,(picked.get(r.brand)||0)+1)
+    return [{...r, goal, price, note}]
   })
   return { active, recent, closing, picks }
 }
@@ -63,13 +67,13 @@ export function readmeTop(intro, records, entries, view, archived) {
     const rows = active.filter(row => row.category === name)
     return `${icons[name] || '•'} [${name} (${rows.length})](#${rows[0].categoryId})`
   })
-  const left = catLinks.filter((_,i) => Object.keys(icons).slice(0,4).includes(categories[i]))
+  const left = catLinks.filter((_,i) => [...Object.keys(icons).slice(0,4),'Hardware','Security and storage'].includes(categories[i]))
   const right = catLinks.filter(link => !left.includes(link))
   const table = left.length && right.length
     ? ['| Build & deploy | Create & work |','| --- | --- |', ...Array.from({length:Math.max(left.length,right.length)}, (_,i) => `| ${left[i] || ''} | ${right[i] || ''} |`)]
     : [catLinks.join(' · ')]
   const panel = intro.match(/<!-- featured -->[^]*?<!-- \/featured -->/)[0]
-  const mini = (rows, date) => rows.slice(0,4).map(r => `[${r.name}](deals/${r.brand}/) (${date(r)})`).join(' · ')
+  const mini = (rows, date) => rows.filter((r,i)=>rows.slice(0,i).filter(x=>x.brand===r.brand).length<2).slice(0,4).map(r => `[${r.name}](deals/${r.brand}/) (${date(r)})`).join(' · ')
   const latest = Math.max(0,...records.map(r => r.checkedAt || 0))
   const quick = [
     '[Free developer stack](' + website + '#starter)', '[Build & share a stack](' + website + '#stack)', '[Savings calculator](' + website + '#calculator)',
@@ -81,10 +85,11 @@ export function readmeTop(intro, records, entries, view, archived) {
     ...(archived ? ['[Archive](#expired-offers)'] : [])
   ]
   const counts = [
-    badge('deals',active.length,'2546ed','#browse-by-category'),
-    badge('credit%20programs',records.filter(r => r.categoryId === 'ongoing-cloud-credits').length,'6045be','#ongoing-cloud-credits').replace('credit%20programs]', 'credit programs]'),
+    badge('listings',records.length,'2546ed',website),
+    badge('seasonal',active.length,'2546ed','#browse-by-category'),
+    badge('ongoing',records.filter(r => r.status === 'ongoing').length,'6045be','#browse-by-category'),
     badge('brands',entries.length,'147357','deals/'),
-    badge('categories',categories.length,'101d44','#browse-by-category'),
+    badge('categories',new Set(records.filter(r=>r.status!=='upcoming').map(r=>r.category)).size,'101d44','#browse-by-category'),
     ...(latest ? [badge('latest%20check',new Date(latest).toISOString().slice(0,10).replaceAll('-','.'),'495872','CONTRIBUTING.md#review-policy').replace('latest%20check]', 'latest check]')] : [])
   ]
   return [
@@ -92,8 +97,11 @@ export function readmeTop(intro, records, entries, view, archived) {
     '[![DealAtlas · Software deals. Clear terms.](brand/banner.png)](' + website + ')',
     summary, counts.join(' '),
     '**[Search all deals](' + website + ')** · **[Brands A–Z](deals/)** · [Submit or fix a deal](' + repository + '/issues/new?template=deal.yml) · [Subscribe via RSS](' + website + 'feed.xml)',
+    '### [Browse collections](' + website + 'collections/)',
+    collections.filter(c=>records.some(r=>r.collections?.includes(c.slug))).map(c=>'['+c.title+']('+website+'collections/'+c.slug+'/)').join(' · '),
     '### Browse by category',
     categories.length ? table.join('\n') : 'The seasonal sale has closed. Browse the archive or ongoing cloud credits below.',
+    '**Year-round programs** · ' + [...new Map(records.filter(r=>standing.has(r.category)).map(r=>[r.category,r.categoryId]))].map(([label,id])=>'['+label+'](#'+id+')').join(' · '),
     quick.join(' · '),
     ...(!picks.length ? [] : ["### Editor’s picks", 'Selected for clear pricing and practical use cases. Follow the product links for terms and sources.',
       ['| Goal | Listed price | What to know |','| --- | --- | --- |',

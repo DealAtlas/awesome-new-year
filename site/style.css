@@ -242,3 +242,21 @@ dialog label { display:block;margin:14px 0 }
   .quote-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .quote-grid label:first-child,.quote-grid label:last-child { grid-column:1/-1 }
 }
+
+.browse-groups { gap:8px; margin:0 0 20px; }
+.browse-groups a { border:1px solid #cdd8ee; padding:7px 11px; border-radius:18px; background:white; font-size:14px; text-decoration:none }
+.browse-groups a:hover,.browse-groups a:focus-visible { background:#e5ebff; border-color:var(--blue) }
+.browse-groups small { margin-left:3px; color:#52617b }
+.collection { max-width:1080px }
+.collection table { display:table; width:100%; table-layout:fixed }
+.collection td,.collection th { white-space:normal; overflow-wrap:anywhere; vertical-align:top; text-align:left }
+.collection th:nth-child(3) { width:38% }
+.collection th:first-child { width:18% }
+@media(max-width:720px) {
+  .collection table,.collection tbody,.collection tr,.collection td { display:block; width:100% }
+  .collection thead { position:absolute; clip-path:inset(100%); width:1px }
+  .collection tr { border:1px solid #cdd8ee; border-radius:12px; margin:12px 0; padding:10px }
+  .collection td { border:none; padding:5px }
+  .collection td:first-child { font-weight:bold; font-size:18px }
+  .collection td:last-child { font-size:13px; color:#52617b }
+}

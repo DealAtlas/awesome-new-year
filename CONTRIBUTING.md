@@ -90,3 +90,9 @@ The JSON field `reviewPolicy` links to the editorial standards. Each offer inclu
 - The first commit containing the product row supplies its addition date. Clone with full history to reproduce these dates. The recent list covers the past seven days. The closing list appears when any seasonal offers end within 72 hours. Both refresh at publish time.
 
 Editor’s picks are selected for transparent first payments and practical use cases. Check the listed amounts against the source when updating a pick. Affiliated promotions appear separately. The contributor link leads to the complete GitHub contributors list.
+
+## Collections and eligibility
+
+Use a seasonal table for a dated discount. Keep permanent free plans, trials, startup grants and student benefits in their respective standing sections. Include the quota, eligibility and expiry after activation when published. For hardware and games, record the store region, platform or model, eligible edition and material purchase conditions. List a product once even when it fits several guides.
+
+Collection membership comes from `site/collections.mjs`. Each slug maps to `collections/<slug>/`, the filter `#type=collection-<slug>` and the `collections` array in `deals.json`. Overlapping guides share offer IDs. Test with `node --test site/season.test.mjs` and preview with `node site/build.mjs` before submitting.

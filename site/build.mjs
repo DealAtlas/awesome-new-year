@@ -1,3 +1,4 @@
+import { standing, collections, memberships, collectionPage } from './collections.mjs'
 import { kitBuilder, kitDirectory } from './sharing.mjs'
 import { firstSeen, overview, readmeTop, summary, policy, feeds } from './overview.mjs'
 import { profiles, makeDirectory, owner, linkCategories } from './profiles.mjs'
@@ -50,7 +51,7 @@ const directory = sections.map(section => {
   }
   const id = slug(name)
   if (id === 'expired-offers') return '<p><a href="https://github.com/DealAtlas/awesome-new-year#expired-offers">Browse expired offers on GitHub ↗</a></p>'
-  const standard = !['upcoming', 'ongoing-cloud-credits', 'free-developer-tools', 'github-student-deals'].includes(id)
+  const standard = id!=='upcoming' && !standing.has(name)
   if (standard) seasonal += table.rows.length
   categories.push(`<option value="${escape(id)}">${escape(name)} (${table.rows.length})</option>`)
   const rows = table.rows.map(cells => {
@@ -75,8 +76,9 @@ const directory = sections.map(section => {
       status: standard ? 'seasonal' : window.length ? 'upcoming' : 'ongoing',
       added: added.get(product.text) || 0, start, end
     }
+    record.collections = memberships(record, now)
     records.push(record)
-    return `<article data-specs="${escape(values[0].split(' · ').slice(1).join(' · ') || name)}" data-kind="${record.status}" data-added="${record.added}" id="${key}" data-start="${start}" data-end="${end}">
+    return `<article data-brand="${record.brand}" data-collections="${record.collections.join(' ')}" data-specs="${escape(values[0].split(' · ').slice(1).join(' · ') || name)}" data-kind="${record.status}" data-added="${record.added}" id="${key}" data-start="${start}" data-end="${end}">
       <div class="product">${title.replace(' · ', '<br>')}<br><a class="brandlink" href="deals/${owner(product.text).slug}/">View details →</a>
       <div class="actions" hidden><button class="save" aria-pressed="false">☆ Save</button><button class="compare" aria-pressed="false">+ Compare</button></div></div>
       <div class="price">${offer}</div>
@@ -122,6 +124,7 @@ const analytics = process.env.GITHUB_ACTIONS === 'true' &&
   new URL(base).hostname === 'dealatlas.github.io'
   ? `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ca0177ee5f5b4249a61a9883a56895f1"}'></script>`
   : ''
+const shelves=collections.map(c=>({...c,count:records.filter(r=>r.collections.includes(c.slug)).length})).filter(c=>c.count)
 const layout = `<!doctype html>
 <html lang="en">
 <head>
@@ -155,6 +158,7 @@ ${shortcuts()}
 <h1>New Year Deals <em>2027</em></h1>
 <p>${escape(summary)}</p>
 <nav><a href="deals/">Browse ${entries.length} brands →</a>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
+<nav class="browse-groups" aria-label="Deal guides">${shelves.slice(0,6).map(c=>`<a href="collections/${c.slug}/">${escape(c.title)} <small>${c.count}</small></a>`).join('')}<a href="collections/">All collections →</a></nav>
 ${stackPanel}
 <div class="tools" hidden>
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
@@ -163,7 +167,8 @@ ${stackPanel}
 <option value="">All offers</option><option value="free">Free deals</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
 <option value="under10">Under $10 upfront</option><option value="lifetime">Lifetime deals</option><option value="student">GitHub Student Deals</option><option value="nocard">No credit card required</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
-<option value="saved">Saved deals</option><option value="credits">Cloud credits</option></select>
+<option value="saved">Saved deals</option><option value="credits">Cloud credits</option>
+<optgroup label="Collections">${shelves.map(c=>`<option value="collection-${c.slug}">${escape(c.title)} (${c.count})</option>`).join('')}</optgroup></select>
 <button id="share">Share view ↗</button>
 </div>
 <div id="shortcuts" hidden><button id="saved">Saved (0)</button><button id="choose">Compare deals</button><small>Saved on this device</small></div>
@@ -224,6 +229,11 @@ async function page(folder, markdown, description, kind = 'guide', brand) {
 for (const [index, guide] of guides.entries()) {
   await page('2027/' + guide.slug + '/', '# ' + articles[index], guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
 }
+await page('collections/', ['# Deal collections · 2027','Choose a guide to compare prices, limits and sources. Each offer can appear in several guides.',
+  ...shelves.map(c=>'## ['+c.title+']('+c.slug+'/) · '+c.count+'\n\n'+c.summary)].join('\n\n'), 'Explore developer and creator deals by use case, from AI coding to cloud storage.', 'collection')
+for (const c of collections) {
+  await page('collections/'+c.slug+'/',collectionPage(c,records),c.summary,'collection')
+}
 await page('editorial/', await readFile('EDITORIAL.md','utf8'), 'How DealAtlas reviews prices, discloses affiliations, ranks deals and handles corrections.', 'editorial')
 await page('deals/', brandDirectory, 'Find software, VPS, GPU, learning and audio deals by brand or product. Browse prices, coupon codes, deadlines and renewal terms.', 'brands')
 await page('share/', kitDirectory(entries), 'Download DealAtlas badges, social images and announcement templates for each brand.', 'brands')
@@ -241,6 +251,7 @@ await writeFile('dist/llms.txt', `# DealAtlas · Awesome New Year Deals 2027
 ## Sources
 
 - [Offers](${base}deals.json) — use source, checked, reviewedOn and reviewLevel for each listing.
+- [Collections](${base}collections/) — match each slug against the collections array in deals.json. Count distinct offer IDs across overlapping guides.
 - [Editorial policy](${base}editorial/) — selection, review limits, relationships, placement and disputes.
 - [Directory](${base}) — append # and the offer ID for a dated entry.
 - [Corrections](https://github.com/${repo}/issues/new?template=deal.yml) — report conflicting evidence without personal details.

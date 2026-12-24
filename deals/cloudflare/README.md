@@ -22,6 +22,30 @@ Application required. Bootstrapped teams under $1M raised can apply for the $10,
 
 No card required to start. Check the limits for functions and other connected services.
 
+### [Cloudflare D1](https://developers.cloudflare.com/d1/platform/pricing/)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free daily database allowance**
+
+5M rows read and 100K written per day. Total storage limited to 5 GB on Workers Free.
+
+### [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free daily allocation**
+
+10,000 Neurons per day. Model costs vary. Extra capacity requires paid usage.
+
+### [Cloudflare R2 Standard](https://developers.cloudflare.com/r2/pricing/)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free monthly allowance**
+
+10 GB-month standard storage and 1M Class A operations. Separate read limits apply. Overage is billable.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem

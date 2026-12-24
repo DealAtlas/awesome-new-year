@@ -4,7 +4,7 @@ Start a repository for a personal project and invite collaborators.
 
 > **Free tier**
 
-## Offer details
+## Compare the offers
 
 ### [GitHub Free](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) · source control
 
@@ -13,6 +13,14 @@ Start a repository for a personal project and invite collaborators.
 **Free personal plan**
 
 Unlimited public and private repositories. Some private features are limited.
+
+### [GitHub Copilot Free](https://github.com/features/copilot/plans)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free individual tier**
+
+2,000 completions per month. Check the separate chat and agent allowance before relying on it for large changes.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

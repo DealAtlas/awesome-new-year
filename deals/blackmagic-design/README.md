@@ -1,0 +1,27 @@
+# Blackmagic Design New Year deals 2027
+
+> **Free tier**
+
+## Offer details
+
+### [DaVinci Resolve Free](https://www.blackmagicdesign.com/products/davinciresolve)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free desktop editor**
+
+Download Resolve rather than the paid Studio edition. Check codecs and GPU requirements.
+
+Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
+
+Test footage from the target camera on your editing computer before buying Studio for an export feature.
+
+Open the linked product above to confirm current eligibility and pricing.
+
+---
+
+[Download the Blackmagic Design sharing kit](https://dealatlas.github.io/awesome-new-year/deals/blackmagic-design/#share-kit)
+
+[All brands](../) · [Explore Spline](../spline/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
+
+Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.

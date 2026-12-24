@@ -1,4 +1,6 @@
-const offsets = { 'Sydney time': 11, 'India time': 5.5, 'Amsterdam time': 1, 'Warsaw time': 1, 'Gulf Standard Time': 4, PT: -8, ET: -5, UTC: 0 }
+import { standing } from './collections.mjs'
+
+const offsets = { 'GMT+6': 6, CET: 1, 'Sydney time': 11, 'India time': 5.5, 'Amsterdam time': 1, 'Warsaw time': 1, 'Gulf Standard Time': 4, PT: -8, ET: -5, UTC: 0 }
 
 // The season spans two calendar years. Unknown zones use UTC for directory rotation.
 export function boundary(label, opening = false) {
@@ -18,7 +20,7 @@ export function rotate(markdown, now) {
   const launched = []
   const sections = parts.map(part => {
     const name = part.split('\n')[0]
-    if (['Submit a deal', 'Ongoing cloud credits', 'Free developer tools', 'GitHub Student Deals'].includes(name)) return part
+    if (name==='Submit a deal' || standing.has(name)) return part
     const lines = part.split('\n')
     const rows = lines.filter(line => line.startsWith('| ['))
     const active = rows.filter(line => {

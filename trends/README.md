@@ -20,3 +20,9 @@ Deploy changes separately with `npx wrangler@4 deploy --config trends/wrangler.j
 ## Community votes
 
 Votes are separate from outbound clicks. GET /votes returns aggregate counts only. POST /vote?id=... receives one random per-offer browser key and the desired state (1 or 0). Setting the same state again is idempotent. Revoking a vote removes the key and its vote. The Worker accepts live seasonal and ongoing offers only. The browser displays only offers that are still live. The existing rate limit applies to both write paths. These are browser votes, not authenticated identities. Clearing site storage or using another browser can create another vote.
+
+## Category review
+
+Run `node trends/by-category.mjs` to group the public 24-hour and seven-day seller click totals by current seasonal category. Expired items drop out. The counts cover tracked directory clicks only. They do not measure sales or unique visitors.
+
+For the hardware and gaming pilots, compare these totals with the visits and referrers for each collection path in Cloudflare Web Analytics. Record GitHub stars separately at the start and end of the same window. A star cannot be attributed to an individual collection from these totals.

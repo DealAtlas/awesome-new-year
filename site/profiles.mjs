@@ -1,3 +1,4 @@
+import { standing } from './collections.mjs'
 import { marked } from 'marked'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { brands } from './brands.mjs'
@@ -47,7 +48,7 @@ export function profiles(sections) {
       const b = owner(name)
       if (seen.has(name)) throw Error('Duplicate listing ' + name)
       seen.add(name)
-      const status = ({ 'Ongoing cloud credits': 'Ongoing', 'Free developer tools': 'Free tier', 'GitHub Student Deals': 'Student benefit', Upcoming: 'Upcoming', 'Expired offers': 'Archived' })[category] || 'Seasonal'
+      const status = standing.get(category) || ({ Upcoming: 'Upcoming', 'Expired offers': 'Archived' })[category] || 'Seasonal'
       groups.get(b.slug).push({ name, status, values: cells.map(c => c.text) })
     }
   }
@@ -58,25 +59,34 @@ export function profiles(sections) {
     if (!related) throw Error('Unknown related brand ' + b.related)
     const statuses = [...new Set(rows.map(r => r.status))].join(' · ')
     const archive = statuses === 'Archived'
+    const summary = b.compact
+      ? [...new Set(rows.map(r => r.name))].slice(0,3).join(' · ') + (rows.length > 3 ? ' and '+(rows.length-3)+' more' : '')
+      : b.summary
     const md = [
       '# ' + b.name + (statuses === 'Ongoing' ? (b.slug === 'amd' ? ' GPU credits' : ' cloud credits') : ' New Year deals 2027'),
-      b.summary,
+      ...(b.compact ? [] : [summary]),
       '> **' + (archive ? 'Archived · The advertised window has closed. Prices below are historical.' : statuses) + '**',
       '## ' + (rows.length > 1 ? 'Compare the offers' : 'Offer details'),
       ...rows.map(offerText),
       'Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.',
+      ...(b.compact ? [
+        ...(b.tip ? [b.tip] : []),
+        ...(archive ? [] : [b.category === 'GitHub Student Deals'
+          ? 'Sign in to GitHub Education, verify enrollment and find **'+b.name+'** in the Student Developer Pack. Check when access ends before activating.'
+          : 'Open the linked product above to confirm current eligibility and pricing.'])
+      ] : [
       '## ' + (archive ? 'How the offer worked' : 'How to redeem'),
       b.how,
       '## ' + b.question,
       b.answer,
       '## ' + (statuses === 'Ongoing' || ['slanted','pointblank','great-learning','learners-ink'].includes(b.slug) ? 'Access and extra costs' : 'Renewal and licence terms'),
-      b.renewal,
+      b.renewal]),
       '---',
       '[Download the '+b.name+' sharing kit](https://dealatlas.github.io/awesome-new-year/deals/'+b.slug+'/#share-kit)',
       '[All brands](../) · [Explore ' + related.name + '](../' + related.slug + '/) · [Report a correction](' + report + ')',
       'Each product title links to the source. “Listed” means the public terms were reviewed. Confirm your region and final amount at checkout.'
     ].join('\n\n') + '\n'
-    return { ...b, rows, statuses, md }
+    return { ...b, summary, rows, statuses, md }
   })
 }
 

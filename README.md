@@ -4,18 +4,26 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![103 deals](https://img.shields.io/badge/deals-103-2546ed?style=flat-square)](#browse-by-category) [![14 credit programs](https://img.shields.io/badge/credit%20programs-14-6045be?style=flat-square)](#ongoing-cloud-credits) [![61 brands](https://img.shields.io/badge/brands-61-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![327 listings](https://img.shields.io/badge/listings-327-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![143 seasonal](https://img.shields.io/badge/seasonal-143-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![206 brands](https://img.shields.io/badge/brands-206-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
+
+### [Browse collections](https://dealatlas.github.io/awesome-new-year/collections/)
+
+[AI Coding Deals](https://dealatlas.github.io/awesome-new-year/collections/ai-coding/) · [Free AI Tools](https://dealatlas.github.io/awesome-new-year/collections/free-ai/) · [GPU Cloud Deals](https://dealatlas.github.io/awesome-new-year/collections/gpu-cloud/) · [Lifetime Deals](https://dealatlas.github.io/awesome-new-year/collections/lifetime/) · [Big Brands](https://dealatlas.github.io/awesome-new-year/collections/big-brands/) · [New Year Exclusives](https://dealatlas.github.io/awesome-new-year/collections/exclusives/) · [Free Forever](https://dealatlas.github.io/awesome-new-year/collections/free-forever/) · [VPN & Security](https://dealatlas.github.io/awesome-new-year/collections/privacy/) · [Cloud Storage](https://dealatlas.github.io/awesome-new-year/collections/storage/) · [Startup Toolkit](https://dealatlas.github.io/awesome-new-year/collections/startup/) · [Courses & Student Deals](https://dealatlas.github.io/awesome-new-year/collections/learning/) · [Hardware Deals](https://dealatlas.github.io/awesome-new-year/collections/hardware/) · [Gaming Deals](https://dealatlas.github.io/awesome-new-year/collections/gaming/)
 
 ### Browse by category
 
 | Build & deploy | Create & work |
 | --- | --- |
-| 🤖 [AI and automation (8)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
-| 🛠️ [Developer tools (21)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (27)](#hosting-and-domains) | 📋 [Business and productivity (13)](#business-and-productivity) |
+| 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
+| 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
+| ☁️ [Hosting and domains (31)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
+| 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (1)](#marketing-and-sales) |
+| ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
+
+**Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
 
 [Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
 
@@ -49,11 +57,11 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[Arahoster hosting](deals/arahoster/) (Dec 23) · [Arahoster VPS](deals/arahoster/) (Dec 23) · [Arahoster WHMCS tools](deals/arahoster/) (Dec 23) · [DomainMarket new hosting](deals/domainmarket/) (Dec 23) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[Arahoster hosting](deals/arahoster/) (Dec 23) · [Arahoster VPS](deals/arahoster/) (Dec 23) · [DomainMarket new hosting](deals/domainmarket/) (Dec 23) · [DomainMarket renewal](deals/domainmarket/) (Dec 23) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
-[Zsolnet Business Web Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business WordPress Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business Email Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[Zsolnet Business Web Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business WordPress Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -69,8 +77,9 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | [Replyzoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · Facebook message automation | **60% off** Pro | `NEWYEAR60` at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Revoye](https://degird.com/blog/degird-new-year-deals-2027) · model API and desktop app | **60% off** paid plans | `NEWYEAR60`. Select a cloud or desktop plan before applying the code. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Flowvdo](https://degird.com/blog/degird-new-year-deals-2027) · Google Flow video workflow | **60% off** paid plans | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
+| [MCPMate](https://mcpmate.io/) | **55% off Pro** | Use CHRISTMAS55 for the WordPress connector. Check licence duration and renewal in cart. | Jan 10 · UTC | Listed Dec 24, 2026 |
 
-Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [serverserv](deals/serverserv/) · [Synium Software](deals/synium/)
+Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MCPMate](deals/mcpmate/) · [serverserv](deals/serverserv/) · [Synium Software](deals/synium/)
 
 [Back to categories](#browse-by-category)
 
@@ -78,6 +87,7 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [se
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
+| [Divi People plugins](https://divipeople.com/) | **$119.60 lifetime, down from $299** | Unlimited sites on the entry bundle. Confirm the included plugins and update rights. | Dec 30 · 11:59 p.m. GMT+6 | Listed Dec 24, 2026 |
 | [Namecheap High Assurance SSL](https://www.namecheap.com/promos/coupons/) · SSL certificate | **$31.99 for one year** | `WRAPSSL`. Longer terms have different annual rates. | Dec 31 | Listed Dec 23, 2026 |
 | [IBM Cloud container runtimes](https://www.ibm.com/cloud/free) · Kubernetes, OpenShift and Code Engine | **50% off for 6 months** | New accounts only. Use `TRYCONTAINERS`. GPU profiles are excluded. | Dec 31 | Listed Dec 24, 2026 |
 | [Arahoster WHMCS tools](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · AraTheme and eligible modules | **50% off** | Use `XMAS50` for eligible themes or modules. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
@@ -97,10 +107,12 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [se
 | [Themewinter](https://themewinter.com/wordpress-christmas-new-year-deals/) · WordPress event, booking, and restaurant plugins | **65% off** eligible premium plugins | Auto-applied. Includes Eventin, Booktics, and WPCafe. | Jan 7 | Listed Dec 23, 2026 |
 | [Rowpunk](https://fore.studio/) · macOS viewer for CSV, JSON, Excel, and Parquet | **$7.99 once**, down from $29 | Sale price shown. One Mac per licence. | Jan 8 | Listed Dec 23, 2026 |
 | [Vitals](https://fore.studio/) · resource monitoring by app | **$14.99 once**, down from $49 | Requires macOS 15 or later. | Jan 8 | Listed Dec 23, 2026 |
+| [Swiper Studio Individual](https://studio.swiperjs.com/blog/christmas-new-year-sale-2026) | **$48 once for Lifetime, down from $96** | Also $4 monthly or $24 annually. Automatic for new purchases. Subscription rate holds while active. | Jan 8 | Listed Dec 24, 2026 |
+| [UI Initiative](https://studio.swiperjs.com/blog/christmas-new-year-sale-2026) | **50% off** | Eligible Swiper effects, templates and plugins in the publisher’s holiday sale. Verify licence scope at checkout. | Jan 8 | Listed Dec 24, 2026 |
 | [AtlasMCP Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress MCP integration | **From $4.19 for the first month**, then $5.99/mo | `XMAS2026`. New customers. The code takes 30% off the first payment for eligible licences. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [E-ICEBLUE Spire](https://www.e-iceblue.com/christmas-sale.html) · document SDKs | **10% off** eligible SDKs and bundles | `GIFT10`. Buy directly from E-ICEBLUE. | Jan 15 | Listed Dec 23, 2026 |
 
-Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Themewinter](deals/themewinter/) · [Wpmet](deals/wpmet/)
+Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/) · [Divi People](deals/divi-people/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Swiper Studio](deals/swiper-studio/) · [Themewinter](deals/themewinter/) · [UI Initiative](deals/ui-initiative/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -111,6 +123,10 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Zsolnet Business Web Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites and 50 GB SSD | **$75 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [Zsolnet Business WordPress Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites with WooCommerce support | **$85 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
+| [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$270 upfront for 24 months** | 4 vCPU, 100 GB NVMe. Panel included. Add-ons free for 12 months. Regular renewal, while stock lasts. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$504 upfront for 24 months** | 6 vCPU, 200 GB NVMe. Panel included. Add-ons free for year one. Regular renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 24 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$714 upfront for 24 months** | 8 vCPU, 300 GB NVMe. Add-ons free for year one. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 48 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$1176 upfront for 24 months** | 12 vCPU, 400 GB NVMe. First 12 months of add-ons included. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
 | [Namecheap](https://www.namecheap.com/promos/coupons/) · domain registration and transfers | **$10.98 for year one** on a new `.dev` or `.app`, including the ICANN fee | `WRAPDOM`. Premium and aftermarket names are excluded. See the [regular renewal rates](https://www.namecheap.com/Domains/). | Dec 31 | Listed Dec 23, 2026 |
 | [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) · VPS | **$1 first month**, then $11.99/mo | New customers on monthly billing. One service per customer. | Dec 31 | Listed Dec 23, 2026 |
 | [IBM Cloud regional VPC](https://www.ibm.com/cloud/free) · virtual servers, file and block storage | **70% off for 12 months** | Choose Madrid (`BUYMAD`), São Paulo (`BUYSAO`) or Osaka (`BUYOSA`). Check regional availability. | Dec 31 | Listed Dec 24, 2026 |
@@ -136,7 +152,7 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Host4Biz hosting](https://host4.biz/en/promo/winter) · web or WordPress hosting | **50% off** | `XMAS2026-HOST` for 24 or 36 months. New orders only. First term at the discounted rate, then regular pricing. | Jan 14 · Warsaw time | Listed Dec 24, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
-Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [XLC](deals/xlc/) · [Zsolnet](deals/zsolnet/)
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [xCloud](deals/xcloud/) · [XLC](deals/xlc/) · [Zsolnet](deals/zsolnet/)
 
 [Back to categories](#browse-by-category)
 
@@ -212,10 +228,13 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [Levers](https://fore.studio/) · menu bar and screen-sharing controls | **$7.99 once**, down from $29 | Requires macOS 15 or later. | Jan 8 | Listed Dec 23, 2026 |
 | [Tabcast](https://fore.studio/) · search open tabs and windows | **$7.99 once**, down from $29 | Requires macOS 14 or later. | Jan 8 | Listed Dec 23, 2026 |
 | [t0ggles](https://t0ggles.com/blog/christmas-new-year-sale-2026) · project management | **$30 per seat for the first year** on annual billing, then $60 at the published regular rate | Auto-applied for new subscriptions. Monthly billing also gets 50% off for the first 12 months. | Jan 8 | Listed Dec 23, 2026 |
+| [Start Page HQ](https://studio.swiperjs.com/blog/christmas-new-year-sale-2026) | **50% off** | New-tab dashboard promotion. Check plan length and renewal on the order page. | Jan 8 | Listed Dec 24, 2026 |
 | [AtlasVoice Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress text to speech | **$41.30 first year** or **$139.30 lifetime** | `XMAS2026`. New customers, one site, first payment only. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Cliezoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · WordPress client portal | **60% off** Pro | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
+| [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
+| [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/) · [Zsolnet](deals/zsolnet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/) · [Zsolnet](deals/zsolnet/)
 
 [Back to categories](#browse-by-category)
 
@@ -231,6 +250,63 @@ Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [F
 Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/learners-ink/) · [pointblank](deals/pointblank/) · [Slanted](deals/slanted/)
 
 [Back to categories](#browse-by-category)
+
+## Marketing and sales
+
+| Product | Price or benefit | Conditions | Ends | Source check |
+| --- | --- | --- | --- | --- |
+| [ASO Atlas](https://asoatlas.com/) | **30% off annual billing** | Holiday pricing for app store keyword tracking. Check the annual invoice and renewal before subscribing. | Jan 5 | Listed Dec 24, 2026 |
+
+Brand guides · [ASO Atlas](deals/aso-atlas/)
+
+## Security and storage
+
+| Product | Price or benefit | Conditions | Ends | Source check |
+| --- | --- | --- | --- | --- |
+| [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 5 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$999 once for lifetime storage** | Five family members share the pool. Usual price $1,999. Check allocation per person. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 10 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$1399 once for lifetime storage** | Up to five people across the same 10 TB pool. Regular price $3,499. | Dec 29 | Listed Dec 24, 2026 |
+| [pCloud Family 3-in-1](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$759 once for the lifetime bundle** | Includes family storage, Pass Family and Encryption. Review capacity and supported devices. | Dec 29 | Listed Dec 24, 2026 |
+
+Brand guides · [pCloud](deals/pcloud/)
+
+## Hardware
+
+| Product | Price or benefit | Conditions | Ends | Source check |
+| --- | --- | --- | --- | --- |
+| [Logitech US holiday pairs](https://www.logitech.com/en-us/shop/deals) | **30% off the lower-priced eligible item** | US store, two qualifying products in cart. Exclusions and stock limits apply. Shipping and taxes extra. Check the local return policy. | Jan 3 | Listed Dec 24, 2026 |
+
+Brand guides · [Logitech](deals/logitech/)
+
+## Gaming
+
+| Product | Price or benefit | Conditions | Ends | Source check |
+| --- | --- | --- | --- | --- |
+| [GOG Winter Sale](https://www.gog.com/pressroom/more-winter-sale-surprises-circle-empires-giveaway-and-all-time-high-discount-on-baldurs-gate-3/) | **35% off Baldur’s Gate 3** | Selected PC titles. Regional pricing and individual deadlines can vary. | Jan 3 · 08:59 CET | Listed Dec 24, 2026 |
+| [Steam Winter Sale](https://store.steampowered.com/) | **Selected games at least 90% off** | Use the deep discounts section. Local currency, platform and publisher restrictions apply. | Jan 4 · 09:59 PT | Listed Dec 24, 2026 |
+| [EA Sports FC 27 Standard](https://store.playstation.com/en-us/product/UP0006-PPSA34015_00-27STANDARDBUNDLE) | **$27.99 once, down from $69.99** | US PlayStation Store. PS4 and PS5 edition. Check PS Plus requirements for online play. | Jan 9 · 07:59 UTC | Listed Dec 24, 2026 |
+| [Clair Obscur: Expedition 33](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$39.99 once, down from $49.99** | US PC store. 20% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Grand Theft Auto V Enhanced](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$14.99 once, down from $29.99** | US PC store. 50% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Red Dead Redemption 2](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$14.99 once, down from $59.99** | US PC store. 75% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Cyberpunk 2077](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$17.99 once, down from $59.99** | US PC store. 70% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Alan Wake 2](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$14.99 once, down from $49.99** | US PC store. 70% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Battlefield 6](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$17.49 once, down from $69.99** | US PC store. 75% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [The Last of Us Part I](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$29.99 once, down from $59.99** | US PC store. 50% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [God of War](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$19.99 once, down from $49.99** | US PC store. 60% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Marvel’s Spider-Man 2](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$40.19 once, down from $59.99** | US PC store. 33% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Kernel Hearts](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$15.99 once, down from $19.99** | US PC store. 20% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [007 First Light](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$34.99 once, down from $69.99** | US PC store. 50% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Resident Evil Requiem](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$39.89 once, down from $69.99** | US PC store. 43% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [STAR WARS: Galactic Racer](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$41.99 once, down from $59.99** | US PC store. 30% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Onimusha: Way of the Sword](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$55.99 once, down from $69.99** | US PC store. 20% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Assassin's Creed Black Flag Resynced](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$44.99 once, down from $59.99** | US PC store. 25% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [CONTROL Resonant](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$47.99 once, down from $59.99** | US PC store. 20% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [DEATH STRANDING 2: ON THE BEACH](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$46.89 once, down from $69.99** | US PC store. 33% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [LEGO Batman: Legacy of the Dark Knight](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$41.99 once, down from $69.99** | US PC store. 40% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Ghost of Tsushima DIRECTOR'S CUT](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$29.99 once, down from $59.99** | US PC store. 50% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+| [Borderlands4](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$23.09 once, down from $69.99** | US PC store. 67% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
+
+Brand guides · [Epic Games](deals/epic-games/) · [GOG](deals/gog/) · [PlayStation](deals/playstation/) · [Steam](deals/steam/)
 
 ## Upcoming
 
@@ -258,8 +334,12 @@ Brand guides · [CopVPN](deals/copvpn/)
 | [Neon for Startups](https://neon.com/startups) | **Up to $1,000 for eligible self-funded teams** | Early products with under $1M raised. A separate venture track offers up to $200,000 across Neon and Databricks for qualifying applicants. | Listed Dec 24, 2026 |
 | [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) | **$300 for 30 days** | New accounts. Eligible OCI services only. Always Free resources have separate limits. | Listed Dec 24, 2026 |
 | [Railway Free](https://docs.railway.com/pricing/free-trial) | **$5 in monthly usage credits** | No card required. Idle services sleep. A new account starts with a separate one-time $5 trial grant for 30 days. | Listed Dec 24, 2026 |
+| [Nebius AI Builder](https://dev.nebius.com/builders) | **$25 AI Cloud credit** | Join the Builder Program. No credit card required for this benefit. GPU availability and spot pricing vary. | Listed Dec 24, 2026 |
+| [Fly.io starter credit](https://docs.fly.io/about/free-plan/) | **$1 one-time trial credit** | No credit card required for this option. Ends after seven days or when used. Machines stop after five continuous minutes. | Listed Dec 24, 2026 |
+| [Deepgram welcome credit](https://deepgram.com/pricing) | **$200 usage credit** | Speech APIs. Pay-as-you-go pricing follows the free balance. Review auto-reload settings. | Listed Dec 24, 2026 |
+| [AssemblyAI initial credit](https://www.assemblyai.com/pricing) | **$50 usage credit** | Try the speech API. Check eligible models and paid rates after the balance runs out. | Listed Dec 24, 2026 |
 
-Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd/) · [AWS](deals/aws/) · [Cloudflare](deals/cloudflare/) · [Google Cloud](deals/google-cloud/) · [IBM Cloud](deals/ibm-cloud/) · [Microsoft Azure](deals/azure/) · [Modal](deals/modal/) · [Neon](deals/neon/) · [Oracle Cloud](deals/oracle-cloud/) · [Railway](deals/railway/)
+Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd/) · [AssemblyAI](deals/assemblyai/) · [AWS](deals/aws/) · [Cloudflare](deals/cloudflare/) · [Deepgram](deals/deepgram/) · [Fly.io](deals/fly-io/) · [Google Cloud](deals/google-cloud/) · [IBM Cloud](deals/ibm-cloud/) · [Microsoft Azure](deals/azure/) · [Modal](deals/modal/) · [Nebius](deals/nebius/) · [Neon](deals/neon/) · [Oracle Cloud](deals/oracle-cloud/) · [Railway](deals/railway/)
 
 ## Free developer tools
 
@@ -269,8 +349,26 @@ Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd
 | [Cloudflare Pages](https://www.cloudflare.com/products/pages/) · deploy a frontend | **Free tier** | No card required to start. Check the limits for functions and other connected services. | Listed Dec 24, 2026 |
 | [Neon Free](https://neon.com/pricing) · Postgres | **Free tier** | 100 CU-hours per project per month and 1 GB per project. No card required. | Listed Dec 24, 2026 |
 | [Supabase Free](https://supabase.com/pricing) · database and backend | **Free tier** | Two active projects. 500 MB database size. Projects pause after a week of inactivity. | Listed Dec 24, 2026 |
+| [Docker Desktop Personal](https://docs.docker.com/subscription/desktop-license/) | **Free for eligible users** | Personal, educational and non-commercial open source use. Eligible small businesses need under 250 employees and under $10M annual revenue. | Listed Dec 24, 2026 |
+| [Postman Free](https://www.postman.com/pricing/) | **Free individual API tools** | API client and core testing tools. Check separate agent and collaboration limits. | Listed Dec 24, 2026 |
+| [GitLab Free](https://about.gitlab.com/pricing/) | **Free hosted development** | No credit card required. Five users per top-level group on the listed tier. Check CI limits. | Listed Dec 24, 2026 |
+| [Vercel Hobby](https://vercel.com/docs/plans/hobby) | **Free personal hosting** | For non-commercial personal projects. Review transfer and function quotas before deploying. | Listed Dec 24, 2026 |
+| [Render Free Web Service](https://render.com/docs/free) | **Free with 750 instance hours monthly** | Shared workspace quota. Services sleep after 15 idle minutes. Free Postgres has a separate expiry. | Listed Dec 24, 2026 |
+| [Netlify Free](https://www.netlify.com/pricing/) | **Free hosting tier** | Metered usage allowance. Check the credit dashboard for deploy and bandwidth charges. | Listed Dec 24, 2026 |
+| [Lightning CPU Studio](https://lightning.ai/pricing/) | **Free CPU workspace** | No credit card required. One CPU Studio with a restart every four hours. GPU use costs extra. | Listed Dec 24, 2026 |
+| [Cloudflare D1](https://developers.cloudflare.com/d1/platform/pricing/) | **Free daily database allowance** | 5M rows read and 100K written per day. Total storage limited to 5 GB on Workers Free. | Listed Dec 24, 2026 |
+| [Turso Free](https://turso.tech/pricing) | **Free database tier** | 100 databases with 5 GB storage allocation. Check row limits separately. | Listed Dec 24, 2026 |
+| [Upstash Redis Free](https://upstash.com/pricing/redis) | **Free with 500K commands per month** | 250 MB data and 10 GB of monthly bandwidth. Review paid plans before scaling. | Listed Dec 24, 2026 |
+| [Redis Cloud Free](https://redis.io/pricing/) | **Free shared 30 MB database** | One small database with community support and best-effort availability. | Listed Dec 24, 2026 |
+| [Convex Free](https://www.convex.dev/pricing) | **Free for prototypes** | One to six developers. Choose Free and check usage limits before enabling paid Starter billing. | Listed Dec 24, 2026 |
+| [Auth0 Free](https://auth0.com/pricing) | **Free for up to 25,000 monthly active users** | No credit card required at signup. Check connection types and feature restrictions. | Listed Dec 24, 2026 |
+| [Honeycomb Free](https://www.honeycomb.io/pricing) | **Free with 20M events monthly** | Includes a separate allowance of 100M metric data points a month. | Listed Dec 24, 2026 |
+| [Grafana Cloud Free](https://grafana.com/pricing/) | **Free monitoring plan** | Limits differ for metrics, traces and logs. Check retention for each signal. | Listed Dec 24, 2026 |
+| [UptimeRobot Free](https://uptimerobot.com/pricing/) | **Free with 50 monitors** | Five-minute checks. No credit card required. | Listed Dec 24, 2026 |
+| [PostHog Free](https://posthog.com/pricing) | **Free monthly product quotas** | No credit card required. One project, unlimited team members. Each product has its own usage allowance. | Listed Dec 24, 2026 |
+| [Bitbucket Free](https://www.atlassian.com/software/bitbucket/pricing) | **Free for up to five users** | Check Pipelines minutes and storage before enabling continuous builds. | Listed Dec 24, 2026 |
 
-Brand guides · [Cloudflare](deals/cloudflare/) · [GitHub](deals/github/) · [Neon](deals/neon/) · [Supabase](deals/supabase/)
+Brand guides · [Atlassian](deals/atlassian/) · [Auth0](deals/auth0/) · [Cloudflare](deals/cloudflare/) · [Convex](deals/convex/) · [Docker](deals/docker/) · [GitHub](deals/github/) · [GitLab](deals/gitlab/) · [Grafana Labs](deals/grafana-labs/) · [Honeycomb](deals/honeycomb/) · [Lightning AI](deals/lightning-ai/) · [Neon](deals/neon/) · [Netlify](deals/netlify/) · [PostHog](deals/posthog/) · [Postman](deals/postman/) · [Redis](deals/redis/) · [Render](deals/render/) · [Supabase](deals/supabase/) · [Turso](deals/turso/) · [Upstash](deals/upstash/) · [UptimeRobot](deals/uptimerobot/) · [Vercel](deals/vercel/)
 
 ## GitHub Student Deals
 
@@ -283,8 +381,214 @@ Brand guides · [Cloudflare](deals/cloudflare/) · [GitHub](deals/github/) · [N
 | [MongoDB Student](https://education.github.com/pack) | **$50 Atlas credit** | Verified GitHub Education students. Includes access to Compass and MongoDB University. Monitor billable database usage. | Listed Dec 24, 2026 |
 | [Termius Student](https://education.github.com/pack) | **Free Pro and Team features** | Verified GitHub Education students. Available while you remain a student. | Listed Dec 24, 2026 |
 | [TECH Student Domain](https://education.github.com/pack) | **One free year** | Verified GitHub Education students. One standard .TECH registration. Check the second-year renewal rate. | Listed Dec 24, 2026 |
+| [Name.com Student](https://education.github.com/pack) | **One free eligible domain** | Verified GitHub students. Compare renewal prices across the participating extensions. | Listed Dec 24, 2026 |
+| [Microsoft Student](https://education.github.com/pack) | **Microsoft 365 education pricing** | Verified GitHub students. Check campus eligibility for free or discounted access and 1 TB storage. | Listed Dec 24, 2026 |
+| [Notion Student](https://education.github.com/pack) | **Education plan with AI allowance** | Verified GitHub students. Activate Plus features in your education workspace. | Listed Dec 24, 2026 |
+| [Heroku Student](https://education.github.com/pack) | **$13 in monthly credits for 24 months** | Verified GitHub students. Budget for usage above each monthly grant. | Listed Dec 24, 2026 |
+| [GitHub Copilot Student](https://education.github.com/pack) | **Unlimited code completions** | Verified GitHub students. Agent and chat allowances are limited. | Listed Dec 24, 2026 |
+| [DataCamp Student](https://education.github.com/pack) | **Three months of subscription access** | Verified GitHub students. Start when you have time for a learning track. | Listed Dec 24, 2026 |
+| [Boot.dev Student](https://education.github.com/pack) | **Three months of full access** | Verified GitHub students. Plan a backend project during the access window. | Listed Dec 24, 2026 |
+| [Datadog Student](https://education.github.com/pack) | **Two years of Pro for ten servers** | Verified GitHub students. Check separate charges for logs and add-ons. | Listed Dec 24, 2026 |
+| [Testmail Student](https://education.github.com/pack) | **Essential while studying** | Verified GitHub students. Use a dedicated inbox for automated email tests. | Listed Dec 24, 2026 |
+| [Educative Student](https://education.github.com/pack) | **Six months of selected courses** | Verified GitHub students. Check the eligible course list before enrolling. | Listed Dec 24, 2026 |
+| [Codédex Student](https://education.github.com/pack) | **One month of Club** | Verified GitHub students. Choose a coding track before activation. | Listed Dec 24, 2026 |
+| [GitHub Codespaces Student](https://education.github.com/pack) | **Codespaces Pro allowance** | Verified GitHub students. Compute and storage have separate limits. | Listed Dec 24, 2026 |
+| [Stripe Student](https://education.github.com/pack) | **$25 in fee credits** | Verified GitHub students. Applies to processing fees. Check country eligibility. | Listed Dec 24, 2026 |
+| [Clerk Student](https://education.github.com/pack) | **Pro while enrolled** | Verified GitHub students. Check user quotas for your application. | Listed Dec 24, 2026 |
+| [Camber Student](https://education.github.com/pack) | **Student coding agent access** | Verified GitHub students. Available during enrollment for data projects. | Listed Dec 24, 2026 |
+| [Sentry Student](https://education.github.com/pack) | **One year of monitoring** | Verified GitHub students. Includes 50,000 errors and 500 replays. Check renewal eligibility. | Listed Dec 24, 2026 |
+| [BrowserStack Student](https://education.github.com/pack) | **One year of Automate Mobile** | Verified GitHub students. One user with one parallel test session. | Listed Dec 24, 2026 |
+| [New Relic Student](https://education.github.com/pack) | **Monitoring access while enrolled** | Verified GitHub students. Check data ingestion limits before connecting a service. | Listed Dec 24, 2026 |
+| [Appwrite Student](https://education.github.com/pack) | **Education plan for two projects** | Verified GitHub students. Choose which projects need the student allowance. | Listed Dec 24, 2026 |
+| [Zyte Student](https://education.github.com/pack) | **One Scrapy Cloud unit** | Verified GitHub students. Budget processing time around a single unit. | Listed Dec 24, 2026 |
+| [Bootstrap Studio Student](https://education.github.com/pack) | **Licence while enrolled** | Verified GitHub students. Check export options before graduation. | Listed Dec 24, 2026 |
+| [LocalStack Student](https://education.github.com/pack) | **Student licence** | Verified GitHub students. Run supported AWS services locally. Real cloud usage is separate. | Listed Dec 24, 2026 |
+| [IconScout Student](https://education.github.com/pack) | **60 premium icons monthly for one year** | Verified GitHub students. Only participating contributors qualify. | Listed Dec 24, 2026 |
+| [Arduino Student](https://education.github.com/pack) | **Six months of Arduino Cloud** | Verified GitHub students. Check separate discounts on eligible hardware. | Listed Dec 24, 2026 |
+| [Deepnote Student](https://education.github.com/pack) | **Team while studying** | Verified GitHub students. Check compute limits before sharing notebooks. | Listed Dec 24, 2026 |
+| [Polypane Student](https://education.github.com/pack) | **One year of Individual** | Verified GitHub students. Use the browser for responsive layout testing. | Listed Dec 24, 2026 |
+| [Icons8 Student](https://education.github.com/pack) | **Three months of asset access** | Verified GitHub students. Check licence terms for published designs. | Listed Dec 24, 2026 |
+| [LambdaTest Student](https://education.github.com/pack) | **One year of Live** | Verified GitHub students. Check platform coverage for manual browser testing. | Listed Dec 24, 2026 |
+| [Scrimba Student](https://education.github.com/pack) | **One month of Pro** | Verified GitHub students. Select a course before starting the access period. | Listed Dec 24, 2026 |
+| [Travis CI Student](https://education.github.com/pack) | **Private builds while enrolled** | Verified GitHub students. Check available build minutes for private repositories. | Listed Dec 24, 2026 |
+| [Doppler Student](https://education.github.com/pack) | **Team while studying** | Verified GitHub students. Plan access transfers before leaving a project. | Listed Dec 24, 2026 |
+| [Visme Student](https://education.github.com/pack) | **Three months of Starter** | Verified GitHub students. Review export formats before building presentations. | Listed Dec 24, 2026 |
+| [CodeScene Student](https://education.github.com/pack) | **Private repository analysis** | Verified GitHub students. Connect an eligible student project. | Listed Dec 24, 2026 |
+| [PomoDone Student](https://education.github.com/pack) | **Two years of Lite** | Verified GitHub students. Check integrations for your task manager. | Listed Dec 24, 2026 |
+| [Adafruit Student](https://education.github.com/pack) | **One year of IO+** | Verified GitHub students. Selected hardware discounts are separate. | Listed Dec 24, 2026 |
+| [Blackfire Student](https://education.github.com/pack) | **Developer subscription** | Verified GitHub students. Check supported runtimes before profiling an app. | Listed Dec 24, 2026 |
+| [Pageclip Student](https://education.github.com/pack) | **Basic while studying** | Verified GitHub students. Review form submission limits before launch. | Listed Dec 24, 2026 |
+| [HazeOver Student](https://education.github.com/pack) | **Mac licence with minor updates** | Verified GitHub students. Check compatibility with your macOS version. | Listed Dec 24, 2026 |
+| [ToDiagram Student](https://education.github.com/pack) | **Pro with ten cloud documents** | Verified GitHub students. AI features excluded. | Listed Dec 24, 2026 |
+| [Astra Security Student](https://education.github.com/pack) | **Six months of website protection** | Verified GitHub students. Includes a firewall and malware scanning. | Listed Dec 24, 2026 |
+| [Requestly Student](https://education.github.com/pack) | **One year of Professional** | Verified GitHub students. Check available browser and desktop workflows. | Listed Dec 24, 2026 |
+| [GitKraken Student](https://education.github.com/pack) | **Six months of student tools** | Verified GitHub students. Includes GitLens. Discounts on Pro may follow. | Listed Dec 24, 2026 |
+| [Simple Analytics Student](https://education.github.com/pack) | **One year of Starter** | Verified GitHub students. Up to 100,000 monthly pageviews. | Listed Dec 24, 2026 |
+| [Interview Cake Student](https://education.github.com/pack) | **One week of preparation** | Verified GitHub students. Activate close to a technical interview. | Listed Dec 24, 2026 |
+| [Codecov Student](https://education.github.com/pack) | **Coverage for public and private projects** | Verified GitHub students. Confirm repository permissions before installation. | Listed Dec 24, 2026 |
+| [Xojo Student](https://education.github.com/pack) | **Pro while studying** | Verified GitHub students. Check platform support before starting a desktop project. | Listed Dec 24, 2026 |
+| [Working Copy Student](https://education.github.com/pack) | **Pro while studying** | Verified GitHub students. Check device compatibility for mobile Git workflows. | Listed Dec 24, 2026 |
+| [AlgoExpert Student](https://education.github.com/pack) | **20 practice questions and 10% off** | Verified GitHub students. Try the included interview problems before purchasing. | Listed Dec 24, 2026 |
+| [Honeybadger Student](https://education.github.com/pack) | **One year of Small** | Verified GitHub students. Review error quotas before enabling notifications. | Listed Dec 24, 2026 |
+| [Imgbot Student](https://education.github.com/pack) | **All repositories while studying** | Verified GitHub students. Check repository access before enabling image optimization. | Listed Dec 24, 2026 |
+| [GoRails Student](https://education.github.com/pack) | **12 months of video access** | Verified GitHub students. Choose tutorials matching your Rails version. | Listed Dec 24, 2026 |
+| [CARTO Student](https://education.github.com/pack) | **Additional storage and location credits** | Verified GitHub students. Review dataset and request limits separately. | Listed Dec 24, 2026 |
+| [DevCycle Student](https://education.github.com/pack) | **One year of Starter** | Verified GitHub students. Check feature flag limits for each environment. | Listed Dec 24, 2026 |
+| [PopSQL Student](https://education.github.com/pack) | **Premium while studying** | Verified GitHub students. Check database compatibility before connecting. | Listed Dec 24, 2026 |
+| [DeepScan Student](https://education.github.com/pack) | **Six-month trial** | Verified GitHub students. Select projects for static analysis before starting. | Listed Dec 24, 2026 |
+| [POEditor Student](https://education.github.com/pack) | **One year of Plus** | Verified GitHub students. Count translation strings across languages. | Listed Dec 24, 2026 |
+| [Blockchair Student](https://education.github.com/pack) | **100,000 API requests** | Verified GitHub students. Estimate calls per query for your dataset. | Listed Dec 24, 2026 |
+| [SQLGate Student](https://education.github.com/pack) | **One year of selected Standard features** | Verified GitHub students. Confirm support for your database engine. | Listed Dec 24, 2026 |
+| [ConfigCat Student](https://education.github.com/pack) | **1,000 flags with unlimited users** | Verified GitHub students. Check request quotas before rollout. | Listed Dec 24, 2026 |
+| [Appfigures Student](https://education.github.com/pack) | **One year of performance reports** | Verified GitHub students. Connect eligible app store accounts. | Listed Dec 24, 2026 |
+| [Vaadin Student](https://education.github.com/pack) | **Pro access** | Verified GitHub students. Check the Java version required for your project. | Listed Dec 24, 2026 |
+| [ThemeIsle Student](https://education.github.com/pack) | **One year of Neve Agency** | Verified GitHub students. Review theme update rights after eligibility ends. | Listed Dec 24, 2026 |
+| [Dashlane Student](https://education.github.com/pack) | **Six months of Premium** | Verified GitHub students. Review renewal pricing before moving your vault. | Listed Dec 24, 2026 |
+| [Tower Student](https://education.github.com/pack) | **Six months of Pro** | Verified GitHub students. Check ongoing student discount eligibility before renewal. | Listed Dec 24, 2026 |
+| [SymfonyCasts Student](https://education.github.com/pack) | **Three months of training** | Verified GitHub students. Start with the track matching your framework version. | Listed Dec 24, 2026 |
 
-Brand guides · [GitHub Education](deals/github-education/)
+Brand guides · [Adafruit](deals/adafruit/) · [AlgoExpert](deals/algoexpert/) · [Appfigures](deals/appfigures/) · [Appwrite](deals/appwrite/) · [Arduino](deals/arduino/) · [Astra Security](deals/astra-security/) · [Blackfire](deals/blackfire/) · [Blockchair](deals/blockchair/) · [Boot.dev](deals/boot-dev/) · [Bootstrap Studio](deals/bootstrap-studio/) · [BrowserStack](deals/browserstack/) · [Camber](deals/camber/) · [CARTO](deals/carto/) · [Clerk](deals/clerk/) · [Codecov](deals/codecov/) · [Codédex](deals/cod-dex/) · [CodeScene](deals/codescene/) · [ConfigCat](deals/configcat/) · [Dashlane](deals/dashlane/) · [DataCamp](deals/datacamp/) · [Datadog](deals/datadog/) · [Deepnote](deals/deepnote/) · [DeepScan](deals/deepscan/) · [DevCycle](deals/devcycle/) · [Doppler](deals/doppler/) · [Educative](deals/educative/) · [GitHub Education](deals/github-education/) · [GitKraken](deals/gitkraken/) · [GoRails](deals/gorails/) · [HazeOver](deals/hazeover/) · [Heroku](deals/heroku/) · [Honeybadger](deals/honeybadger/) · [Icons8](deals/icons8/) · [IconScout](deals/iconscout/) · [Imgbot](deals/imgbot/) · [Interview Cake](deals/interview-cake/) · [LambdaTest](deals/lambdatest/) · [LocalStack](deals/localstack/) · [Microsoft](deals/microsoft/) · [Name.com](deals/name-com/) · [New Relic](deals/new-relic/) · [Notion](deals/notion/) · [Pageclip](deals/pageclip/) · [POEditor](deals/poeditor/) · [Polypane](deals/polypane/) · [PomoDone](deals/pomodone/) · [PopSQL](deals/popsql/) · [Requestly](deals/requestly/) · [Scrimba](deals/scrimba/) · [Sentry](deals/sentry/) · [Simple Analytics](deals/simple-analytics/) · [SQLGate](deals/sqlgate/) · [Stripe](deals/stripe/) · [SymfonyCasts](deals/symfonycasts/) · [Testmail](deals/testmail/) · [ThemeIsle](deals/themeisle/) · [ToDiagram](deals/todiagram/) · [Tower](deals/tower/) · [Travis CI](deals/travis-ci/) · [Vaadin](deals/vaadin/) · [Visme](deals/visme/) · [Working Copy](deals/working-copy/) · [Xojo](deals/xojo/) · [Zyte](deals/zyte/)
+
+## AI coding assistants
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [GitHub Copilot Free](https://github.com/features/copilot/plans) | **Free individual tier** | 2,000 completions per month. Check the separate chat and agent allowance before relying on it for large changes. | Listed Dec 24, 2026 |
+| [Codex Free](https://developers.openai.com/codex/pricing/) | **Free desktop access** | For small coding tasks. Availability depends on rollout, model and usage limits. | Listed Dec 24, 2026 |
+| [Kiro Free](https://kiro.dev/pricing/) | **Free with 50 credits per month** | Credit consumption varies by model and task. Extra usage requires a plan change. | Listed Dec 24, 2026 |
+| [Bolt Free](https://bolt.new/pricing) | **Free with 1M tokens monthly** | Daily cap of 300K tokens. Hosting limits also apply. | Listed Dec 24, 2026 |
+| [Lovable Free](https://lovable.dev/pricing) | **Free with up to 30 build credits monthly** | Five daily build credits subject to the monthly ceiling. Check hosting and AI usage separately. | Listed Dec 24, 2026 |
+| [v0 Free](https://v0.app/pricing) | **Free with seven messages per day** | Includes visual editing, GitHub sync and Vercel deployment. Hosting quotas apply separately. | Listed Dec 24, 2026 |
+| [Zed Personal](https://zed.dev/pricing) | **Free code editor** | Connect personal API keys or external agents. Third-party AI usage can cost extra. | Listed Dec 24, 2026 |
+
+Brand guides · [Bolt](deals/bolt/) · [GitHub](deals/github/) · [Kiro](deals/kiro/) · [Lovable](deals/lovable/) · [OpenAI](deals/openai/) · [Vercel](deals/vercel/) · [Zed](deals/zed/)
+
+## AI chat and inference
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [ChatGPT Free](https://chatgpt.com/pricing) | **Free personal chat** | Limits apply to uploads, images, voice and research. Separate API billing. | Listed Dec 24, 2026 |
+| [Claude Free](https://claude.com/pricing) | **Free chat access** | Web, mobile and desktop usage subject to session and weekly limits. API usage billed separately. | Listed Dec 24, 2026 |
+| [Gemini API Free Tier](https://ai.google.dev/gemini-api/docs/pricing) | **Free on selected models** | Model and region restrictions apply. Check rate limits and data-use terms before sending project data. | Listed Dec 24, 2026 |
+| [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) | **Free daily allocation** | 10,000 Neurons per day. Model costs vary. Extra capacity requires paid usage. | Listed Dec 24, 2026 |
+| [GroqCloud Free](https://console.groq.com/docs/rate-limits) | **Free inference tier** | Per-model request and token caps apply. Check the limits in your account. | Listed Dec 24, 2026 |
+
+Brand guides · [Anthropic](deals/anthropic/) · [Cloudflare](deals/cloudflare/) · [Google](deals/google/) · [Groq](deals/groq/) · [OpenAI](deals/openai/)
+
+## Creative AI and video
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [ElevenLabs Free](https://elevenlabs.io/pricing) | **Free with 10k credits monthly** | Three Studio projects. Check commercial rights and model-specific usage before publishing. | Listed Dec 24, 2026 |
+| [Leonardo Free](https://leonardo.ai/pricing) | **Free with 150 fast tokens daily** | Creations are public on Free. Automatic model selection and basic quality settings. | Listed Dec 24, 2026 |
+| [Adobe Firefly Free](https://www.adobe.com/products/firefly/plans.html) | **Free limited daily generations** | Eligible images and video subject to daily allowances and model availability. | Listed Dec 24, 2026 |
+| [DaVinci Resolve Free](https://www.blackmagicdesign.com/products/davinciresolve) | **Free desktop editor** | Download Resolve rather than the paid Studio edition. Check codecs and GPU requirements. | Listed Dec 24, 2026 |
+| [Spline Free](https://spline.design/pricing) | **Free 3D editor** | Watermarked web exports, limited personal files and 20 MCP tool calls daily. No included generation credits. | Listed Dec 24, 2026 |
+| [Canva Free](https://www.canva.com/pricing/) | **Free for one person** | Individual design tools. Check asset licences and paid template elements before exporting. | Listed Dec 24, 2026 |
+| [Loom Starter](https://www.loom.com/pricing) | **Free video recording** | Up to 25 videos. Screen recordings limited to five minutes each. | Listed Dec 24, 2026 |
+| [Figma Starter](https://www.figma.com/pricing/) | **Free design workspace** | Unlimited drafts. AI credits limited to 150 a day and 500 a month. | Listed Dec 24, 2026 |
+
+Brand guides · [Adobe](deals/adobe/) · [Blackmagic Design](deals/blackmagic-design/) · [Canva](deals/canva/) · [ElevenLabs](deals/elevenlabs/) · [Figma](deals/figma/) · [Leonardo AI](deals/leonardo-ai/) · [Loom](deals/loom/) · [Spline](deals/spline/)
+
+## VPN and security
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Proton VPN Free](https://protonvpn.com/free-vpn) | **Free unlimited VPN data** | Limited free server selection. Check feature availability before relying on a specific country. | Listed Dec 24, 2026 |
+| [Proton Mail Free](https://proton.me/mail/pricing) | **Free personal mailbox** | Select the free account. Paid Mail Plus promotions have separate renewal terms. | Listed Dec 24, 2026 |
+| [TunnelBear Free](https://www.tunnelbear.com/pricing) | **Free 2 GB allowance** | A capped VPN tier for occasional use. Confirm remaining data in the app. | Listed Dec 24, 2026 |
+| [hide.me Free](https://hide.me/en/pricing) | **Free VPN tier** | No credit card required. Free server and device restrictions apply. | Listed Dec 24, 2026 |
+| [Bitwarden Free](https://bitwarden.com/pricing/) | **Free personal vault** | Unlimited passwords and devices. Check paid sharing and attachment limits. | Listed Dec 24, 2026 |
+| [Tailscale Personal](https://tailscale.com/pricing) | **Free personal network** | Up to six users on Personal. Check business eligibility before deploying at work. | Listed Dec 24, 2026 |
+| [Tuta Free](https://tuta.com/pricing) | **Free mailbox with 1 GB** | Personal email with an encrypted calendar. Review paid features for custom domains. | Listed Dec 24, 2026 |
+
+Brand guides · [Bitwarden](deals/bitwarden/) · [hide.me](deals/hide-me/) · [Proton](deals/proton/) · [Tailscale](deals/tailscale/) · [TunnelBear](deals/tunnelbear/) · [Tuta](deals/tuta/)
+
+## Cloud storage
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Google Drive personal](https://one.google.com/about/plans) | **Free with 15 GB** | Shared Google account storage includes mail and photos. Existing files reduce available space. | Listed Dec 24, 2026 |
+| [Dropbox Basic](https://www.dropbox.com/basic) | **Free with 2 GB** | Personal file sync and sharing. Check connected device limits. | Listed Dec 24, 2026 |
+| [Box Individual](https://www.box.com/pricing/individual) | **Free with 10 GB** | Personal storage. Single uploads capped at 250 MB. | Listed Dec 24, 2026 |
+| [Cloudflare R2 Standard](https://developers.cloudflare.com/r2/pricing/) | **Free monthly allowance** | 10 GB-month standard storage and 1M Class A operations. Separate read limits apply. Overage is billable. | Listed Dec 24, 2026 |
+
+Brand guides · [Box](deals/box/) · [Cloudflare](deals/cloudflare/) · [Dropbox](deals/dropbox/) · [Google](deals/google/)
+
+## GPU notebooks
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Google Colab Free](https://research.google.com/colaboratory/faq.html) | **Free hosted notebooks** | GPU allocation depends on availability. Sessions can end early. Maximum runtime is up to 12 hours. | Listed Dec 24, 2026 |
+| [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | **Free shared GPU access** | Free accounts get five minutes of daily use on supported Spaces. Hosting a Space has separate requirements. | Listed Dec 24, 2026 |
+
+Brand guides · [Google](deals/google/) · [Hugging Face](deals/hugging-face/)
+
+## Startup programs
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Runpod Startup Program](https://www.runpod.io/startup-program) | **$1,000 or $5,000 GPU credits** | New customers only. Starter requires under $1M raised. Venture requires a verified VC and under $5M raised. Application reviewed, one award per company. | Listed Dec 24, 2026 |
+| [Vast.ai Startup Match](https://vast.ai/startup) | **Compute spend matched 1:1 in credits** | Apply first. Verified paid spend required. Cap negotiated on approval. | Listed Dec 24, 2026 |
+| [Microsoft for Startups](https://www.microsoft.com/en-us/startups) | **Up to $150,000 Azure credits** | Apply for approval. Credits unlock in stages as the startup progresses. | Listed Dec 24, 2026 |
+| [Notion for Startups](https://www.notion.com/startups) | **Up to six months of Business** | Eligibility and duration depend on company type and partner status. Includes Notion AI. Confirm seat costs after the benefit. | Listed Dec 24, 2026 |
+
+Brand guides · [Microsoft](deals/microsoft/) · [Notion](deals/notion/) · [Runpod](deals/runpod/) · [Vast.ai](deals/vast-ai/)
+
+## Desktop and productivity
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Linear Free](https://linear.app/pricing) | **Free for two teams** | Track up to 250 issues with unlimited members. | Listed Dec 24, 2026 |
+| [Notion Free](https://www.notion.com/pricing) | **Free individual workspace** | Compare file upload and guest limits before moving team docs. | Listed Dec 24, 2026 |
+| [Slack Free](https://slack.com/pricing) | **Free with 90 days of history** | Save decisions elsewhere if you need to search older messages. | Listed Dec 24, 2026 |
+| [ClickUp Free](https://clickup.com/pricing) | **Free with unlimited tasks** | 60 MB storage. No credit card required. | Listed Dec 24, 2026 |
+| [Trello Free](https://trello.com/pricing) | **Free for up to 10 collaborators** | Limit applies per workspace. Count guests before inviting clients. | Listed Dec 24, 2026 |
+| [Jira Free](https://www.atlassian.com/software/jira/pricing) | **Free for up to 10 users** | For small project teams. Check automation limits. | Listed Dec 24, 2026 |
+| [Confluence Free](https://www.atlassian.com/software/confluence/pricing) | **Free for up to 10 users** | For shared documentation. Check file storage before uploading media. | Listed Dec 24, 2026 |
+| [Todoist Beginner](https://www.todoist.com/pricing) | **Free for five personal projects** | Use for individual task lists and recurring reminders. | Listed Dec 24, 2026 |
+| [Asana Personal](https://asana.com/pricing) | **Free for two users** | Check seat count before adding a third teammate. | Listed Dec 24, 2026 |
+| [Miro Free](https://miro.com/pricing/) | **Free with three editable boards** | Plan which boards need to stay editable across workshops. | Listed Dec 24, 2026 |
+| [Obsidian notes](https://obsidian.md/pricing) | **Free local notes** | No account required. Sync and Publish are separate services. | Listed Dec 24, 2026 |
+| [Raycast Free](https://www.raycast.com/pricing) | **Free personal launcher** | Compare clipboard history and AI access before choosing Pro. | Listed Dec 24, 2026 |
+| [Excalidraw editor](https://plus.excalidraw.com/pricing) | **Free infinite scene** | Unlimited collaborators. Save a local copy of your whiteboard. | Listed Dec 24, 2026 |
+| [Cal.com Personal](https://cal.com/pricing) | **Free personal scheduling** | Check team pricing for pooled bookings. | Listed Dec 24, 2026 |
+
+Brand guides · [Asana](deals/asana/) · [Atlassian](deals/atlassian/) · [Cal.com](deals/cal-com/) · [ClickUp](deals/clickup/) · [Excalidraw](deals/excalidraw/) · [Linear](deals/linear/) · [Miro](deals/miro/) · [Notion](deals/notion/) · [Obsidian](deals/obsidian/) · [Raycast](deals/raycast/) · [Slack](deals/slack/) · [Todoist](deals/todoist/)
+
+## Marketing and SEO
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [Ahrefs Free](https://ahrefs.com/webmaster-tools) | **Free site audits** | Verify ownership of each site before running an audit. | Listed Dec 24, 2026 |
+| [Buffer Free](https://buffer.com/pricing) | **Free for three channels** | Check the queue limit per channel when scheduling campaigns. | Listed Dec 24, 2026 |
+| [Loops Free](https://loops.so/pricing) | **Free for up to 1,000 subscribers** | Check sending limits separately from audience size. | Listed Dec 24, 2026 |
+| [Kit Newsletter](https://kit.com/pricing) | **Free for up to 10,000 subscribers** | Review recommendation settings and automation limits. | Listed Dec 24, 2026 |
+| [beehiiv Launch](https://www.beehiiv.com/pricing) | **Free newsletter publishing** | Check the audience cap and paid monetization features. | Listed Dec 24, 2026 |
+| [Mailchimp Free](https://mailchimp.com/pricing/marketing/) | **Free for up to 250 contacts** | Review send limits and how unsubscribed contacts are counted. | Listed Dec 24, 2026 |
+| [Webflow Starter](https://webflow.com/pricing) | **Free with two static pages** | 1 GB bandwidth on a webflow.io subdomain. | Listed Dec 24, 2026 |
+| [Framer Free](https://www.framer.com/pricing) | **Free with 5 GB bandwidth** | Publish to a Framer domain. Check paid plans for custom domains. | Listed Dec 24, 2026 |
+| [Resend Free](https://resend.com/pricing) | **Free transactional email allowance** | Check daily and monthly limits before sending a large batch. | Listed Dec 24, 2026 |
+
+Brand guides · [Ahrefs](deals/ahrefs/) · [beehiiv](deals/beehiiv/) · [Buffer](deals/buffer/) · [Framer](deals/framer/) · [Kit](deals/kit/) · [Loops](deals/loops/) · [Mailchimp](deals/mailchimp/) · [Resend](deals/resend/) · [Webflow](deals/webflow/)
+
+## Free learning
+
+| Product | Price or benefit | Conditions | Source check |
+| --- | --- | --- | --- |
+| [CS50 Introduction to Computer Science](https://cs50.harvard.edu/x/) | **Free course materials** | Practice algorithms in C and Python. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Python](https://cs50.harvard.edu/python/) | **Free course materials** | Work through functions, tests and file handling. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 SQL](https://cs50.harvard.edu/sql/) | **Free course materials** | Design tables and query relational data. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Artificial Intelligence with Python](https://cs50.harvard.edu/ai/) | **Free course materials** | Prior Python experience helps with search and machine learning. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Web Programming](https://cs50.harvard.edu/web/) | **Free course materials** | Build web apps with Python and JavaScript. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Cybersecurity](https://cs50.harvard.edu/cybersecurity/) | **Free course materials** | Learn the fundamentals of account and data protection. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 R Programming](https://cs50.harvard.edu/r/) | **Free course materials** | Analyze datasets and visualize results. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Computer Science for Business Professionals](https://cs50.harvard.edu/business/) | **Free course materials** | Connect technical decisions with business needs. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Scratch](https://cs50.harvard.edu/scratch/) | **Free course materials** | Start programming with visual blocks. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Computer Science for Lawyers](https://cs50.harvard.edu/law/) | **Free course materials** | Explore computing concepts through legal examples. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+| [CS50 Understanding Technology](https://cs50.harvard.edu/technology/) | **Free course materials** | Learn how everyday devices and networks work. Verified credentials may cost extra. | Listed Dec 24, 2026 |
+
+Brand guides · [Harvard CS50](deals/harvard-cs50/)
 
 ## Submit a deal
 

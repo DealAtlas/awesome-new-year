@@ -2,7 +2,9 @@
 
 ## December 24, 2026
 
-Added 51 seasonal listings across seven categories and 13 ongoing credit programs. The directory now includes 103 seasonal offers, 14 ongoing programs and two upcoming offers. [Cloud and GPU credits](README.md#ongoing-cloud-credits) have a separate count.
+Published [13 collections](https://dealatlas.github.io/awesome-new-year/collections/) and filters covering AI coding, GPU cloud, lifetime licences, student benefits and more. Added 40 seasonal listings and 158 standing benefits across the directory, including a pilot for hardware and games. The updated directory has 143 seasonal listings, 183 ongoing benefits and one upcoming offer across 206 brand guides.
+
+Earlier today we added 51 seasonal listings across seven categories and 13 ongoing credit programs. The directory then included 103 seasonal offers, 14 ongoing programs and two upcoming offers. [Cloud and GPU credits](README.md#ongoing-cloud-credits) have a separate count.
 
 Published 24 new [brand guides](deals/) with sharing kits. Added expiry handling for Warsaw and Gulf Standard Time. Excluded hourly rentals and credit amounts from the upfront price filter.
 

@@ -62,6 +62,22 @@ Verified GitHub Education students. Available while you remain a student.
 
 Verified GitHub Education students. One standard .TECH registration. Check the second-year renewal rate.
 
+### [GitHub Copilot Student](https://education.github.com/pack)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Unlimited code completions**
+
+Verified GitHub students. Agent and chat allowances are limited.
+
+### [GitHub Codespaces Student](https://education.github.com/pack)
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Codespaces Pro allowance**
+
+Verified GitHub students. Compute and storage have separate limits.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem

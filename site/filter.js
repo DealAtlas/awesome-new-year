@@ -18,10 +18,12 @@ function qualifies(row, now, mode = when.value) {
   if (!mode) return true
   if (start > now || row.closest('section').dataset.category === 'upcoming') return false
   const price = row.querySelector('.price').textContent
+  const groups=row.dataset.collections.split(' ')
+  if (mode.startsWith('collection-')) return groups.includes(mode.slice(11))
   switch (mode) {
     case 'recent': return end > 0 && Number(row.dataset.added) <= now && now - Number(row.dataset.added) < 7 * 86400000
     case 'soon': return end > 0 && end - now <= 72 * 3600000
-    case 'free': return freePrograms.has(row.id) || row.closest('section').dataset.category==='free-developer-tools'
+    case 'free': return freePrograms.has(row.id) || groups.includes('free-forever')
     case 'credits': return row.closest('section').dataset.category === 'ongoing-cloud-credits'
     case 'student': return row.closest('section').dataset.category === 'github-student-deals'
     case 'lifetime': return /\blifetime\b/i.test(price)
@@ -302,7 +304,13 @@ function listing(selector,rows,detail,empty) {
   const box = $(selector)
   box.replaceChildren()
   if (!rows.length) box.textContent = empty
-  for (const row of rows.slice(0,3)) {
+  const counts = new Map()
+  for (const row of rows) {
+    if (box.childElementCount === 3) break
+    const brand = row.dataset.brand
+    const count = counts.get(brand) || 0
+    if (count >= 2) continue
+    counts.set(brand, count + 1)
     const a = element('a',titleOf(row))
     a.href = '#'+row.id
     const item = element('div','')

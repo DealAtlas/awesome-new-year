@@ -146,3 +146,25 @@ test('feeds preserve checkout scope and picks exclude promotional partners', () 
   assert.equal(b.reviewLevel,'published_terms')
   assert.match(rss,/quantity 1 Source:/)
 })
+
+import { memberships, collections, standing } from './collections.mjs'
+
+test('collections keep trials and student benefits separate from ongoing free plans', () => {
+  const now = Date.UTC(2026, 11, 24)
+  const plan = {category:'AI coding assistants',status:'ongoing',price:'Free'}
+  assert.deepEqual(memberships(plan,now), ['ai-coding','free-ai','free-forever'])
+  for (const category of ['Startup programs','GitHub Student Deals','Ongoing cloud credits']) {
+    assert.ok(!memberships({...plan,category},now).includes('free-forever'))
+  }
+  assert.deepEqual(memberships({...plan,status:'upcoming'},now),[])
+  assert.deepEqual(memberships({...plan,end:now},now),[])
+  assert.equal(new Set(collections.map(c=>c.slug)).size,collections.length)
+})
+
+test('regional offers close on time and standing sections survive season rotation', () => {
+  assert.equal(boundary('Dec 30 · 11:59 p.m. GMT+6'), Date.parse('2026-12-30T18:00Z'))
+  assert.equal(boundary('Jan 3 · 08:59 CET'), Date.parse('2027-01-03T08:00Z'))
+  assert.equal(boundary('Jan 7 · 10:59 ET'), Date.parse('2027-01-07T16:00Z'))
+  const sections = [...standing.keys()].map(name=>'## '+name+'\n\n| [Plan](https://example.com/) | Free | Terms | Listed |\n\n').join('')
+  assert.equal(rotate(sections,Date.UTC(2027,1,1)),sections)
+})
