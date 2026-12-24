@@ -132,3 +132,17 @@ test('first-year cash cost distinguishes introductory, prepaid and unknown quote
   assert.equal(annual({first:0,months:1,next:'',qty:1}),null)
   assert.equal(annual({first:'5',months:12,qty:0}),null)
 })
+
+test('feeds preserve checkout scope and picks exclude promotional partners', () => {
+  const row = {name:'PaneFlow',brand:'rackvector',price:'$24/year or $48',terms:'Public offer',source:'https://example.com/',
+    status:'seasonal',checked:'Checkout checked Dec 23, 2026 · quantity 1',checkedAt:Date.UTC(2026,11,23),added:1}
+  const data = [row,{...row,brand:'other',checked:'Listed Dec 23, 2026'}]
+  const view = overview(data,Date.now())
+  assert.deepEqual(view.picks.map(p=>p.brand),['other'])
+  const {rss,json}=feeds(data,view,'https://example.org/')
+  const [a,b]=JSON.parse(json).offers
+  assert.equal(a.reviewedOn,'2026-12-23')
+  assert.equal(a.reviewLevel,'checkout_checked')
+  assert.equal(b.reviewLevel,'published_terms')
+  assert.match(rss,/quantity 1 Source:/)
+})

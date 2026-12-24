@@ -55,7 +55,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 [Zsolnet Business Web Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business WordPress Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business Email Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
-**How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review policy](CONTRIBUTING.md#review-policy).
+**How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
 ## AI and automation
 
@@ -145,7 +145,7 @@ Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-h
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
 | [Massed Compute RTX PRO 6000](https://massedcompute.com/rtx-pro-6000-year-end/) · Blackwell, 96 GB per GPU | **$7.97/hr for 4 GPUs or $15.94/hr for 8** | New deployments with `RTXP6K-YE26`. One code per account while capacity lasts. Stopped instances still accrue charges until deleted. | Dec 31 · 23:59 UTC | Listed Dec 24, 2026 |
-| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$500 off the first year** · RTX 5090 $1,499, A100 $2,699, H100 $5,699 | `AWESOME-GPU` applies to the first annual invoice on six models. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout |
+| [RackVector Yearly GPU](https://rackvector.com/awesome-gpu) · dedicated GPU rental | **$500 off the first year** · RTX 5090 $1,499, A100 $2,699, H100 $5,699 | `AWESOME-GPU` applies to the first annual invoice on six models. Renews at the standard yearly price. | Jan 10 · Sydney time | Checkout checked Dec 23, 2026 · DealAtlas · public USD checkout, quantity 1, region unrecorded |
 
 Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/rackvector/)
 

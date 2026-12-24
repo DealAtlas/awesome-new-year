@@ -27,6 +27,8 @@ With Node.js 22 or later, run `npm ci` and `npm run build`. Open `dist/index.htm
 
 ## Review policy
 
+Read the [editorial standards](EDITORIAL.md). Record the source, reviewer, observation date, plan, quantity, region and currency in the issue or PR for checkout checks. Record missing context explicitly. Never promote an automated page check to a checkout review. Use “none” for no seller relationship. Exclude related brands from Editor’s picks using `excludedFromPicks` in `site/overview.mjs`.
+
 Each row ends with a source check, such as `Listed Dec 23, 2026`. Listed means the public offer was reviewed. Use `Checkout checked` only after confirming the discounted total before paying. Include the check date, region and reviewer. Flag conflicting evidence as Needs review in an issue and keep the entry out of the live table until resolved.
 
 Apply the same eligibility and sorting rules to every seller. We aim to respond to corrections within 24 hours. Listing is free. Stars, backlinks and social posts are optional. Link to the seller directly without tracking or referral codes.
@@ -71,7 +73,7 @@ Count all required payments before month 13 when comparing the first year. For l
 
 ## Featured campaigns
 
-The featured panel links to the same offers as the directory and does not increase the seasonal count. Disclose the project relationship next to featured offers. Maintain the RackVector summary in `site/rackvector.mjs` and the full comparison in `deals/rackvector/README.md`. The publishing workflow checks the vendor page during the sale. It treats a missing Starter checkout link or changed price as unconfirmed. Run `node --test site/season.test.mjs` before publishing.
+The featured panel links to the same offers as the directory and does not increase the seasonal count. Keep promotional campaigns separate from Editor’s picks. Maintain the RackVector summary in `site/rackvector.mjs` and the full comparison in `deals/rackvector/README.md`. The publishing workflow checks the vendor page during the sale. It treats a missing Starter checkout link or changed price as unconfirmed. Run `node --test site/season.test.mjs` before publishing.
 
 ## Brand guides
 
@@ -80,6 +82,8 @@ Each product in the main table maps to one brand in `site/brands.mjs`. Add the e
 Run `node site/build.mjs --rotate` to refresh the Markdown and HTML, then `node --test site/season.test.mjs`. Review the diff before submitting. Edit the main table and brand data rather than generated guide files. The RackVector comparison is maintained directly in `deals/rackvector/README.md` because it has a dedicated availability check. Keep the original URL and archive the listing at expiry.
 
 ## Data feeds
+
+The JSON field `reviewPolicy` links to the editorial standards. Each offer includes `reviewLevel` (published_terms or checkout_checked), `reviewedOn` (YYYY-MM-DD) and the original `checked` note. Preserve these fields when quoting a deal.
 
 - [JSON](https://dealatlas.github.io/awesome-new-year/deals.json) includes seasonal, upcoming and ongoing listings. Filter `offers` by `status`, `brand` or `categoryId`. Prices and terms are display text. Dates are in UTC. Null means no known timestamp. The end timestamp is exclusive.
 - [RSS](https://dealatlas.github.io/awesome-new-year/feed.xml) includes active seasonal deals, newest additions first. An offer keeps the same identifier when its terms change.

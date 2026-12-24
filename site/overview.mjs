@@ -1,5 +1,7 @@
 import { execFileSync } from 'node:child_process'
 
+const excludedFromPicks = new Set(['rackvector'])
+
 export const summary = 'A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.'
 export const policy = 'Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027.'
 
@@ -44,7 +46,7 @@ export function overview(records, now) {
   const closing = active.filter(r => r.end > now && r.end - now <= 72 * 3600000)
     .sort((a,b) => a.end - b.end)
   const picks = choices.flatMap(([name, goal, price, note]) => {
-    const r = active.find(item => item.name === name)
+    const r = active.find(item => item.name === name && !excludedFromPicks.has(item.brand))
     if (!r) return []
     const expected = { t0ggles: ['$30 per seat','$60'], PaneFlow: ['$24/year','$48'], 'AtlasMCP Pro': ['$4.19','$5.99/mo'] }
     const terms = r.price + ' ' + r.terms
@@ -100,7 +102,7 @@ export function readmeTop(intro, records, entries, view, archived) {
     panel,
     ...(recent.length ? ['### Recently added · UTC', mini(recent,r=>stamp(r.added)) + ' · [All additions this week](' + website + '#type=recent)'] : []),
     ...(closing.length ? ['### Ending soon',mini(closing,r=>r.deadline) + ' · [All offers ending in 72 hours](' + website + '#type=soon)'] : []),
-    '**How we check deals** · ' + policy + ' [Review policy](CONTRIBUTING.md#review-policy).'
+    '**How we check deals** · ' + policy + ' [Review standards and corrections](EDITORIAL.md).'
   ].join('\n\n') + '\n\n'
 }
 
@@ -114,11 +116,14 @@ export function feeds(records, view, base) {
 ${entries.map(r=>`<item><title>${xml(r.name + ' — ' + r.price)}</title>
 <link>${xml(base+'#'+r.id)}</link><guid isPermaLink="false">dealatlas:2027:${r.id}</guid>
 <pubDate>${new Date(r.added).toUTCString()}</pubDate>
-<description>${xml(r.terms + ' Ends ' + r.deadline + '. ' + r.checked)}</description></item>`).join('\n')}
+<description>${xml(r.terms + ' Ends ' + r.deadline + '. ' + r.checked + ' Source: ' + r.source)}</description></item>`).join('\n')}
 </channel></rss>\n`
   const iso = ms => ms ? new Date(ms).toISOString() : null
   const data = records.map(({checkedAt,added,start,end,...r}) => ({
-    ...r, added:iso(added),start:iso(start),end:iso(end), details:base+'deals/'+r.brand+'/'
+    ...r,
+    reviewLevel:r.checked?.startsWith('Checkout checked') ? 'checkout_checked' : r.checked?.startsWith('Listed') ? 'published_terms' : null,
+    reviewedOn:iso(checkedAt)?.slice(0,10) ?? null,
+    added:iso(added),start:iso(start),end:iso(end), details:base+'deals/'+r.brand+'/'
   }))
-  return { rss, json: JSON.stringify({edition:2027,offers:data},null,2)+'\n' }
+  return { rss, json: JSON.stringify({edition:2027,reviewPolicy:base+'editorial/',offers:data},null,2)+'\n' }
 }

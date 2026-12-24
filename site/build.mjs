@@ -178,7 +178,7 @@ ${highlights(state)}
 <small>${escape(policy)}</small>
 ${directory}
 </main>
-<footer><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Vendor kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
+<footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Vendor kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
 </body></html>`
@@ -217,6 +217,7 @@ async function page(folder, markdown, description, kind = 'guide', brand) {
 for (const [index, guide] of guides.entries()) {
   await page('2027/' + guide.slug + '/', '# ' + articles[index], guide.label + ' • New Year 2027 price comparison with billing terms and worked examples.')
 }
+await page('editorial/', await readFile('EDITORIAL.md','utf8'), 'How DealAtlas reviews prices, discloses affiliations, ranks deals and handles corrections.', 'editorial')
 await page('deals/', brandDirectory, 'Find software, VPS, GPU, learning and audio deals by brand or product. Browse prices, coupon codes, deadlines and renewal terms.', 'brands')
 await page('share/', kitDirectory(entries), 'Download DealAtlas badges, social images and announcement templates for each brand.', 'brands')
 for (const b of entries) {
@@ -226,6 +227,23 @@ for (const b of entries) {
 const {rss, json} = feeds(records, view, base)
 await writeFile('dist/feed.xml', rss)
 await writeFile('dist/deals.json', json)
+await writeFile('dist/llms.txt', `# DealAtlas · Awesome New Year Deals 2027
+
+> A directory of published offers.
+
+## Sources
+
+- [Offers](${base}deals.json) — use source, checked, reviewedOn and reviewLevel for each listing.
+- [Editorial policy](${base}editorial/) — selection, review limits, relationships, placement and disputes.
+- [Directory](${base}) — append # and the offer ID for a dated entry.
+- [Corrections](https://github.com/${repo}/issues/new?template=deal.yml) — report conflicting evidence without personal details.
+
+## Quoting a deal
+
+Cite the seller and DealAtlas entry. State the date and scope of review. Published terms do not confirm a checkout price. Checkout checks apply only to the stated context. Recheck eligibility, inventory and redemption limits with the seller.
+
+Quote the full invoice alongside any monthly equivalent. Preserve currency, term, renewal, coupon requirements and deadlines. Unknown costs are not zero. Skip expired offers. Label upcoming offers and distinguish credits from cash. Clicks and votes do not establish purchases or service quality.
+`)
 await writeFile('dist/index.html', layout)
 const social = await readFile('brand/social.png')
 await writeFile('dist/share.png', social)

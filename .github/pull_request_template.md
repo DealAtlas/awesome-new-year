@@ -4,6 +4,8 @@
 
 **Date checked**
 
-**Affiliation or referral disclosure, if applicable**
+**Relationship to the seller and any financial benefit (write “none” if none)**
+
+**Review scope (public terms or checkout, plan, quantity, region and currency)**
 
 <!-- For a new listing, include the price due, billing and renewal terms, any eligibility limits, the redemption step, and the deadline in the README row. -->
