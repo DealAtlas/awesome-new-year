@@ -57,7 +57,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[Arahoster hosting](deals/arahoster/) (Dec 23) · [Arahoster VPS](deals/arahoster/) (Dec 23) · [DomainMarket new hosting](deals/domainmarket/) (Dec 23) · [DomainMarket renewal](deals/domainmarket/) (Dec 23) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[007 First Light](deals/epic-games/) (Dec 24) · [Alan Wake 2](deals/epic-games/) (Dec 24) · [ASO Atlas](deals/aso-atlas/) (Dec 24) · [DEVONagent Pro](deals/devontechnologies/) (Dec 24) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
