@@ -237,9 +237,8 @@ Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
-| [Lidnight](https://lidnight.app/en/buy/) · MacBook utility for running AI coding agents with the lid closed | **$5.00 once** for 1 Mac (normally $9.99) or **$7.50 once** for 3 Macs (normally $14.99), before tax. Use `NY50` for 50% off. No subscription. Maker submission. | Jan 1 · 00:00 UTC to Jan 14 · 23:59 UTC | Needs review Dec 24, 2026 |
 
-Brand guides · [CopVPN](deals/copvpn/) · [Lidnight](deals/lidnight/)
+Brand guides · [CopVPN](deals/copvpn/)
 
 ## Ongoing cloud credits
 
