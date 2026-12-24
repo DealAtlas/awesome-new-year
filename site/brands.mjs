@@ -4,6 +4,13 @@ function brand(slug, name, products, summary, how, question, answer, renewal, re
   brands.push({slug, name, products: products.split('|'), summary, how, question, answer, renewal, related})
 }
 
+brand('image2ai','image2ai','image2ai',
+  'Compare the Pro and Max yearly plans for AI image generation and photo editing.',
+  'Follow the sale link and select yearly billing. The discount applies automatically. Check the total before paying.',
+  'How much more does Max cost?',
+  'At the listed prices, Max costs $144 more than Pro for one year before tax. Monthly subscriptions and credit packs are excluded.',
+  'The listed Pro renewal is $190.80 per year. Check the renewal amount for Max separately.', 'leonardo-ai')
+
 brand('namecheap','Namecheap','Namecheap|Namecheap High Assurance SSL|Namecheap Business Email',
   'Build a first-year budget for a new .dev or .app domain, a Launch mailbox and a High Assurance SSL certificate.',
   'Search for an eligible new name. Price the domain, mailbox and certificate separately with the matching codes below. Check whether your host already includes TLS before adding SSL.',

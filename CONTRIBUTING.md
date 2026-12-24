@@ -7,7 +7,8 @@ Add a holiday or January offer for developers, designers, creators, or indie fou
 3. Lead with what the buyer pays. Include the currency, billing term, upfront cost, and published renewal terms. Use a reference price for the same plan or licence. Label a maximum discount as “up to.”
 4. State the conditions that affect the price, such as a new-account requirement, minimum term, eligible region, or coupon. Use a direct source link and disclose any referral or affiliate relationship.
 5. Include the end date and the time zone if the seller publishes it. Sort dated deals by deadline within each category. Place confirmed launches in Upcoming until they open and standing credit programs in Ongoing cloud credits.
-6. Open a pull request with the date you checked the source.
+6. Register the exact README link text in the brand’s product list in [site/brands.mjs](site/brands.mjs). For a new brand, follow the image2ai example and choose a unique slug. The site generates the brand guide and sharing kit. If you only have the offer details, you can use the [issue form](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml).
+7. Open a pull request with the date you checked the source.
 
 ```markdown
 | [Product](https://example.com/offer) · what it does | **Amount due** and billing period | Code or redemption step, eligibility, and published renewal terms | End date and time zone | Listed Dec 23, 2026 |
