@@ -1,10 +1,10 @@
-# Cloudflare cloud credits
+# Cloudflare New Year deals 2027
 
-Credits for eligible usage across the Cloudflare developer platform.
+Start with Pages for a free frontend or apply for startup credits for eligible paid usage.
 
-> **Ongoing**
+> **Ongoing · Free tier**
 
-## Offer details
+## Compare the offers
 
 ### [Cloudflare for Startups](https://www.cloudflare.com/forstartups/)
 
@@ -14,17 +14,25 @@ Credits for eligible usage across the Cloudflare developer platform.
 
 Application required. Bootstrapped teams under $1M raised can apply for the $10,000 tier. Larger tiers require an affiliated funding partner.
 
+### [Cloudflare Pages](https://www.cloudflare.com/products/pages/) · deploy a frontend
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free tier**
+
+No card required to start. Check the limits for functions and other connected services.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem
 
-Check funding, partner and product criteria before applying. Review the approved balance in your dashboard.
+For Pages, connect a Git repository or upload a frontend. For startup credits, check funding and partner criteria before applying. Review the approved balance in your dashboard.
 
 ## What determines the top tier?
 
 The $350,000 tier requires at least $5 million raised and funding from an affiliated partner. The $100,000 tier targets partner-backed teams below that threshold.
 
-## Access and extra costs
+## Renewal and licence terms
 
 Check service caps and the one-year expiry. Domain registration and renewal fees are excluded.
 

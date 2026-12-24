@@ -70,6 +70,8 @@ export function readmeTop(intro, records, entries, view, archived) {
   const mini = (rows, date) => rows.slice(0,4).map(r => `[${r.name}](deals/${r.brand}/) (${date(r)})`).join(' · ')
   const latest = Math.max(0,...records.map(r => r.checkedAt || 0))
   const quick = [
+    '[Free developer stack](' + website + '#starter)', '[Build & share a stack](' + website + '#stack)', '[Savings calculator](' + website + '#calculator)',
+    '[Under $10](' + website + '#type=under10)', '[Lifetime](' + website + '#type=lifetime)', '[Student deals](#github-student-deals)', '[No card required](' + website + '#type=nocard)', '[Community votes](' + website + '#votes)',
     '[Trending deals](' + website + '#trending)', '[Compare deals](' + website + '#compare)', '[Saved deals](' + website + '#type=saved)',
     '[Under $25 upfront](' + website + '#type=cheap)', '[One-time purchases](' + website + '#type=once)',
     '[Ending in 72 hours](' + website + '#type=soon)', '[Cloud & GPU credits](#ongoing-cloud-credits)',
@@ -78,7 +80,7 @@ export function readmeTop(intro, records, entries, view, archived) {
   ]
   const counts = [
     badge('deals',active.length,'2546ed','#browse-by-category'),
-    badge('credit%20programs',records.filter(r => r.status === 'ongoing').length,'6045be','#ongoing-cloud-credits').replace('credit%20programs]', 'credit programs]'),
+    badge('credit%20programs',records.filter(r => r.categoryId === 'ongoing-cloud-credits').length,'6045be','#ongoing-cloud-credits').replace('credit%20programs]', 'credit programs]'),
     badge('brands',entries.length,'147357','deals/'),
     badge('categories',categories.length,'101d44','#browse-by-category'),
     ...(latest ? [badge('latest%20check',new Date(latest).toISOString().slice(0,10).replaceAll('-','.'),'495872','CONTRIBUTING.md#review-policy').replace('latest%20check]', 'latest check]')] : [])

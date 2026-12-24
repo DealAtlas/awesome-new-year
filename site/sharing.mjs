@@ -16,7 +16,7 @@ export function kitText(b,base) {
   const offers = active.map(r=>{
     const [,price,terms,date] = r.values.map(plain)
     const timing = r.status==='Upcoming' ? 'Scheduled for '+terms :
-      r.status==='Ongoing' ? 'Ongoing benefit' : 'Ends '+date
+      r.status==='Seasonal' ? 'Ends '+date : r.status==='Ongoing' ? 'Ongoing benefit' : r.status
     return r.name+' — '+timing+'\n'+sentence(price)+(r.status==='Upcoming'?'':' '+sentence(terms))
   }).join('\n\n')
   const subject = b.name+' in the DealAtlas New Year 2027 guide'

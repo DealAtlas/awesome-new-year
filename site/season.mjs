@@ -18,7 +18,7 @@ export function rotate(markdown, now) {
   const launched = []
   const sections = parts.map(part => {
     const name = part.split('\n')[0]
-    if (['Submit a deal', 'Ongoing cloud credits'].includes(name)) return part
+    if (['Submit a deal', 'Ongoing cloud credits', 'Free developer tools', 'GitHub Student Deals'].includes(name)) return part
     const lines = part.split('\n')
     const rows = lines.filter(line => line.startsWith('| ['))
     const active = rows.filter(line => {

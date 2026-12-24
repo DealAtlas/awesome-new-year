@@ -1,10 +1,10 @@
-# Neon cloud credits
+# Neon New Year deals 2027
 
 Database credits for early-stage products with separate routes for self-funded and venture-backed teams.
 
-> **Ongoing**
+> **Ongoing · Free tier**
 
-## Offer details
+## Compare the offers
 
 ### [Neon for Startups](https://neon.com/startups)
 
@@ -14,17 +14,25 @@ Database credits for early-stage products with separate routes for self-funded a
 
 Early products with under $1M raised. A separate venture track offers up to $200,000 across Neon and Databricks for qualifying applicants.
 
+### [Neon Free](https://neon.com/pricing) · Postgres
+
+**Standing benefit** · Listed Dec 24, 2026
+
+**Free tier**
+
+100 CU-hours per project per month and 1 GB per project. No card required.
+
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 ## How to redeem
 
-Select the relevant startup track and provide funding or accelerator information with the application.
+Choose Free to prototype without a card. For startup funding, select the relevant track and provide funding or accelerator information.
 
 ## Is the largest award all Postgres credit?
 
 The venture track quotes a combined Neon and Databricks benefit. Confirm the portion available for your database before choosing a compute size.
 
-## Access and extra costs
+## Renewal and licence terms
 
 Review the award period and estimate database compute and storage after the credits expire.
 

@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 58 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 61 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -15,7 +15,7 @@ Browse 58 brand guides. Each guide lists prices, eligibility, sources and what t
 | [AtlasAiDev](atlasaidev/) | AtlasMCP Pro, AtlasVoice Pro | Seasonal |
 | [AudioThing](audiothing/) | AudioThing | Seasonal |
 | [AWS](aws/) | AWS Activate, AWS Free Tier | Ongoing |
-| [Cloudflare](cloudflare/) | Cloudflare for Startups | Ongoing |
+| [Cloudflare](cloudflare/) | Cloudflare for Startups, Cloudflare Pages | Ongoing · Free tier |
 | [CopVPN](copvpn/) | CopVPN | Upcoming |
 | [Degird](degird/) | Cliedesk Pro, Replyzoo Pro, Revoye, Flowvdo, Tubeup, Cliezoo Pro | Seasonal |
 | [DomainMarket](domainmarket/) | DomainMarket renewal, DomainMarket new hosting | Seasonal |
@@ -25,6 +25,8 @@ Browse 58 brand guides. Each guide lists prices, eligibility, sources and what t
 | [Fore Studio](fore/) | Rowpunk, Vitals, SoundBar, Flit, Levers, Tabcast | Seasonal |
 | [FreqTube](freqtube/) | FreqTube FT1-EMU | Seasonal |
 | [GetGenie AI](getgenie/) | GetGenie AI | Seasonal |
+| [GitHub](github/) | GitHub Free | Free tier |
+| [GitHub Education](github-education/) | GitHub Pro, JetBrains Student, 1Password Student, Frontend Masters Student, MongoDB Student, Termius Student, TECH Student Domain | Student benefit |
 | [Google Cloud](google-cloud/) | Google Cloud Free Trial, Google for Startups Cloud Program | Ongoing |
 | [Great Learning](great-learning/) | Great Learning | Seasonal |
 | [Host4Biz](host4biz/) | Host4Biz VPS, Host4Biz hosting | Seasonal |
@@ -39,7 +41,7 @@ Browse 58 brand guides. Each guide lists prices, eligibility, sources and what t
 | [MyFonts](myfonts/) | Linotype BioPlasm | Seasonal |
 | [Namecheap](namecheap/) | Namecheap High Assurance SSL, Namecheap, Namecheap Business Email | Seasonal |
 | [Native Instruments](native-instruments/) | Native Instruments Kontakt 8, Native Instruments Session Series | Seasonal |
-| [Neon](neon/) | Neon for Startups | Ongoing |
+| [Neon](neon/) | Neon for Startups, Neon Free | Ongoing · Free tier |
 | [Oracle Cloud](oracle-cloud/) | Oracle Cloud Free Tier | Ongoing |
 | [Ottomatic](ottomatic/) | Ottomatic Pro | Seasonal |
 | [OwnWebServers](ownwebservers/) | OwnWebServers | Seasonal |
@@ -54,6 +56,7 @@ Browse 58 brand guides. Each guide lists prices, eligibility, sources and what t
 | [Shapekode](shapekode/) | RT Mega Menu, ShapeTranslate, ShapeBlock, ShapeOptions, ShapeKode Combo Pack | Seasonal |
 | [Slanted](slanted/) | Slanted Warehouse Sale | Seasonal |
 | [Soundtoys](soundtoys/) | Soundtoys | Seasonal |
+| [Supabase](supabase/) | Supabase Free | Free tier |
 | [Synium Software](synium/) | VectorAI, Logoist, Vectorize, iFinance | Seasonal |
 | [t0ggles](t0ggles/) | t0ggles | Seasonal |
 | [Themewinter](themewinter/) | Themewinter | Seasonal |

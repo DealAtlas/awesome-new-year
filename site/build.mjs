@@ -50,7 +50,7 @@ const directory = sections.map(section => {
   }
   const id = slug(name)
   if (id === 'expired-offers') return '<p><a href="https://github.com/DealAtlas/awesome-new-year#expired-offers">Browse expired offers on GitHub ↗</a></p>'
-  const standard = !['upcoming', 'ongoing-cloud-credits'].includes(id)
+  const standard = !['upcoming', 'ongoing-cloud-credits', 'free-developer-tools', 'github-student-deals'].includes(id)
   if (standard) seasonal += table.rows.length
   categories.push(`<option value="${escape(id)}">${escape(name)} (${table.rows.length})</option>`)
   const rows = table.rows.map(cells => {
@@ -101,7 +101,9 @@ const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Item
   name: title, itemListElement: items }).replaceAll('<', '\\u003c')
 const brandMark = await readFile('brand/dealatlas.svg', 'utf8')
 const css = await readFile('site/style.css', 'utf8')
-const script = await readFile('site/filter.js', 'utf8')
+const pricing = (await readFile('site/pricing.mjs','utf8')).replaceAll('export function ', 'function ')
+const script = [pricing, await readFile('site/filter.js','utf8'), await readFile('site/stack.js','utf8')].join('\n')
+const stackPanel = await readFile('site/stack.html','utf8')
 await mkdir('dist', { recursive: true })
 const guides = [
   { slug: 'vps-deals', label: 'VPS annual costs' },
@@ -147,11 +149,13 @@ ${shortcuts()}
 <h1>New Year Deals <em>2027</em></h1>
 <p>${escape(summary)}</p>
 <nav><a href="deals/">Browse ${entries.length} brands →</a>${guides.map(g => `<a href="2027/${g.slug}/index.html">${g.label}</a>`).join('')}</nav>
+${stackPanel}
 <div class="tools" hidden>
 <input type="search" aria-label="Search deals" placeholder="Search products, codes or keywords">
 <select aria-label="Category"><option value="">All categories</option>${categories.join('')}</select>
 <select id="when" aria-label="Offer type">
 <option value="">All offers</option><option value="free">Free deals</option><option value="recent">Added in the last 7 days</option><option value="soon">Ending in 72 hours</option>
+<option value="under10">Under $10 upfront</option><option value="lifetime">Lifetime deals</option><option value="student">GitHub Student Deals</option><option value="nocard">No credit card required</option>
 <option value="once">One-time purchases</option><option value="cheap">Under $25 upfront</option>
 <option value="saved">Saved deals</option><option value="credits">Cloud credits</option></select>
 <button id="share">Share view ↗</button>
@@ -166,9 +170,9 @@ ${shortcuts()}
 ${picks}
 ${highlights(state)}
 <div id="tray" hidden><span></span><button id="review">Compare</button><button id="clear">Clear</button></div>
-<dialog aria-labelledby="compare-title"><div class="line"><h2 id="compare-title">Compare deals</h2><button id="close">Close ×</button></div>
+<dialog id="compare-dialog" aria-labelledby="compare-title"><div class="line"><h2 id="compare-title">Compare deals</h2><button id="close">Close ×</button></div>
 <label>Add up to four offers <select id="add"></select></label>
-<div id="matrix"></div><div class="line"><button id="link">Copy comparison link</button><small id="feedback" role="status"></small></div></dialog>
+<small>First-year estimates show USD cash paid before taxes, including full prepayments. Choose the calculator to adjust a quote.</small><div id="matrix"></div><div class="line"><button id="link">Copy comparison link</button><small id="feedback" role="status"></small></div></dialog>
 <div class="summary" tabindex="-1"><output aria-live="polite"></output><button id="reset" hidden>Clear filters</button></div>
 <div id="free-note" hidden>Free licences and selected free plans or trials. Check eligibility, usage limits and billing before activating a service.</div>
 <small>${escape(policy)}</small>

@@ -16,3 +16,7 @@ curl http://localhost:8819/trends
 Expect HTTP 204 and a record with positive day and week totals after the cache expires. Invalid offers return 404 and other origins return 403.
 
 Deploy changes separately with `npx wrangler@4 deploy --config trends/wrangler.jsonc` in the owning account. Forks should update the API URL in site/filter.js and the origin and feed path in trends/worker.mjs before deployment.
+
+## Community votes
+
+Votes are separate from outbound clicks. GET /votes returns aggregate counts only. POST /vote?id=... receives one random per-offer browser key and the desired state (1 or 0). Setting the same state again is idempotent. Revoking a vote removes the key and its vote. The Worker accepts live seasonal and ongoing offers only. The browser displays only offers that are still live. The existing rate limit applies to both write paths. These are browser votes, not authenticated identities. Clearing site storage or using another browser can create another vote.

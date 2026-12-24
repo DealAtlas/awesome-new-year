@@ -365,16 +365,16 @@ brand('modal','Modal','Modal Starter',
   'At the listed H100 SXM5 rate of $0.001192 per second, the GPU alone costs about **$4.29 per hour**. A $30 balance covers just under seven GPU hours before other resources.',
   'Monitor the workspace budget. Compute beyond included credits is billed by usage.', 'massed-compute')
 
-brand('cloudflare','Cloudflare','Cloudflare for Startups',
-  'Credits for eligible usage across the Cloudflare developer platform.',
-  'Check funding, partner and product criteria before applying. Review the approved balance in your dashboard.',
+brand('cloudflare','Cloudflare','Cloudflare for Startups|Cloudflare Pages',
+  'Start with Pages for a free frontend or apply for startup credits for eligible paid usage.',
+  'For Pages, connect a Git repository or upload a frontend. For startup credits, check funding and partner criteria before applying. Review the approved balance in your dashboard.',
   'What determines the top tier?',
   'The $350,000 tier requires at least $5 million raised and funding from an affiliated partner. The $100,000 tier targets partner-backed teams below that threshold.',
   'Check service caps and the one-year expiry. Domain registration and renewal fees are excluded.', 'neon')
 
-brand('neon','Neon','Neon for Startups',
+brand('neon','Neon','Neon for Startups|Neon Free',
   'Database credits for early-stage products with separate routes for self-funded and venture-backed teams.',
-  'Select the relevant startup track and provide funding or accelerator information with the application.',
+  'Choose Free to prototype without a card. For startup funding, select the relevant track and provide funding or accelerator information.',
   'Is the largest award all Postgres credit?',
   'The venture track quotes a combined Neon and Databricks benefit. Confirm the portion available for your database before choosing a compute size.',
   'Review the award period and estimate database compute and storage after the credits expire.', 'cloudflare')
@@ -406,5 +406,26 @@ brand('dxo','DxO','DxO holiday sale',
   'How long can I wait to claim the bonus?',
   'Claim within three days of buying from DxO, then redeem by May 11, 2027. One code per order. Refunding the purchase cancels its code.',
   'Check what happens after the three Canva months and whether your current DxO version qualifies for upgrade pricing.', 'synium')
+
+brand('github','GitHub','GitHub Free',
+  'Start a repository for a personal project and invite collaborators.',
+  'Create a personal account, select Free and choose repository visibility.',
+  'Can a free repository be private?',
+  'Yes. Some collaboration and administration features differ between public and private repositories.',
+  'Check usage limits before enabling metered services.', 'github-education')
+
+brand('github-education','GitHub Education','GitHub Pro|JetBrains Student|1Password Student|Frontend Masters Student|MongoDB Student|Termius Student|TECH Student Domain',
+  'Selected benefits from the GitHub Student Developer Pack for verified students.',
+  'Apply for the Student Developer Pack, verify your enrolment and open the partner offer in the Pack. Each partner handles activation.',
+  'Do all offers last until graduation?',
+  'Some have a fixed term that starts on redemption. Others require continuing student status. Check each partner before activating.',
+  'Set a reminder before trials and domain registrations end. Confirm how to cancel or renew and whether the partner requires a payment method.', 'github')
+
+brand('supabase','Supabase','Supabase Free',
+  'Prototype with a hosted database and backend on the Free plan.',
+  'Pick Free when creating a project. Check the database and storage limits separately.',
+  'Will an unused demo stay online?',
+  'Free projects can pause after one week without activity. Check the project before sharing a live demo.',
+  'Stay within the free quotas and review paid plan costs before upgrading.', 'neon')
 
 brands.sort((a,b) => a.name.localeCompare(b.name, 'en'))

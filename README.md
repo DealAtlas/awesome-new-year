@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![103 deals](https://img.shields.io/badge/deals-103-2546ed?style=flat-square)](#browse-by-category) [![14 credit programs](https://img.shields.io/badge/credit%20programs-14-6045be?style=flat-square)](#ongoing-cloud-credits) [![58 brands](https://img.shields.io/badge/brands-58-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![103 deals](https://img.shields.io/badge/deals-103-2546ed?style=flat-square)](#browse-by-category) [![14 credit programs](https://img.shields.io/badge/credit%20programs-14-6045be?style=flat-square)](#ongoing-cloud-credits) [![61 brands](https://img.shields.io/badge/brands-61-147357?style=flat-square)](deals/) [![8 categories](https://img.shields.io/badge/categories-8-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -17,7 +17,7 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 | ☁️ [Hosting and domains (27)](#hosting-and-domains) | 📋 [Business and productivity (13)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 
-[Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
+[Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
 
 ### Editor’s picks
 
@@ -261,6 +261,31 @@ Brand guides · [CopVPN](deals/copvpn/)
 
 Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd/) · [AWS](deals/aws/) · [Cloudflare](deals/cloudflare/) · [Google Cloud](deals/google-cloud/) · [IBM Cloud](deals/ibm-cloud/) · [Microsoft Azure](deals/azure/) · [Modal](deals/modal/) · [Neon](deals/neon/) · [Oracle Cloud](deals/oracle-cloud/) · [Railway](deals/railway/)
 
+## Free developer tools
+
+| Product | Free plan | Limits | Source check |
+| --- | --- | --- | --- |
+| [GitHub Free](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) · source control | **Free personal plan** | Unlimited public and private repositories. Some private features are limited. | Listed Dec 24, 2026 |
+| [Cloudflare Pages](https://www.cloudflare.com/products/pages/) · deploy a frontend | **Free tier** | No card required to start. Check the limits for functions and other connected services. | Listed Dec 24, 2026 |
+| [Neon Free](https://neon.com/pricing) · Postgres | **Free tier** | 100 CU-hours per project per month and 1 GB per project. No card required. | Listed Dec 24, 2026 |
+| [Supabase Free](https://supabase.com/pricing) · database and backend | **Free tier** | Two active projects. 500 MB database size. Projects pause after a week of inactivity. | Listed Dec 24, 2026 |
+
+Brand guides · [Cloudflare](deals/cloudflare/) · [GitHub](deals/github/) · [Neon](deals/neon/) · [Supabase](deals/supabase/)
+
+## GitHub Student Deals
+
+| Pack benefit | Offer | Eligibility and limits | Source check |
+| --- | --- | --- | --- |
+| [GitHub Pro](https://education.github.com/pack) | **Free while studying** | Verified GitHub Education students. Maintain verified student status. | Listed Dec 24, 2026 |
+| [JetBrains Student](https://education.github.com/pack) | **Free subscription** | Verified GitHub Education students. Renew annually with student eligibility. | Listed Dec 24, 2026 |
+| [1Password Student](https://education.github.com/pack) | **Free for two years** | Verified GitHub Education students. Includes developer tools. Review pricing before the benefit expires. | Listed Dec 24, 2026 |
+| [Frontend Masters Student](https://education.github.com/pack) | **Free for six months** | Verified GitHub Education students. Access to courses and workshops. | Listed Dec 24, 2026 |
+| [MongoDB Student](https://education.github.com/pack) | **$50 Atlas credit** | Verified GitHub Education students. Includes access to Compass and MongoDB University. Monitor billable database usage. | Listed Dec 24, 2026 |
+| [Termius Student](https://education.github.com/pack) | **Free Pro and Team features** | Verified GitHub Education students. Available while you remain a student. | Listed Dec 24, 2026 |
+| [TECH Student Domain](https://education.github.com/pack) | **One free year** | Verified GitHub Education students. One standard .TECH registration. Check the second-year renewal rate. | Listed Dec 24, 2026 |
+
+Brand guides · [GitHub Education](deals/github-education/)
+
 ## Submit a deal
 
 [Suggest a deal or report a change](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Send a pull request](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
@@ -274,6 +299,12 @@ Include the seller’s public offer, upfront price, renewal terms, eligibility a
 **What if a code fails?** Check the region, plan and billing period. Report the problem with the source link and the amount shown before payment.
 
 **Do I need to star this repo?** No. Star it if you want to find it again, or [follow the RSS feed](https://dealatlas.github.io/awesome-new-year/feed.xml) for seasonal offers.
+
+### Stack costs and community votes
+
+[Build a stack](https://dealatlas.github.io/awesome-new-year/#stack) of up to 20 offers. Year one includes full prepaid invoices and scheduled renewals in USD before tax. Check usage charges and optional extras separately. Enter missing prices and your usual annual spend per unit to estimate savings. A shared link contains your prices, quantities and cost baselines. Anyone with the link can read and edit their own copy.
+
+[Community votes](https://dealatlas.github.io/awesome-new-year/#votes) are separate from Trending. Use ▲ to vote or undo a vote. Each browser saves a random key per offer. Counts reflect browser votes and can include multiple devices per person.
 
 ### How Trending works
 

@@ -118,3 +118,17 @@ test('brand badges point to the correct listing and templates respect offer stat
   assert.match(kitText(b,base).announcement,/window has closed/)
   assert.doesNotMatch(kitText(b,base).announcement,/\$10/)
 })
+
+import {annual,quote} from './pricing.mjs'
+test('first-year cash cost distinguishes introductory, prepaid and unknown quotes',()=>{
+  const cost=(price,terms='')=>annual(quote('sample',price,terms))
+  assert.equal(cost('$1 first month, then $11.99/mo').cost,13289)
+  assert.equal(cost('$1 first month','Then $13.39/mo.').cost,14829)
+  assert.equal(cost('$0.99/mo effective · $53.60 upfront for 54 months').cost,5360)
+  assert.equal(cost('$7.99 once, down from $29').savings,2101)
+  for (const price of ['50% off','$500 off the first year','$7.97/hr','$200 credit','From $15/mo']) assert.equal(cost(price),null)
+  assert.deepEqual(annual({first:'2.50',next:'10',months:3,qty:2,base:'120'}),{cost:19500,upfront:500,savings:4500})
+  assert.deepEqual(annual({first:'8',months:0,qty:2,base:'120'}),{cost:19200,upfront:1600,savings:4800})
+  assert.equal(annual({first:0,months:1,next:'',qty:1}),null)
+  assert.equal(annual({first:'5',months:12,qty:0}),null)
+})

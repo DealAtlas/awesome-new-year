@@ -1,0 +1,24 @@
+<div class="lab" hidden>
+  <div class="lab-main">
+    <div><strong>Build your stack</strong><small>Plan 12 months of costs, estimate savings and share your picks.</small></div>
+    <div class="lab-buttons"><a href="#starter">Free developer stack</a><a href="#calculator">Savings calculator</a><a class="primary" href="#stack">My stack (0)</a></div>
+  </div>
+  <nav aria-label="Collections">
+    <a href="#type=under10">Under $10</a><a href="#type=lifetime">Lifetime deals</a>
+    <a href="#type=student">GitHub Student Deals</a><a href="#type=nocard">No credit card</a><a href="#votes">▲ Community votes</a>
+  </nav>
+</div>
+<dialog id="workbench" aria-labelledby="bench-title">
+  <div class="line"><h2 id="bench-title"></h2><button id="bench-close" type="button">Close ×</button></div>
+  <p id="explain"></p>
+  <div id="totals" aria-live="polite"></div>
+  <div id="picker"><label>Add a deal<select id="pick-deal"></select></label></div>
+  <div id="workspace"></div>
+  <div id="bench-actions" class="line">
+    <button id="copy-stack">Copy stack link</button>
+    <button id="use-stack">Save to my stack</button>
+    <button id="reset-stack">Reset estimates</button>
+  </div>
+  <small id="bench-message" role="status"></small>
+  <small id="bench-note"></small>
+</dialog>

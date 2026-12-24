@@ -9,6 +9,15 @@ export class Counts extends DurableObject {
     super(ctx, env)
     this.sql = ctx.storage.sql
     this.sql.exec('CREATE TABLE IF NOT EXISTS clicks (t INTEGER, deal TEXT, n INTEGER, PRIMARY KEY(t,deal))')
+    this.sql.exec('CREATE TABLE IF NOT EXISTS votes (deal TEXT, token TEXT, PRIMARY KEY(deal,token))')
+  }
+  vote(id,token,on) {
+    if (on) this.sql.exec('INSERT OR IGNORE INTO votes VALUES (?,?)',id,token)
+    else this.sql.exec('DELETE FROM votes WHERE deal=? AND token=?',id,token)
+    return this.sql.exec('SELECT count(*) AS total FROM votes WHERE deal=?',id).one().total
+  }
+  votes() {
+    return this.sql.exec('SELECT deal AS id, count(*) AS total FROM votes GROUP BY deal').toArray()
   }
   async record(id) {
     const t = minute()
@@ -27,14 +36,15 @@ export class Counts extends DurableObject {
 }
 
 let valid, until = 0
-async function listed(id) {
+async function listed(id, voting) {
   if (Date.now() >= until) {
     const res = await fetch(origin+'/awesome-new-year/deals.json')
     if (!res.ok) return false
-    valid = new Map((await res.json()).offers.filter(r=>r.status==='seasonal').map(r=>[r.id,Date.parse(r.end)]))
+    valid = new Map((await res.json()).offers.filter(r=>r.status==='seasonal'||r.status==='ongoing').map(r=>[r.id,r.status==='ongoing'?Infinity:Date.parse(r.end)]))
     until = Date.now()+300000
   }
-  return valid.get(id)>Date.now()
+  const end = valid.get(id)
+  return end>Date.now() && (voting || Number.isFinite(end))
 }
 
 export default {
@@ -50,13 +60,24 @@ export default {
       ctx.waitUntil(cache.put(key,res.clone()))
       return res
     }
-    if (req.method!=='POST' || url.pathname!=='/click' || req.headers.get('Origin')!==origin)
+    if (req.method==='GET' && url.pathname==='/votes')
+      return Response.json(await counts.votes(),{headers})
+    const voting = url.pathname==='/vote'
+    if (req.method!=='POST' || (!voting && url.pathname!=='/click') || req.headers.get('Origin')!==origin)
       return new Response(null,{status:403,headers})
     const id = url.searchParams.get('id') || ''
     if (!/^[a-z0-9-]{1,100}$/.test(id)) return new Response(null,{status:400,headers})
     const limit = await env.LIMIT.limit({key:req.headers.get('CF-Connecting-IP') || 'unknown'})
     if (!limit.success) return new Response(null,{status:429,headers})
-    if (!await listed(id)) return new Response(null,{status:404,headers})
+    if (!await listed(id,voting)) return new Response(null,{status:404,headers})
+    if (voting) {
+      // Each browser generates a separate anonymous key for every offer.
+      if (req.headers.get('Content-Length')!=='38') return new Response(null,{status:400,headers})
+      const match = (await req.text()).match(/^([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}):([01])$/)
+      if (!match) return new Response(null,{status:400,headers})
+      const total = await counts.vote(id,match[1],match[2]==='1')
+      return Response.json({total},{headers})
+    }
     await counts.record(id)
     return new Response(null,{status:204,headers})
   }

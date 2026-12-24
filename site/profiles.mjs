@@ -47,7 +47,7 @@ export function profiles(sections) {
       const b = owner(name)
       if (seen.has(name)) throw Error('Duplicate listing ' + name)
       seen.add(name)
-      const status = ({ 'Ongoing cloud credits': 'Ongoing', Upcoming: 'Upcoming', 'Expired offers': 'Archived' })[category] || 'Seasonal'
+      const status = ({ 'Ongoing cloud credits': 'Ongoing', 'Free developer tools': 'Free tier', 'GitHub Student Deals': 'Student benefit', Upcoming: 'Upcoming', 'Expired offers': 'Archived' })[category] || 'Seasonal'
       groups.get(b.slug).push({ name, status, values: cells.map(c => c.text) })
     }
   }

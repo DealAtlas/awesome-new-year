@@ -1,5 +1,5 @@
 const search = document.querySelector('input')
-const category = document.querySelector('select')
+const category = document.querySelector('.tools select')
 const when = document.querySelector('#when')
 const reset = document.querySelector('#reset')
 const statusBox = document.querySelector('body > [role=status]')
@@ -21,13 +21,16 @@ function qualifies(row, now, mode = when.value) {
   switch (mode) {
     case 'recent': return end > 0 && Number(row.dataset.added) <= now && now - Number(row.dataset.added) < 7 * 86400000
     case 'soon': return end > 0 && end - now <= 72 * 3600000
-    case 'free': return freePrograms.has(row.id)
-    case 'credits': return !end
+    case 'free': return freePrograms.has(row.id) || row.closest('section').dataset.category==='free-developer-tools'
+    case 'credits': return row.closest('section').dataset.category === 'ongoing-cloud-credits'
+    case 'student': return row.closest('section').dataset.category === 'github-student-deals'
+    case 'lifetime': return /\blifetime\b/i.test(price)
+    case 'nocard': return /no (?:credit )?card required/i.test(row.querySelector('.terms').textContent)
     case 'once': return /once|lifetime/i.test(price)
-    case 'cheap': {
-      if (!end || /credits?\b|\/hr\b/i.test(price)) return false
-      const usd = price.match(/\$([\d.]+) upfront/) || price.match(/^(?:From )?\$([\d.]+)/)
-      return !!usd && Number(usd[1]) < 25
+    case 'cheap':
+    case 'under10': {
+      const first = cents(defaults.get(row.id)?.first)
+      return end > 0 && first > 0 && first < (mode==='cheap' ? 2500 : 1000)
     }
   }
   return true
@@ -59,10 +62,19 @@ function filter() {
   }
   let label = total ? total + (total === 1 ? ' offer' : ' offers') : 'No matching offers'
   if (!total && when.value==='saved') label = 'No saved offers match. Use ☆ Save on a deal to keep it here.'
-  const shortcut = when.value === 'free' ? 'Free Deals' : when.value === 'soon' ? 'Ending Soon · 72h' : ''
+  const shortcut = when.value ? when.selectedOptions[0].textContent : ''
   document.querySelector('output').textContent = shortcut ? shortcut + ' · ' + label : label
-  document.querySelector('#free-note').hidden = when.value !== 'free'
-  for (const a of document.querySelectorAll('.quick-links a[href^="#"]')) {
+  const notes = {
+    free:'Free licences and selected free plans or trials. Check eligibility, usage limits and billing before activation.',
+    under10:'Paid offers with a first invoice below US$10. Check the renewal price and full first-year cost.',
+    lifetime:'Only offers explicitly listing a lifetime option. Check update rights and device limits.',
+    nocard:'Providers explicitly offering a no-card option. Check usage limits and eligibility.',
+    student:'Sign in through the GitHub Student Developer Pack to verify eligibility and activate each partner benefit.'
+  }
+  const note = document.querySelector('#free-note')
+  note.hidden = !Object.hasOwn(notes,when.value)
+  note.textContent = notes[when.value] || ''
+  for (const a of document.querySelectorAll('.quick-links a[href^="#"], .lab a[href^="#type="]')) {
     if (a.hash === location.hash) a.setAttribute('aria-current', 'location')
     else a.removeAttribute('aria-current')
   }
@@ -81,7 +93,8 @@ function restore() {
   } else if (dialog.open) dialog.close()
   const target = document.getElementById(location.hash.slice(1))
   if (target?.matches('article,#trending')) target.scrollIntoView()
-  if (['#type=soon','#type=free'].includes(location.hash)) {
+  openBench(params)
+  if (when.value && !search.value && !category.value && !dialog.open && !bench.open) {
     const results = document.querySelector('.summary')
     results.focus({preventScroll:true})
     results.scrollIntoView()
@@ -134,15 +147,15 @@ function track(event) {
 }
 document.addEventListener('click', event => {
   const link = event.target.closest('a')
-  if (link?.closest('article')) track(link.classList.contains('brandlink') ? 'brand_click' : 'seller_click')
+  if (link?.closest('article') && !link.matches('.estimate-link')) track(link.classList.contains('brandlink') ? 'brand_click' : 'seller_click')
   if (link?.matches('.submit-deal')) track('open_submission')
   if (link?.matches('.star-repo')) track('github_star_click')
-  if (link?.matches('.quick-links a[href^="#"]') && link.hash === location.hash) restore()
+  if (link?.matches('.quick-links a[href^="#"], .lab a[href^="#type="]') && link.hash === location.hash) restore()
 })
 
 const $ = selector => document.querySelector(selector)
 const pulse = $('#pulse')
-const dialog = $('dialog')
+const dialog = $('#compare-dialog')
 const deals = new Map([...document.querySelectorAll('article')].map(row => [row.id,row]))
 const live = row => row && row.dataset.kind !== 'upcoming' && (!Number(row.dataset.end) || Number(row.dataset.end)>Date.now())
 const titleOf = row => row.querySelector('.product a').textContent
@@ -238,6 +251,17 @@ function showComparison() {
     return box
   })
   line('Price & discount',row=>row.querySelector('.price').cloneNode(true))
+  line('12 months · USD',row=>{
+    const box = element('div','')
+    const plan = defaults.get(row.id)
+    const estimate = annual(plan)
+    box.append(element('strong',estimate ? money(estimate.cost) : 'Quote needed'))
+    if (estimate) box.append(element('div',description(plan)))
+    const edit = element('button','Calculate')
+    edit.onclick = () => { dialog.close(); location.hash = 'calculator='+row.id }
+    box.append(edit)
+    return box
+  })
   line('Product & specs',row=>row.dataset.specs)
   line('Terms & renewal',row=>row.querySelector('.terms').cloneNode(true))
   line('Deadline',row=>row.querySelector('.date').cloneNode(true))
@@ -261,7 +285,7 @@ const counted = new Set()
 function recordClick(event) {
   if (!event.isTrusted || (event.type==='auxclick' && event.button!==1)) return
   const a = event.target.closest('a')
-  if (!a || a.classList.contains('brandlink')) return
+  if (!a || a.matches('.brandlink,.estimate-link')) return
   const row = a.closest('.product')?.closest('article') || deals.get(a.dataset.offer)
   if (!live(row) || row.dataset.kind!=='seasonal' || counted.has(row.id)) return
   counted.add(row.id)
@@ -334,7 +358,6 @@ async function loadRanks() {
   }
 }
 window.addEventListener('hashchange',restore)
-restore()
 loadRanks()
 setInterval(loadRanks,300000)
 setInterval(filter,60000)
