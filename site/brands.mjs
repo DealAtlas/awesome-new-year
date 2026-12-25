@@ -4,6 +4,13 @@ function brand(slug, name, products, summary, how, question, answer, renewal, re
   brands.push({slug, name, products: products.split('|'), summary, how, question, answer, renewal, related})
 }
 
+brand('fibalgo','FibAlgo','FibAlgo Ultimate',
+  'Check the first-year price and renewal for a set of seven TradingView indicators.',
+  'Open the pricing section and select Yearly under Ultimate. The first-year price appears without a code. Check the VAT and total before paying. Alerts need a paid TradingView plan.',
+  'When does yearly billing cost less than monthly?',
+  'The listed monthly price is €49.99, so four payments cost €199.96 and five cost €249.95. The €199.99 first year costs less if you expect to subscribe for five months or more. VAT is excluded.',
+  'The listed renewal is €399.99 per year plus VAT where it applies, about twice the first-year price. Indicators do not guarantee trading results.', 'synium')
+
 brand('image2ai','image2ai','image2ai',
   'Compare the Pro and Max yearly plans for AI image generation and photo editing.',
   'Follow the sale link and select yearly billing. The discount applies automatically. Check the total before paying.',

@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 207 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 208 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -74,6 +74,7 @@ Browse 207 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Epic Games](epic-games/) | Clair Obscur: Expedition 33, Grand Theft Auto V Enhanced, Red Dead Redemption 2, Cyberpunk 2077, Alan Wake 2, Battlefield 6, The Last of Us Part I, God of War, Marvel’s Spider-Man 2, Kernel Hearts, 007 First Light, Resident Evil Requiem, STAR WARS: Galactic Racer, Onimusha: Way of the Sword, Assassin's Creed Black Flag Resynced, CONTROL Resonant, DEATH STRANDING 2: ON THE BEACH, LEGO Batman: Legacy of the Dark Knight, Ghost of Tsushima DIRECTOR'S CUT, Borderlands4 | Seasonal |
 | [Eventide](eventide/) | Eventide | Seasonal |
 | [Excalidraw](excalidraw/) | Excalidraw editor | Free tier |
+| [FibAlgo](fibalgo/) | FibAlgo Ultimate | Seasonal |
 | [Figma](figma/) | Figma Starter | Free tier |
 | [Fly.io](fly-io/) | Fly.io starter credit | Ongoing |
 | [Fore Studio](fore/) | Rowpunk, Vitals, SoundBar, Flit, Levers, Tabcast | Seasonal |

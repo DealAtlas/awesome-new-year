@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![328 listings](https://img.shields.io/badge/listings-328-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![144 seasonal](https://img.shields.io/badge/seasonal-144-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![207 brands](https://img.shields.io/badge/brands-207-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.24 latest check](https://img.shields.io/badge/latest%20check-2026.12.24-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![329 listings](https://img.shields.io/badge/listings-329-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![145 seasonal](https://img.shields.io/badge/seasonal-145-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![208 brands](https://img.shields.io/badge/brands-208-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.25 latest check](https://img.shields.io/badge/latest%20check-2026.12.25-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,7 +18,7 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (16)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (31)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
+| ☁️ [Hosting and domains (31)](#hosting-and-domains) | 📋 [Business and productivity (17)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (1)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
@@ -232,10 +232,11 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [Start Page HQ](https://studio.swiperjs.com/blog/christmas-new-year-sale-2026) | **50% off** | New-tab dashboard promotion. Check plan length and renewal on the order page. | Jan 8 | Listed Dec 24, 2026 |
 | [AtlasVoice Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress text to speech | **$41.30 first year** or **$139.30 lifetime** | `XMAS2026`. New customers, one site, first payment only. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Cliezoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · WordPress client portal | **60% off** Pro | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
+| [FibAlgo Ultimate](https://fibalgo.com/#yearly) · indicators for TradingView | **€199.99 for the first year**, plus VAT where it applies | Select yearly billing. No code needed. Renews at €399.99 per year. Some features need a paid TradingView plan. | Jan 11 · 11:59 p.m. ET | Listed Dec 25, 2026 |
 | [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/) · [Zsolnet](deals/zsolnet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/) · [Zsolnet](deals/zsolnet/)
 
 [Back to categories](#browse-by-category)
 
