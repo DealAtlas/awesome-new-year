@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![329 listings](https://img.shields.io/badge/listings-329-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![145 seasonal](https://img.shields.io/badge/seasonal-145-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![208 brands](https://img.shields.io/badge/brands-208-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.25 latest check](https://img.shields.io/badge/latest%20check-2026.12.25-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![142 seasonal](https://img.shields.io/badge/seasonal-142-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![208 brands](https://img.shields.io/badge/brands-208-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.25 latest check](https://img.shields.io/badge/latest%20check-2026.12.25-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,14 +18,14 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (16)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (31)](#hosting-and-domains) | 📋 [Business and productivity (17)](#business-and-productivity) |
+| ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (1)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
 
 **Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
 
-[Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming)
+[Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming) · [Archive](#expired-offers)
 
 ### Editor’s picks
 
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[Zsolnet Business Web Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [Zsolnet Business WordPress Hosting](deals/zsolnet/) (Dec 25 · Gulf Standard Time) · [VectorAI](deals/synium/) (Dec 27) · [Logoist](deals/synium/) (Dec 27) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[VectorAI](deals/synium/) (Dec 27) · [Logoist](deals/synium/) (Dec 27) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -120,8 +120,6 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Zsolnet Business Web Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites and 50 GB SSD | **$75 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
-| [Zsolnet Business WordPress Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites with WooCommerce support | **$85 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$270 upfront for 24 months** | 4 vCPU, 100 GB NVMe. Panel included. Add-ons free for 12 months. Regular renewal, while stock lasts. | Dec 30 | Listed Dec 24, 2026 |
 | [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$504 upfront for 24 months** | 6 vCPU, 200 GB NVMe. Panel included. Add-ons free for year one. Regular renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
@@ -152,7 +150,7 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Host4Biz hosting](https://host4.biz/en/promo/winter) · web or WordPress hosting | **50% off** | `XMAS2026-HOST` for 24 or 36 months. New orders only. First term at the discounted rate, then regular pricing. | Jan 14 · Warsaw time | Listed Dec 24, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
-Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [xCloud](deals/xcloud/) · [XLC](deals/xlc/) · [Zsolnet](deals/zsolnet/)
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [xCloud](deals/xcloud/) · [XLC](deals/xlc/)
 
 [Back to categories](#browse-by-category)
 
@@ -218,7 +216,6 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Zsolnet Business Email Hosting](https://www.zsolnet.com/en/holiday-sale) · 15 mailboxes with 10 GB each | **$60 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
 | [iFinance](https://www.syniumsoftware.com/news/holiday-sale-50-percent-off-all-apps) · personal budgeting on Mac, iPhone and iPad | **$19.99**, down from $39.99 | App Store holiday price. | Dec 27 | Listed Dec 23, 2026 |
 | [Namecheap Business Email](https://www.namecheap.com/promos/coupons/) · business mailboxes | **$11.30 for one year** on Launch | `WRAPPE`. Plan and term determine the discount. | Dec 31 | Listed Dec 23, 2026 |
 | [Rox Appointment Booking](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · scheduling and deposits | **Up to 57% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
@@ -236,7 +233,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/) · [Zsolnet](deals/zsolnet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [Synium Software](deals/synium/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -625,3 +622,10 @@ Use **Save** to bookmark offers in this browser. Use **Compare** on two to four 
 [JSON feed](https://dealatlas.github.io/awesome-new-year/deals.json) · [Feed documentation](CONTRIBUTING.md#data-feeds) · [Brand assets](brand/) · [Vendor kits and badges](https://dealatlas.github.io/awesome-new-year/share/)
 
 The 2027 edition is the first in this series. No repository-wide licence has been selected. Product names and trademarks belong to their respective owners.
+## Expired offers
+
+| Product | Previous offer | Terms | Ended | Source check |
+| --- | --- | --- | --- | --- |
+| [Zsolnet Business Web Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites and 50 GB SSD | **$75 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
+| [Zsolnet Business WordPress Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites with WooCommerce support | **$85 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |
+| [Zsolnet Business Email Hosting](https://www.zsolnet.com/en/holiday-sale) · 15 mailboxes with 10 GB each | **$60 upfront for one year** | Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after the first term. | Dec 25 · Gulf Standard Time | Listed Dec 24, 2026 |

@@ -2,13 +2,13 @@
 
 First-term discounts on web hosting, WordPress hosting and separate business email.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [Zsolnet Business Web Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites and 50 GB SSD
 
-**Ends Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
+**Ended Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
 
 **$75 upfront for one year**
 
@@ -16,7 +16,7 @@ Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after th
 
 ### [Zsolnet Business WordPress Hosting](https://www.zsolnet.com/en/holiday-sale) · 5 sites with WooCommerce support
 
-**Ends Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
+**Ended Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
 
 **$85 upfront for one year**
 
@@ -24,7 +24,7 @@ Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after th
 
 ### [Zsolnet Business Email Hosting](https://www.zsolnet.com/en/holiday-sale) · 15 mailboxes with 10 GB each
 
-**Ends Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
+**Ended Dec 25 · Gulf Standard Time** · Listed Dec 24, 2026
 
 **$60 upfront for one year**
 
@@ -32,7 +32,7 @@ Christmas offer. `HOLIDAY50` applied on the offer page. Regular pricing after th
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Use the Christmas plan buttons and verify the automatic discount. The seller lists a separate New Year deadline. These entries use the earlier Christmas cutoff.
 

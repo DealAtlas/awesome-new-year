@@ -212,5 +212,5 @@ Browse 208 brand guides. Each guide lists prices, eligibility, sources and what 
 | [XLC](xlc/) | XLC dedicated servers | Seasonal |
 | [Xojo](xojo/) | Xojo Student | Student benefit |
 | [Zed](zed/) | Zed Personal | Free tier |
-| [Zsolnet](zsolnet/) | Zsolnet Business Web Hosting, Zsolnet Business WordPress Hosting, Zsolnet Business Email Hosting | Seasonal |
+| [Zsolnet](zsolnet/) | Zsolnet Business Web Hosting, Zsolnet Business WordPress Hosting, Zsolnet Business Email Hosting | Archived |
 | [Zyte](zyte/) | Zyte Student | Student benefit |
