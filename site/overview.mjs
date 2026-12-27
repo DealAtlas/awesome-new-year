@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process'
 
 const excludedFromPicks = new Set(['rackvector'])
 
-export const summary = 'A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.'
+export const summary = 'Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.'
 export const policy = 'Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027.'
 
 // A price edit, rename or move between tables must not turn an old offer into a new arrival.
@@ -96,7 +96,7 @@ export function readmeTop(intro, records, entries, view, archived) {
     '# Awesome New Year Deals 2027',
     '[![DealAtlas · Software deals. Clear terms.](brand/banner.png)](' + website + ')',
     summary, counts.join(' '),
-    '**[Search all deals](' + website + ')** · **[Brands A–Z](deals/)** · [Submit or fix a deal](' + repository + '/issues/new?template=deal.yml) · [Subscribe via RSS](' + website + 'feed.xml)',
+    '**[Search all deals](' + website + ')** · **[Brands A–Z](deals/)** · [Submit or fix a deal](' + repository + '/issues/new?template=deal.yml) · [Seller sharing kits](' + website + 'share/) · [Subscribe via RSS](' + website + 'feed.xml)',
     '### [Browse collections](' + website + 'collections/)',
     collections.filter(c=>records.some(r=>r.collections?.includes(c.slug))).map(c=>'['+c.title+']('+website+'collections/'+c.slug+'/)').join(' · '),
     '### Browse by category',

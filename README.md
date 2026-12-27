@@ -2,11 +2,11 @@
 
 [![DealAtlas · Software deals. Clear terms.](brand/banner.png)](https://dealatlas.github.io/awesome-new-year/)
 
-A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
+Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
 [![328 listings](https://img.shields.io/badge/listings-328-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![144 seasonal](https://img.shields.io/badge/seasonal-144-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![209 brands](https://img.shields.io/badge/brands-209-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
-**[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
+**[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
 ### [Browse collections](https://dealatlas.github.io/awesome-new-year/collections/)
 

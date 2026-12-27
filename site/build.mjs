@@ -98,7 +98,7 @@ const picks = view.picks.length ? `<aside class="picks"><h2>Editor’s picks</h2
 
 const repo = process.env.GITHUB_REPOSITORY || 'DealAtlas/awesome-new-year'
 const base = (process.env.PAGE_URL || 'https://dealatlas.github.io/awesome-new-year/').replace(/\/+$/, '') + '/'
-const title = 'Awesome New Year Deals 2027 | Software, AI and VPS promo codes'
+const title = 'New Year Deals 2027 | Software, AI and VPS Sales | DealAtlas'
 const schema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList',
   name: title, itemListElement: items }).replaceAll('<', '\\u003c')
 const brandMark = await readFile('brand/dealatlas.svg', 'utf8')
@@ -189,7 +189,7 @@ ${highlights(state)}
 <small>${escape(policy)}</small>
 ${directory}
 </main>
-<footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Vendor kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
+<footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Seller sharing kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
 ${analytics}
@@ -236,7 +236,7 @@ for (const c of collections) {
 }
 await page('editorial/', await readFile('EDITORIAL.md','utf8'), 'How DealAtlas reviews prices, discloses affiliations, ranks deals and handles corrections.', 'editorial')
 await page('deals/', brandDirectory, 'Find software, VPS, GPU, learning and audio deals by brand or product. Browse prices, coupon codes, deadlines and renewal terms.', 'brands')
-await page('share/', kitDirectory(entries), 'Download DealAtlas badges, social images and announcement templates for each brand.', 'brands')
+await page('share/', kitDirectory(entries, repo), 'Submit a product sale for free review on DealAtlas. Find your brand to download social images, a badge and campaign announcement templates.', 'brands')
 for (const b of entries) {
   const markdown = b.slug === 'rackvector' ? await documentSource('deals/rackvector/README.md') : b.md
   await page('deals/' + b.slug + '/', markdown, b.name + ' · ' + b.summary, 'brand', b)

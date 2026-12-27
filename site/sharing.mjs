@@ -27,9 +27,12 @@ export function kitText(b,base) {
     social:subject+(active.length ? ' — see the terms and availability.' : ' — archived offers.')+'\n'+url}
 }
 
-export function kitDirectory(entries) {
-  return ['# Vendor sharing kits','',
-    'Find your brand to download three social images, a badge and announcement templates. Sharing is optional and has no effect on placement.','',
+export function kitDirectory(entries, repo) {
+  return ['# Promote your product sale','',
+    'Submit a seasonal offer, launch discount or coupon for review. Listings are free. If your offer is accepted, shoppers can find it in the directory and follow a direct link to your offer page.','',
+    '[Submit a deal](https://github.com/' + repo + '/issues/new?template=deal.yml) · [Listing criteria](../editorial/)','',
+    '## Seller sharing kits','',
+    'Find your brand to download three social images, a badge and announcement templates for your campaign. Sharing is optional and has no effect on placement.','',
     '| Brand | Products | Assets |','| --- | --- | --- |',
     ...entries.map(b=>'| ['+b.name+'](../deals/'+b.slug+'/#share-kit) | '+b.products.join(', ')+' | [Download ZIP](../deals/'+b.slug+'/'+b.slug+'-dealatlas.zip) |')
   ].join('\n')
