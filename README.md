@@ -4,7 +4,7 @@
 
 A curated list of New Year deals for developers, creators and small teams. Compare upfront prices, renewal terms and deadlines for software, AI tools and cloud hosting.
 
-[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![142 seasonal](https://img.shields.io/badge/seasonal-142-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![208 brands](https://img.shields.io/badge/brands-208-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.25 latest check](https://img.shields.io/badge/latest%20check-2026.12.25-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![328 listings](https://img.shields.io/badge/listings-328-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![144 seasonal](https://img.shields.io/badge/seasonal-144-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![209 brands](https://img.shields.io/badge/brands-209-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -20,7 +20,7 @@ A curated list of New Year deals for developers, creators and small teams. Compa
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
 | ☁️ [Hosting and domains (29)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
-| 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (1)](#marketing-and-sales) |
+| 🔒 [Security and storage (4)](#security-and-storage) | 📈 [Marketing and sales (3)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
 
 **Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
@@ -254,9 +254,11 @@ Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/
 
 | Product | Price or benefit | Conditions | Ends | Source check |
 | --- | --- | --- | --- | --- |
+| [Startup Buffer Power](https://startupbuffer.com/promote) · 14-day homepage placement | **US$24.50 once**, down from US$49 | Automatic discount. Choose or add your startup after payment. Placement starts when the listing goes live. No renewal. | Jan 4 · 23:59 UTC | Listed Dec 28, 2026 |
+| [Startup Buffer Vanta](https://startupbuffer.com/promote) · 90-day homepage placement | **US$149.50 once**, down from US$299 | Automatic discount. Choose or add your startup after payment. Placement starts when the listing goes live. No renewal. | Jan 4 · 23:59 UTC | Listed Dec 28, 2026 |
 | [ASO Atlas](https://asoatlas.com/) | **30% off annual billing** | Holiday pricing for app store keyword tracking. Check the annual invoice and renewal before subscribing. | Jan 5 | Listed Dec 24, 2026 |
 
-Brand guides · [ASO Atlas](deals/aso-atlas/)
+Brand guides · [ASO Atlas](deals/aso-atlas/) · [Startup Buffer](deals/startup-buffer/)
 
 ## Security and storage
 

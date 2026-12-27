@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 208 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 209 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -176,6 +176,7 @@ Browse 208 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Spline](spline/) | Spline Free | Free tier |
 | [SQLGate](sqlgate/) | SQLGate Student | Student benefit |
 | [Start Page HQ](start-page-hq/) | Start Page HQ | Seasonal |
+| [Startup Buffer](startup-buffer/) | Startup Buffer Power, Startup Buffer Vanta | Seasonal |
 | [Steam](steam/) | Steam Winter Sale | Seasonal |
 | [Stripe](stripe/) | Stripe Student | Student benefit |
 | [Supabase](supabase/) | Supabase Free | Free tier |

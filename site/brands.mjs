@@ -4,6 +4,13 @@ function brand(slug, name, products, summary, how, question, answer, renewal, re
   brands.push({slug, name, products: products.split('|'), summary, how, question, answer, renewal, related})
 }
 
+brand('startup-buffer','Startup Buffer','Startup Buffer Power|Startup Buffer Vanta',
+  'Compare 14-day and 90-day homepage placements for a startup listed in the directory.',
+  'Choose Power or Vanta on the promotion page and check the discounted total. Select your existing listing or submit your startup after checkout. Homepage placement starts when the listing goes live.',
+  'How much more does the longer placement cost?',
+  'Vanta costs $125 more than Power and includes 76 more homepage days. Power also includes one newsletter placement and one social post. Vanta includes two newsletter placements and four social posts.',
+  'Both packages are one-time payments. The seller offers optional extensions near the end of a campaign.', 'aso-atlas')
+
 brand('fibalgo','FibAlgo','FibAlgo Ultimate',
   'Check the first-year price and renewal for a set of seven TradingView indicators.',
   'Open the pricing section and select Yearly under Ultimate. The first-year price appears without a code. Check the VAT and total before paying. Alerts need a paid TradingView plan.',
