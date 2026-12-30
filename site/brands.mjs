@@ -661,3 +661,11 @@ for (const [slug,name,products,category,tip,related] of [
 }
 
 brands.sort((a,b) => a.name.localeCompare(b.name, 'en'))
+
+brand('appsbymo','AppsByMo','AppsByMo',
+  'Buy any of 15 native Mac apps from one independent developer.',
+  'Choose an app on the seller site and enter the code at checkout.',
+  'Do the apps need a subscription?',
+  'No. Each app is a one-time purchase.',
+  'There is no renewal.',
+  'copvpn')

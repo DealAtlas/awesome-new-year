@@ -312,6 +312,7 @@ Brand guides · [Epic Games](deals/epic-games/) · [GOG](deals/gog/) · [PlaySta
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
+| [AppsByMo](https://appsbymo.app/) | **40% off** 15 Mac apps with code `NEWYEAR40` at checkout. One-time purchases, no renewal. Examples: Atelier **$11.99**, down from $19.99; Cue **$17.40**, down from $29; Margin **$5.99**, down from $9.99. | Dec 31 · 21:00 UTC to Jan 8 · 08:00 UTC | Listed Dec 30, 2026 |
 
 Brand guides · [CopVPN](deals/copvpn/)
 
