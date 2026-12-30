@@ -57,7 +57,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[Card Lifeboat](deals/card-lifeboat/) (Dec 28) · [Check Engine SEO](deals/check-engine-seo/) (Dec 28) · [Crisp Pro](deals/crisp/) (Dec 28) · [Dropify All Access](deals/dropify/) (Dec 28) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[Glowbridge Premium](deals/glowbridge/) (Dec 30) · [MacCleaner Pro](deals/maccleaner-pro/) (Dec 30) · [Onbiom Plus](deals/onbiom/) (Dec 30) · [Slashtype](deals/slashtype/) (Dec 30) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
