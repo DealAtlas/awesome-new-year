@@ -8,11 +8,11 @@ Audit a website for SEO issues from your desktop.
 
 ### [Check Engine SEO](https://checkengineseo.com/pricing/) · desktop SEO audits
 
-**Ends Jan 31 · ET** · Listed Dec 28, 2026
+**Ends Jan 31 · ET** · Listed Dec 30, 2026
 
-**US$28.47 once** (27% off), down from US$39
+**Only $19.99 until January 31. Then $39.**
 
-Mac and Windows. One licence covers up to three computers. Code `NEWYEAR27`.
+Mac and Windows. One licence covers up to three computers.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

@@ -77,7 +77,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | [Revoye](https://degird.com/blog/degird-new-year-deals-2027) · model API and desktop app | **60% off** paid plans | `NEWYEAR60`. Select a cloud or desktop plan before applying the code. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Flowvdo](https://degird.com/blog/degird-new-year-deals-2027) · Google Flow video workflow | **60% off** paid plans | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [MCPMate](https://mcpmate.io/) | **55% off Pro** | Use CHRISTMAS55 for the WordPress connector. Check licence duration and renewal in cart. | Jan 10 · UTC | Listed Dec 24, 2026 |
-| [Outlier Pro](https://outlier.host/pricing/) · local AI and coding agent | **US$28.47 once** (27% off), down from US$39 | Coding agent on Apple silicon Macs. Windows runs Nano and Lite only. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
+| [Outlier Pro](https://outlier.host/pricing/) · local AI and coding agent | **Only $16.99 until January 31. Then $39.** | Coding agent on Apple silicon Macs. Windows runs Nano and Lite only. | Jan 31 · ET | Listed Dec 30, 2026 |
 
 Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MCPMate](deals/mcpmate/) · [Outlier](deals/outlier/) · [serverserv](deals/serverserv/)
 
@@ -182,7 +182,7 @@ Brand guides · [Massed Compute](deals/massed-compute/) · [RackVector](deals/ra
 | [TT Regins](https://typetype.org/fonts/tt-regins/) · 38-style font family | **From $27.30 per style** | Family from $209.30. Match licence use and duration when comparing quotes. | Jan 22 | Listed Dec 24, 2026 |
 | [TT Livret](https://typetype.org/fonts/tt-livret/) · 32-style font family | **From $23.40 per style** | Family from $209.40. Match licence use and duration when comparing quotes. | Jan 29 | Listed Dec 24, 2026 |
 | [Linotype BioPlasm](https://www.myfonts.com/blogs/typography-culture/the-font-for-pantone-color-of-the-year-2027-get-bioplasm-free/) · display font | **Free desktop licence** | Apply `AQUASPLASH` at MyFonts for one desktop user. Check other rights separately. | Jan 31 | Listed Dec 24, 2026 |
-| [Crisp Pro](https://crispvideo.app/pricing/) · offline video restoration and upscaling | **US$13.87 once** (27% off), down from US$19 | Mac and Windows. Up to three computers. Includes 1.x updates. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
+| [Crisp Pro](https://crispvideo.app/pricing/) · offline video restoration and upscaling | **Only $9.99 until January 31. Then $29.99.** | Mac and Windows. Up to three computers. Includes 1.x updates. | Jan 31 · ET | Listed Dec 30, 2026 |
 
 Brand guides · [Crisp Video](deals/crisp/) · [Degird](deals/degird/) · [DxO](deals/dxo/) · [image2ai](deals/image2ai/) · [MyFonts](deals/myfonts/) · [PaneFlow](deals/paneflow/) · [TypeType](deals/typetype/)
 
@@ -232,7 +232,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [Slashtype](https://slashtype.co/deal/newyear) · text expander | **US$19 once**, down from US$39 | Code `NEWYEAR27` for a personal lifetime licence on up to five Macs or Windows PCs. No renewal. | Jan 31 | Listed Dec 31, 2026 |
-| [Grid Hound Pro](https://gridhound.app/pricing/) · MGRS land navigation planning | **US$21.17 once** (27% off), down from US$29 | Apple silicon Mac or 64-bit Windows. No account required. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
+| [Grid Hound Pro](https://gridhound.app/pricing/) · MGRS land navigation planning | **Only $9.99 until January 31. Then $29.** | Apple silicon Mac or 64-bit Windows. No account required. | Jan 31 · ET | Listed Dec 30, 2026 |
 
 Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Glowbridge](deals/glowbridge/) · [Grid Hound](deals/grid-hound/) · [MacCleaner Pro](deals/maccleaner-pro/) · [Namecheap](deals/namecheap/) · [Slashtype](deals/slashtype/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
 
@@ -260,7 +260,7 @@ Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/
 | [ASO Atlas](https://asoatlas.com/#pricing) · app store keyword tracking | **US$70 for the first year**, then US$100/year | Choose yearly billing. The 30% discount applies automatically at checkout. | Jan 5 | Listed Dec 31, 2026 |
 | [Onbiom Plus](https://gist.github.com/vlobachev/ab42e27b9510da0b558e997b8e130325#first-month-for-new-customers-through-12-january-2027) · website checks and client proposals | **US$0 for the first month**, then US$19/month plus tax | New customers only. Enter `STUDIO100` at Polar checkout and confirm US$0. Card required. Auto-renews. One use per customer, 20 total. Ends early if all are used. | Jan 12 · Amsterdam time | Listed Dec 31, 2026 |
 | [Dropify All Access](https://dropify.cloud/pricing) · merch drop and restock alerts | **US$15 once**, down from US$25 | No code. Access lasts while Dropify offers All Access. No renewal. | Jan 15 · 11:59 p.m. ET | Listed Dec 28, 2026 |
-| [Check Engine SEO](https://checkengineseo.com/pricing/) · desktop SEO audits | **US$28.47 once** (27% off), down from US$39 | Mac and Windows. One licence covers up to three computers. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
+| [Check Engine SEO](https://checkengineseo.com/pricing/) · desktop SEO audits | **Only $19.99 until January 31. Then $39.** | Mac and Windows. One licence covers up to three computers. | Jan 31 · ET | Listed Dec 30, 2026 |
 
 Brand guides · [ASO Atlas](deals/aso-atlas/) · [Check Engine SEO](deals/check-engine-seo/) · [Dropify](deals/dropify/) · [Onbiom](deals/onbiom/) · [Startup Buffer](deals/startup-buffer/)
 
@@ -268,7 +268,7 @@ Brand guides · [ASO Atlas](deals/aso-atlas/) · [Check Engine SEO](deals/check-
 
 | Product | Price or benefit | Conditions | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Card Lifeboat](https://cardlifeboat.com/pricing/) · memory card photo recovery | **US$21.17 once** (27% off), down from US$29 | Mac and Windows. Preview photos before paying. Up to three computers. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
+| [Card Lifeboat](https://cardlifeboat.com/pricing/) · memory card photo recovery | **Only $9.99 until January 31. Then $29.** | Mac and Windows. Preview photos before paying. Up to three computers. | Jan 31 · ET | Listed Dec 30, 2026 |
 
 Brand guides · [Card Lifeboat](deals/card-lifeboat/)
 
