@@ -4,6 +4,46 @@ function brand(slug, name, products, summary, how, question, answer, renewal, re
   brands.push({slug, name, products: products.split('|'), summary, how, question, answer, renewal, related})
 }
 
+brand('glowbridge','Glowbridge','Glowbridge Premium',
+  'Access your own Macs and PCs remotely.',
+  'Choose yearly Premium and enter NEWYEAR2027 under Add promotion code on Stripe before the deadline. Your trial can end later.',
+  'What does Premium add?',
+  'Local connections are free. Premium lets you connect from outside your network and includes 20 GB of relay traffic per month.',
+  'After the first year, Premium renews at US$24.99 per year plus tax until cancelled.',
+  'grid-hound')
+
+brand('slashtype','Slashtype','Slashtype',
+  'Expand shortcuts into saved text on Mac and Windows.',
+  'Choose Personal Lifetime and check that NEWYEAR27 brings the price to US$19.',
+  'How many computers can I use?',
+  'One personal licence covers up to five Macs or Windows PCs.',
+  'Pay once for lifetime access. Team plans have separate annual pricing.',
+  'fore')
+
+brand('onbiom','Onbiom','Onbiom Plus',
+  'Check websites for issues and export a PDF proposal for a client.',
+  'Select Get Plus at [Onbiom pricing](https://onbiom.com/pricing), sign in and enter STUDIO100 at Polar checkout. Confirm the first month shows US$0 before paying.',
+  'Who can use the code?',
+  'New customers can redeem it once. The offer ends after 20 uses across all channels or at midnight as January 13 begins in Amsterdam, whichever comes first.',
+  'A card is required. Plus renews at US$19 per month plus applicable tax. Cancel in your account before renewal to avoid the next charge.',
+  'check-engine-seo')
+
+brand('maccleaner-pro','MacCleaner Pro','MacCleaner Pro',
+  'Find duplicate files, remove apps and free up space on a Mac.',
+  'Select Annually and Plan for 1 Mac. Check the local price before payment.',
+  'Which plan is US$29.95?',
+  'The price covers one Mac for the first year. Monthly and one-time purchases have different prices.',
+  'The subscription renews automatically unless cancelled. Nektony emails before renewal. The sale page does not specify the renewal price.',
+  'card-lifeboat')
+
+brand('zipline','Zipline','Zipline Free',
+  'Run GitHub Actions jobs on Linux x86-64 runners.',
+  'Select a Zipline runner for your workflow. The monthly allowance applies across runner sizes.',
+  'How fast do the free minutes run out?',
+  'A four-vCPU runner uses four vCPU-minutes per minute. The free allowance covers 3,000 minutes on that size.',
+  'No card is needed for free minutes. Jobs wait when the allowance runs out unless you add a card. Extra usage costs US$0.001 per vCPU-minute.',
+  'github')
+
 brand('dropify','Dropify','Dropify All Access',
   'Track merchandise releases and restocks with email or Discord alerts.',
   'Sign in and select All Access. New accounts get seven days of access without a card.',

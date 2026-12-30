@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![142 seasonal](https://img.shields.io/badge/seasonal-142-2546ed?style=flat-square)](#browse-by-category) [![183 ongoing](https://img.shields.io/badge/ongoing-183-6045be?style=flat-square)](#browse-by-category) [![216 brands](https://img.shields.io/badge/brands-216-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.28 latest check](https://img.shields.io/badge/latest%20check-2026.12.28-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![330 listings](https://img.shields.io/badge/listings-330-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![145 seasonal](https://img.shields.io/badge/seasonal-145-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.31 latest check](https://img.shields.io/badge/latest%20check-2026.12.31-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -17,10 +17,10 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | Build & deploy | Create & work |
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
-| 🛠️ [Developer tools (25)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (28)](#hosting-and-domains) | 📋 [Business and productivity (16)](#business-and-productivity) |
+| 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
+| ☁️ [Hosting and domains (28)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
-| 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (5)](#marketing-and-sales) |
+| 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
 
 **Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[Divi People plugins](deals/divi-people/) (Dec 30 · 11:59 p.m. GMT+6) · [xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [serverserv n8n](deals/serverserv/) (Dec 31) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [serverserv n8n](deals/serverserv/) (Dec 31) · [serverserv OpenClaw](deals/serverserv/) (Dec 31) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -87,7 +87,6 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MC
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Divi People plugins](https://divipeople.com/) | **$119.60 lifetime, down from $299** | Unlimited sites on the entry bundle. Confirm the included plugins and update rights. | Dec 30 · 11:59 p.m. GMT+6 | Listed Dec 24, 2026 |
 | [Namecheap High Assurance SSL](https://www.namecheap.com/promos/coupons/) · SSL certificate | **$31.99 for one year** | `WRAPSSL`. Longer terms have different annual rates. | Dec 31 | Listed Dec 23, 2026 |
 | [IBM Cloud container runtimes](https://www.ibm.com/cloud/free) · Kubernetes, OpenShift and Code Engine | **50% off for 6 months** | New accounts only. Use `TRYCONTAINERS`. GPU profiles are excluded. | Dec 31 | Listed Dec 24, 2026 |
 | [Arahoster WHMCS tools](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · AraTheme and eligible modules | **50% off** | Use `XMAS50` for eligible themes or modules. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
@@ -113,7 +112,7 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MC
 | [E-ICEBLUE Spire](https://www.e-iceblue.com/christmas-sale.html) · document SDKs | **10% off** eligible SDKs and bundles | `GIFT10`. Buy directly from E-ICEBLUE. | Jan 15 | Listed Dec 23, 2026 |
 | [ThemeAtelier](https://themeatelier.net/deals/) · WordPress plugins for chat, events and dark mode | **From US$27.30/year** | Automatic. Up to 50% off yearly or 70% off lifetime. Unlimited-site bundle US$299.70 once or US$199.50/year. Annual plans renew at regular prices. | Jan 15 · 23:59 UTC | Listed Dec 28, 2026 |
 
-Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/) · [Divi People](deals/divi-people/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Swiper Studio](deals/swiper-studio/) · [ThemeAtelier](deals/themeatelier/) · [Themewinter](deals/themewinter/) · [UI Initiative](deals/ui-initiative/) · [Wpmet](deals/wpmet/)
+Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Swiper Studio](deals/swiper-studio/) · [ThemeAtelier](deals/themeatelier/) · [Themewinter](deals/themewinter/) · [UI Initiative](deals/ui-initiative/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -216,6 +215,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
 | [Namecheap Business Email](https://www.namecheap.com/promos/coupons/) · business mailboxes | **$11.30 for one year** on Launch | `WRAPPE`. Plan and term determine the discount. | Dec 31 | Listed Dec 23, 2026 |
+| [MacCleaner Pro](https://nektony.com/mac-cleaner-pro/buy) · Mac cleanup tools | **US$29.95 for the first year**, down from US$39.95 | Annual plan for 1 Mac. Local prices vary. Auto-renews unless cancelled. Renewal price unspecified. | Jan 4 | Listed Dec 31, 2026 |
 | [Rox Appointment Booking](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · scheduling and deposits | **Up to 57% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
 | [PopupKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress popups | **Up to 35% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
 | [EmailKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress email templates | **Up to 35% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
@@ -228,11 +228,13 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [AudioThing](deals/audiot
 | [AtlasVoice Pro](https://atlasaidev.com/atlasaidev-christmas-new-year-sale/) · WordPress text to speech | **$41.30 first year** or **$139.30 lifetime** | `XMAS2026`. New customers, one site, first payment only. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Cliezoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · WordPress client portal | **60% off** Pro | `NEWYEAR60`. Choose a paid plan at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [FibAlgo Ultimate](https://fibalgo.com/#yearly) · indicators for TradingView | **€199.99 for the first year**, plus VAT where it applies | Select yearly billing. No code needed. Renews at €399.99 per year. Some features need a paid TradingView plan. | Jan 11 · 11:59 p.m. ET | Listed Dec 25, 2026 |
+| [Glowbridge Premium](https://glowbridge.app/pricing) · remote desktop | **US$21.24 for the first year**, then US$24.99/year, plus tax | Enter `NEWYEAR2027` on Stripe for yearly Premium. 14-day trial once per person. Auto-renews. | Jan 15 · 11:59 p.m. ET | Listed Dec 31, 2026 |
 | [DEVONthink](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | WINTERFEST2026 applies to purchases, extra seats and upgrades. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
 | [DEVONagent Pro](https://discourse.devontechnologies.com/t/we-wish-you-peaceful-holidays/88223) | **25% off** | Use WINTERFEST2026 for Mac web search. Upgrades qualify. Excludes extensions and stacking. | Jan 20 · 17:59 UTC | Listed Dec 24, 2026 |
+| [Slashtype](https://slashtype.co/deal/newyear) · text expander | **US$19 once**, down from US$39 | Code `NEWYEAR27` for a personal lifetime licence on up to five Macs or Windows PCs. No renewal. | Jan 31 | Listed Dec 31, 2026 |
 | [Grid Hound Pro](https://gridhound.app/pricing/) · MGRS land navigation planning | **US$21.17 once** (27% off), down from US$29 | Apple silicon Mac or 64-bit Windows. No account required. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Grid Hound](deals/grid-hound/) · [Namecheap](deals/namecheap/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Glowbridge](deals/glowbridge/) · [Grid Hound](deals/grid-hound/) · [MacCleaner Pro](deals/maccleaner-pro/) · [Namecheap](deals/namecheap/) · [Slashtype](deals/slashtype/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -255,11 +257,12 @@ Brand guides · [Great Learning](deals/great-learning/) · [Learners Ink](deals/
 | --- | --- | --- | --- | --- |
 | [Startup Buffer Power](https://startupbuffer.com/promote) · 14-day homepage placement | **US$24.50 once**, down from US$49 | Automatic discount. Choose or add your startup after payment. Placement starts when the listing goes live. No renewal. | Jan 4 · 23:59 UTC | Listed Dec 28, 2026 |
 | [Startup Buffer Vanta](https://startupbuffer.com/promote) · 90-day homepage placement | **US$149.50 once**, down from US$299 | Automatic discount. Choose or add your startup after payment. Placement starts when the listing goes live. No renewal. | Jan 4 · 23:59 UTC | Listed Dec 28, 2026 |
-| [ASO Atlas](https://asoatlas.com/) | **30% off annual billing** | Holiday pricing for app store keyword tracking. Check the annual invoice and renewal before subscribing. | Jan 5 | Listed Dec 24, 2026 |
+| [ASO Atlas](https://asoatlas.com/#pricing) · app store keyword tracking | **US$70 for the first year**, then US$100/year | Choose yearly billing. The 30% discount applies automatically at checkout. | Jan 5 | Listed Dec 31, 2026 |
+| [Onbiom Plus](https://gist.github.com/vlobachev/ab42e27b9510da0b558e997b8e130325#first-month-for-new-customers-through-12-january-2027) · website checks and client proposals | **US$0 for the first month**, then US$19/month plus tax | New customers only. Enter `STUDIO100` at Polar checkout and confirm US$0. Card required. Auto-renews. One use per customer, 20 total. Ends early if all are used. | Jan 12 · Amsterdam time | Listed Dec 31, 2026 |
 | [Dropify All Access](https://dropify.cloud/pricing) · merch drop and restock alerts | **US$15 once**, down from US$25 | No code. Access lasts while Dropify offers All Access. No renewal. | Jan 15 · 11:59 p.m. ET | Listed Dec 28, 2026 |
 | [Check Engine SEO](https://checkengineseo.com/pricing/) · desktop SEO audits | **US$28.47 once** (27% off), down from US$39 | Mac and Windows. One licence covers up to three computers. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
 
-Brand guides · [ASO Atlas](deals/aso-atlas/) · [Check Engine SEO](deals/check-engine-seo/) · [Dropify](deals/dropify/) · [Startup Buffer](deals/startup-buffer/)
+Brand guides · [ASO Atlas](deals/aso-atlas/) · [Check Engine SEO](deals/check-engine-seo/) · [Dropify](deals/dropify/) · [Onbiom](deals/onbiom/) · [Startup Buffer](deals/startup-buffer/)
 
 ## Security and storage
 
@@ -344,6 +347,7 @@ Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd
 
 | Product | Free plan | Limits | Source check |
 | --- | --- | --- | --- |
+| [Zipline Free](https://zipline.fast/pricing) · GitHub Actions runners | **Free with 12,000 vCPU-minutes per month** | Linux x86-64. No card required. Jobs wait after the allowance runs out unless you add a card. Extra usage costs US$0.001 per vCPU-minute. | Listed Dec 31, 2026 |
 | [GitHub Free](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) · source control | **Free personal plan** | Unlimited public and private repositories. Some private features are limited. | Listed Dec 24, 2026 |
 | [Cloudflare Pages](https://www.cloudflare.com/products/pages/) · deploy a frontend | **Free tier** | No card required to start. Check the limits for functions and other connected services. | Listed Dec 24, 2026 |
 | [Neon Free](https://neon.com/pricing) · Postgres | **Free tier** | 100 CU-hours per project per month and 1 GB per project. No card required. | Listed Dec 24, 2026 |
@@ -367,7 +371,7 @@ Brand guides · [Akamai Cloud](deals/akamai/) · [AMD Developer Cloud](deals/amd
 | [PostHog Free](https://posthog.com/pricing) | **Free monthly product quotas** | No credit card required. One project, unlimited team members. Each product has its own usage allowance. | Listed Dec 24, 2026 |
 | [Bitbucket Free](https://www.atlassian.com/software/bitbucket/pricing) | **Free for up to five users** | Check Pipelines minutes and storage before enabling continuous builds. | Listed Dec 24, 2026 |
 
-Brand guides · [Atlassian](deals/atlassian/) · [Auth0](deals/auth0/) · [Cloudflare](deals/cloudflare/) · [Convex](deals/convex/) · [Docker](deals/docker/) · [GitHub](deals/github/) · [GitLab](deals/gitlab/) · [Grafana Labs](deals/grafana-labs/) · [Honeycomb](deals/honeycomb/) · [Lightning AI](deals/lightning-ai/) · [Neon](deals/neon/) · [Netlify](deals/netlify/) · [PostHog](deals/posthog/) · [Postman](deals/postman/) · [Redis](deals/redis/) · [Render](deals/render/) · [Supabase](deals/supabase/) · [Turso](deals/turso/) · [Upstash](deals/upstash/) · [UptimeRobot](deals/uptimerobot/) · [Vercel](deals/vercel/)
+Brand guides · [Atlassian](deals/atlassian/) · [Auth0](deals/auth0/) · [Cloudflare](deals/cloudflare/) · [Convex](deals/convex/) · [Docker](deals/docker/) · [GitHub](deals/github/) · [GitLab](deals/gitlab/) · [Grafana Labs](deals/grafana-labs/) · [Honeycomb](deals/honeycomb/) · [Lightning AI](deals/lightning-ai/) · [Neon](deals/neon/) · [Netlify](deals/netlify/) · [PostHog](deals/posthog/) · [Postman](deals/postman/) · [Redis](deals/redis/) · [Render](deals/render/) · [Supabase](deals/supabase/) · [Turso](deals/turso/) · [Upstash](deals/upstash/) · [UptimeRobot](deals/uptimerobot/) · [Vercel](deals/vercel/) · [Zipline](deals/zipline/)
 
 ## GitHub Student Deals
 
@@ -626,6 +630,7 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [Divi People plugins](https://divipeople.com/) | **$119.60 lifetime, down from $299** | Unlimited sites on the entry bundle. Confirm the included plugins and update rights. | Dec 30 · 11:59 p.m. GMT+6 | Listed Dec 24, 2026 |
 | [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
 | [pCloud Family 5 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$999 once for lifetime storage** | Five family members share the pool. Usual price $1,999. Check allocation per person. | Dec 29 | Listed Dec 24, 2026 |

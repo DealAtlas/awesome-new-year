@@ -1,6 +1,6 @@
 # New Year deals by brand
 
-Browse 216 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
+Browse 221 brand guides. Each guide lists prices, eligibility, sources and what to check before paying.
 
 [Search all offers](https://dealatlas.github.io/awesome-new-year/) · [Review policy](https://github.com/DealAtlas/awesome-new-year/blob/main/CONTRIBUTING.md#review-policy)
 
@@ -65,7 +65,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Degird](degird/) | Cliedesk Pro, Replyzoo Pro, Revoye, Flowvdo, Tubeup, Cliezoo Pro | Seasonal |
 | [DevCycle](devcycle/) | DevCycle Student | Student benefit |
 | [DEVONtechnologies](devontechnologies/) | DEVONthink, DEVONagent Pro | Seasonal |
-| [Divi People](divi-people/) | Divi People plugins | Seasonal |
+| [Divi People](divi-people/) | Divi People plugins | Archived |
 | [Docker](docker/) | Docker Desktop Personal | Free tier |
 | [DomainMarket](domainmarket/) | DomainMarket renewal, DomainMarket new hosting | Seasonal |
 | [Doppler](doppler/) | Doppler Student | Student benefit |
@@ -89,6 +89,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [GitHub Education](github-education/) | GitHub Pro, JetBrains Student, 1Password Student, Frontend Masters Student, MongoDB Student, Termius Student, TECH Student Domain, GitHub Copilot Student, GitHub Codespaces Student | Student benefit |
 | [GitKraken](gitkraken/) | GitKraken Student | Student benefit |
 | [GitLab](gitlab/) | GitLab Free | Free tier |
+| [Glowbridge](glowbridge/) | Glowbridge Premium | Seasonal |
 | [GOG](gog/) | GOG Winter Sale | Seasonal |
 | [Google](google/) | Gemini API Free Tier, Google Drive personal, Google Colab Free | Free tier |
 | [Google Cloud](google-cloud/) | Google Cloud Free Trial, Google for Startups Cloud Program | Ongoing |
@@ -124,6 +125,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Loom](loom/) | Loom Starter | Free tier |
 | [Loops](loops/) | Loops Free | Free tier |
 | [Lovable](lovable/) | Lovable Free | Free tier |
+| [MacCleaner Pro](maccleaner-pro/) | MacCleaner Pro | Seasonal |
 | [Mailchimp](mailchimp/) | Mailchimp Free | Free tier |
 | [Massed Compute](massed-compute/) | Massed Compute RTX PRO 6000 | Seasonal |
 | [McDSP](mcdsp/) | McDSP upgrades | Seasonal |
@@ -143,6 +145,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [New Relic](new-relic/) | New Relic Student | Student benefit |
 | [Notion](notion/) | Notion Student, Notion for Startups, Notion Free | Student benefit · Startup benefit · Free tier |
 | [Obsidian](obsidian/) | Obsidian notes | Free tier |
+| [Onbiom](onbiom/) | Onbiom Plus | Seasonal |
 | [OpenAI](openai/) | Codex Free, ChatGPT Free | Free tier |
 | [Oracle Cloud](oracle-cloud/) | Oracle Cloud Free Tier | Ongoing |
 | [Ottomatic](ottomatic/) | Ottomatic Pro | Seasonal |
@@ -178,6 +181,7 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Simple Analytics](simple-analytics/) | Simple Analytics Student | Student benefit |
 | [Slack](slack/) | Slack Free | Free tier |
 | [Slanted](slanted/) | Slanted Warehouse Sale | Seasonal |
+| [Slashtype](slashtype/) | Slashtype | Seasonal |
 | [Soundtoys](soundtoys/) | Soundtoys | Seasonal |
 | [Spline](spline/) | Spline Free | Free tier |
 | [SQLGate](sqlgate/) | SQLGate Student | Student benefit |
@@ -220,5 +224,6 @@ Browse 216 brand guides. Each guide lists prices, eligibility, sources and what 
 | [XLC](xlc/) | XLC dedicated servers | Seasonal |
 | [Xojo](xojo/) | Xojo Student | Student benefit |
 | [Zed](zed/) | Zed Personal | Free tier |
+| [Zipline](zipline/) | Zipline Free | Free tier |
 | [Zsolnet](zsolnet/) | Zsolnet Business Web Hosting, Zsolnet Business WordPress Hosting, Zsolnet Business Email Hosting | Archived |
 | [Zyte](zyte/) | Zyte Student | Student benefit |

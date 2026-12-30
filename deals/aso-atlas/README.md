@@ -4,13 +4,13 @@
 
 ## Offer details
 
-### [ASO Atlas](https://asoatlas.com/)
+### [ASO Atlas](https://asoatlas.com/#pricing) · app store keyword tracking
 
-**Ends Jan 5** · Listed Dec 24, 2026
+**Ends Jan 5** · Listed Dec 31, 2026
 
-**30% off annual billing**
+**US$70 for the first year**, then US$100/year
 
-Holiday pricing for app store keyword tracking. Check the annual invoice and renewal before subscribing.
+Choose yearly billing. The 30% discount applies automatically at checkout.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
