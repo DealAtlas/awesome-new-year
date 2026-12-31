@@ -189,7 +189,7 @@ ${highlights(state)}
 <small>${escape(policy)}</small>
 ${directory}
 </main>
-<footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Seller sharing kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
+<footer><a href="${escape(base)}editorial/">Editorial policy</a><a href="#">Back to top ↑</a><a href="${escape(base)}share/">Seller sharing kits</a><a href="${escape(base)}feed.xml">RSS</a><a href="${escape(base)}deals.json">JSON</a>${repo ? `<a href="https://github.com/${escape(repo)}#contributors">Contributors</a><a href="https://github.com/${escape(repo)}">View on GitHub ↗</a>` : ''}</footer>
 <div role="status" hidden></div>
 <script>${script}</script>
 ${analytics}

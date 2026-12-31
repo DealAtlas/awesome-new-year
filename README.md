@@ -619,9 +619,31 @@ Include the seller’s public offer, upfront price, renewal terms, eligibility a
 
 Use **Save** to bookmark offers in this browser. Use **Compare** on two to four offers and **Copy comparison link** to share your selection. The link includes only the deal IDs and opens the latest available terms.
 
-### Contributors and reuse
+### Contributors
 
-[<img src="https://avatars.githubusercontent.com/u/312163839?s=72" alt="vincentkest" width="36" height="36">](https://github.com/vincentkest) · [All contributors](https://github.com/DealAtlas/awesome-new-year/graphs/contributors) · [Star history](https://www.star-history.com/#DealAtlas/awesome-new-year&Date)
+**Repository contributors** · [Commit history](https://github.com/DealAtlas/awesome-new-year/graphs/contributors)
+
+[<img src="https://avatars.githubusercontent.com/u/312163839?s=72" alt="vincentkest" width="36" height="36">](https://github.com/vincentkest) [<img src="https://avatars.githubusercontent.com/u/44108996?s=72" alt="whereisdw" width="36" height="36">](https://github.com/whereisdw) [<img src="https://avatars.githubusercontent.com/u/360562160?s=72" alt="ethanchen-builds" width="36" height="36">](https://github.com/ethanchen-builds)
+
+**Deal submissions and corrections** · Thanks to everyone who shared an offer or verified its terms.
+
+[<img src="https://avatars.githubusercontent.com/u/176528121?s=72" alt="FibAlgo" width="36" height="36">](https://github.com/FibAlgo) [<img src="https://avatars.githubusercontent.com/u/91173681?s=72" alt="xozxro" width="36" height="36">](https://github.com/xozxro) [<img src="https://avatars.githubusercontent.com/u/1331550?s=72" alt="makyol" width="36" height="36">](https://github.com/makyol) [<img src="https://avatars.githubusercontent.com/u/5848172?s=72" alt="foysalimran" width="36" height="36">](https://github.com/foysalimran) [<img src="https://avatars.githubusercontent.com/u/44683992?s=72" alt="mattkerr09" width="36" height="36">](https://github.com/mattkerr09) [<img src="https://avatars.githubusercontent.com/u/48323313?s=72" alt="shmuelhizmi" width="36" height="36">](https://github.com/shmuelhizmi) [<img src="https://avatars.githubusercontent.com/u/4110176?s=72" alt="fishtar" width="36" height="36">](https://github.com/fishtar) [<img src="https://avatars.githubusercontent.com/u/337962266?s=72" alt="founden-bot" width="36" height="36">](https://github.com/founden-bot) [<img src="https://avatars.githubusercontent.com/u/980829?s=72" alt="vlobachev" width="36" height="36">](https://github.com/vlobachev) [<img src="https://avatars.githubusercontent.com/u/38292681?s=72" alt="fursikml" width="36" height="36">](https://github.com/fursikml) [<img src="https://avatars.githubusercontent.com/u/19214491?s=72" alt="Negmus" width="36" height="36">](https://github.com/Negmus)
+
+- [@FibAlgo](https://github.com/FibAlgo) · [FibAlgo Ultimate (#4)](https://github.com/DealAtlas/awesome-new-year/issues/4)
+- [@xozxro](https://github.com/xozxro) · [Dropify All Access (#5)](https://github.com/DealAtlas/awesome-new-year/issues/5)
+- [@makyol](https://github.com/makyol) · [Startup Buffer (#6)](https://github.com/DealAtlas/awesome-new-year/issues/6)
+- [@foysalimran](https://github.com/foysalimran) · [ThemeAtelier (#9)](https://github.com/DealAtlas/awesome-new-year/issues/9)
+- [@mattkerr09](https://github.com/mattkerr09) · [Crisp, Outlier, Check Engine SEO, Card Lifeboat and Grid Hound (#10)](https://github.com/DealAtlas/awesome-new-year/issues/10)
+- [@shmuelhizmi](https://github.com/shmuelhizmi) · [Zipline Free (#11)](https://github.com/DealAtlas/awesome-new-year/issues/11)
+- [@fishtar](https://github.com/fishtar) · [Glowbridge Premium (#12)](https://github.com/DealAtlas/awesome-new-year/issues/12)
+- [@founden-bot](https://github.com/founden-bot) · [Slashtype (#13)](https://github.com/DealAtlas/awesome-new-year/issues/13)
+- [@vlobachev](https://github.com/vlobachev) · [Onbiom Plus (#14)](https://github.com/DealAtlas/awesome-new-year/issues/14)
+- [@fursikml](https://github.com/fursikml) · [MacCleaner Pro (#15)](https://github.com/DealAtlas/awesome-new-year/issues/15)
+- [@Negmus](https://github.com/Negmus) · [ASO Atlas pricing and renewal (#16)](https://github.com/DealAtlas/awesome-new-year/issues/16)
+
+### Reuse
+
+[Star history](https://www.star-history.com/#DealAtlas/awesome-new-year&Date)
 
 [JSON feed](https://dealatlas.github.io/awesome-new-year/deals.json) · [Feed documentation](CONTRIBUTING.md#data-feeds) · [Brand assets](brand/) · [Vendor kits and badges](https://dealatlas.github.io/awesome-new-year/share/)
 
