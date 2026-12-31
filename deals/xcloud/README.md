@@ -1,12 +1,12 @@
 # xCloud New Year deals 2027
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/)
 
-**Ends Dec 30** · Listed Dec 24, 2026
+**Ended Dec 30** · Listed Dec 24, 2026
 
 **$270 upfront for 24 months**
 
@@ -14,7 +14,7 @@
 
 ### [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/)
 
-**Ends Dec 30** · Listed Dec 24, 2026
+**Ended Dec 30** · Listed Dec 24, 2026
 
 **$504 upfront for 24 months**
 
@@ -22,7 +22,7 @@
 
 ### [xCloud VPS 24 GB](https://xcloud.host/christmas-new-year-vps-deals/)
 
-**Ends Dec 30** · Listed Dec 24, 2026
+**Ended Dec 30** · Listed Dec 24, 2026
 
 **$714 upfront for 24 months**
 
@@ -30,7 +30,7 @@
 
 ### [xCloud VPS 48 GB](https://xcloud.host/christmas-new-year-vps-deals/)
 
-**Ends Dec 30** · Listed Dec 24, 2026
+**Ended Dec 30** · Listed Dec 24, 2026
 
 **$1176 upfront for 24 months**
 
@@ -39,8 +39,6 @@
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
 The 6 GB plan costs $11.25 per service month. The second year of optional add-ons is outside the stated free period.
-
-Open the linked product above to confirm current eligibility and pricing.
 
 ---
 

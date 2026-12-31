@@ -220,7 +220,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Webflow](webflow/) | Webflow Starter | Free tier |
 | [Working Copy](working-copy/) | Working Copy Student | Student benefit |
 | [Wpmet](wpmet/) | ShopEngine Pro, Wpmet 11-in-1 Bundle, ElementsKit, GutenKit, Dynamic Fields Engine, MetForm, TableKit, Rox Appointment Booking, PopupKit, EmailKit, WP Social | Seasonal |
-| [xCloud](xcloud/) | xCloud VPS 6 GB, xCloud VPS 16 GB, xCloud VPS 24 GB, xCloud VPS 48 GB | Seasonal |
+| [xCloud](xcloud/) | xCloud VPS 6 GB, xCloud VPS 16 GB, xCloud VPS 24 GB, xCloud VPS 48 GB | Archived |
 | [XLC](xlc/) | XLC dedicated servers | Seasonal |
 | [Xojo](xojo/) | Xojo Student | Student benefit |
 | [Zed](zed/) | Zed Personal | Free tier |

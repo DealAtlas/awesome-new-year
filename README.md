@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![330 listings](https://img.shields.io/badge/listings-330-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![145 seasonal](https://img.shields.io/badge/seasonal-145-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.31 latest check](https://img.shields.io/badge/latest%20check-2026.12.31-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![141 seasonal](https://img.shields.io/badge/seasonal-141-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.31 latest check](https://img.shields.io/badge/latest%20check-2026.12.31-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,7 +18,7 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (28)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
+| ☁️ [Hosting and domains (24)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
@@ -61,7 +61,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[xCloud VPS 6 GB](deals/xcloud/) (Dec 30) · [xCloud VPS 16 GB](deals/xcloud/) (Dec 30) · [serverserv n8n](deals/serverserv/) (Dec 31) · [serverserv OpenClaw](deals/serverserv/) (Dec 31) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[serverserv n8n](deals/serverserv/) (Dec 31) · [serverserv OpenClaw](deals/serverserv/) (Dec 31) · [Namecheap High Assurance SSL](deals/namecheap/) (Dec 31) · [IBM Cloud container runtimes](deals/ibm-cloud/) (Dec 31) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -120,10 +120,6 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$270 upfront for 24 months** | 4 vCPU, 100 GB NVMe. Panel included. Add-ons free for 12 months. Regular renewal, while stock lasts. | Dec 30 | Listed Dec 24, 2026 |
-| [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$504 upfront for 24 months** | 6 vCPU, 200 GB NVMe. Panel included. Add-ons free for year one. Regular renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
-| [xCloud VPS 24 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$714 upfront for 24 months** | 8 vCPU, 300 GB NVMe. Add-ons free for year one. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
-| [xCloud VPS 48 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$1176 upfront for 24 months** | 12 vCPU, 400 GB NVMe. First 12 months of add-ons included. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
 | [Namecheap](https://www.namecheap.com/promos/coupons/) · domain registration and transfers | **$10.98 for year one** on a new `.dev` or `.app`, including the ICANN fee | `WRAPDOM`. Premium and aftermarket names are excluded. See the [regular renewal rates](https://www.namecheap.com/Domains/). | Dec 31 | Listed Dec 23, 2026 |
 | [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) · VPS | **$1 first month**, then $11.99/mo | New customers on monthly billing. One service per customer. | Dec 31 | Listed Dec 23, 2026 |
 | [IBM Cloud regional VPC](https://www.ibm.com/cloud/free) · virtual servers, file and block storage | **70% off for 12 months** | Choose Madrid (`BUYMAD`), São Paulo (`BUYSAO`) or Osaka (`BUYOSA`). Check regional availability. | Dec 31 | Listed Dec 24, 2026 |
@@ -149,7 +145,7 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Host4Biz hosting](https://host4.biz/en/promo/winter) · web or WordPress hosting | **50% off** | `XMAS2026-HOST` for 24 or 36 months. New orders only. First term at the discounted rate, then regular pricing. | Jan 14 · Warsaw time | Listed Dec 24, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
-Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [xCloud](deals/xcloud/) · [XLC](deals/xlc/)
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [XLC](deals/xlc/)
 
 [Back to categories](#browse-by-category)
 
@@ -652,6 +648,10 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [xCloud VPS 6 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$270 upfront for 24 months** | 4 vCPU, 100 GB NVMe. Panel included. Add-ons free for 12 months. Regular renewal, while stock lasts. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 16 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$504 upfront for 24 months** | 6 vCPU, 200 GB NVMe. Panel included. Add-ons free for year one. Regular renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 24 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$714 upfront for 24 months** | 8 vCPU, 300 GB NVMe. Add-ons free for year one. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
+| [xCloud VPS 48 GB](https://xcloud.host/christmas-new-year-vps-deals/) | **$1176 upfront for 24 months** | 12 vCPU, 400 GB NVMe. First 12 months of add-ons included. Standard renewal, subject to stock. | Dec 30 | Listed Dec 24, 2026 |
 | [Divi People plugins](https://divipeople.com/) | **$119.60 lifetime, down from $299** | Unlimited sites on the entry bundle. Confirm the included plugins and update rights. | Dec 30 · 11:59 p.m. GMT+6 | Listed Dec 24, 2026 |
 | [RackVector Year-End VPS](https://rackvector.com/year-end-special) · AMD EPYC Milan, NVMe | **$38 for 18 months** on the standard 2 GB plan with 10 GB NVMe. Separate from the DealAtlas promotion. | 50% extra time on 1–3 year terms. First qualifying purchase or renewal, one VPS per account. Send support your order number after payment. | Dec 30 · Sydney time | Listed Dec 23, 2026 |
 | [pCloud Family 2 TB](https://blog.pcloud.com/our-christmas-deal-is-here/) | **$549 once for lifetime storage, down from $999** | Shared family capacity for up to five people with private spaces. | Dec 29 | Listed Dec 24, 2026 |
