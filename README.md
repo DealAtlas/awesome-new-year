@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![141 seasonal](https://img.shields.io/badge/seasonal-141-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.31 latest check](https://img.shields.io/badge/latest%20check-2026.12.31-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![326 listings](https://img.shields.io/badge/listings-326-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![140 seasonal](https://img.shields.io/badge/seasonal-140-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![25 categories](https://img.shields.io/badge/categories-25-101d44?style=flat-square)](#browse-by-category) [![2026.12.31 latest check](https://img.shields.io/badge/latest%20check-2026.12.31-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,7 +18,7 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | --- | --- |
 | 🤖 [AI and automation (9)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
 | 🛠️ [Developer tools (24)](#developer-tools) | 🎧 [Audio and music (13)](#audio-and-music) |
-| ☁️ [Hosting and domains (24)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
+| ☁️ [Hosting and domains (23)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
 | ⚡ [GPU & AI Infrastructure (2)](#gpu--ai-infrastructure) | 📚 [Learning (4)](#learning) |
 | 🔒 [Security and storage (1)](#security-and-storage) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 | ⌨️ [Hardware (1)](#hardware) | 🎮 [Gaming (23)](#gaming) |
@@ -49,7 +49,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 | RackVector × DealAtlas | What you pay | Code | Availability |
 | --- | --- | --- | --- |
-| **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | Starter available at last check · Ends Jan 10, 2027, Sydney time |
+| **[Linux VPS](https://rackvector.com/awesome-ny)** | **$0.99/mo effective** · $53.60 upfront for 54 months | `AWESOME-NY` | Availability unconfirmed · Check RackVector before ordering |
 | **[Dedicated GPU](https://rackvector.com/awesome-gpu)** | **$200 off** the first year · RTX 5090 $1,799 · A100 $4,399 · H100 $10,699 | `AWESOME-GPU` | Ends Jan 10, 2027, Sydney time |
 
 [Compare 4 VPS plans and 6 GPUs](deals/rackvector/)
@@ -137,7 +137,6 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [DomainMarket renewal](https://www.domainmarket.gr/en/hosting-offers) · existing hosting plans | **20% off one renewal** | Apply `XMAS26-27` on a one- or two-year renewal with no outstanding invoice for that plan. VAT extra. | Jan 4 | Listed Dec 24, 2026 |
 | [Ottomatic Pro](https://www.proof.sh/blog/proof-holiday-sale-2026) · hosted FileMaker servers | **20% off** the first year | Request a new Pro server by the deadline. Eligible new add-ons are included. | Jan 5 | Listed Dec 23, 2026 |
 | [OwnWebServers](https://ownwebservers.com/vps-new-year-offer) · Linux and Windows VPS | **50% off** the first month. Linux VPS-II is $4.50, then $9/mo. | `VPS50` for Linux or `WIN50` for Windows. The entry VPS-I plan is excluded. | Jan 7 · 11:59 p.m. ET | Listed Dec 23, 2026 |
-| [RackVector Starter VPS](https://rackvector.com/awesome-ny) · AMD EPYC Milan | **$0.99/mo effective** · $53.60 upfront for 54 months. 2 GB RAM, 20 GB NVMe at eligible locations. | Use `AWESOME-NY` for 20% off and 18 bonus months on the three-year term. One per account, 100 total. Standard renewal rates apply. | Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [Adapt Cloud](https://adapt.cloud/) · VPS and VDS | **27% off** the initial billing term on new orders | Activate `NEWYEAR27` in the dashboard before checkout. See the [billing terms](https://www.vpsbenchmarks.com/vps_coupons). | Jan 10 · UTC | Listed Dec 23, 2026 |
 | [ALTN Hosting](https://www.altnhosting.com/hosting-deals/) · Linux VPS and dedicated servers | **10% off** the first monthly or annual term | Follow the offer page's checkout link. Regular-price renewal. Listed prices exclude GST. | Jan 10 · India time | Listed Dec 23, 2026 |
 | [DomainMarket new hosting](https://www.domainmarket.gr/en/hosting-offers) · annual plans | **30% off year one** | Alternatively choose 20% off with 3 extra months or 10% off while keeping the same plan. One gift per eligible plan. VAT extra. | Jan 10 | Listed Dec 24, 2026 |
@@ -145,7 +144,7 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Host4Biz hosting](https://host4.biz/en/promo/winter) · web or WordPress hosting | **50% off** | `XMAS2026-HOST` for 24 or 36 months. New orders only. First term at the discounted rate, then regular pricing. | Jan 14 · Warsaw time | Listed Dec 24, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
-Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [XLC](deals/xlc/)
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [IBM Cloud](deals/ibm-cloud/) · [Namecheap](deals/namecheap/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [serverserv](deals/serverserv/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/) · [XLC](deals/xlc/)
 
 [Back to categories](#browse-by-category)
 
@@ -310,9 +309,10 @@ Brand guides · [Epic Games](deals/epic-games/) · [GOG](deals/gog/) · [PlaySta
 
 | Product | Announced offer | Deal window | Source check |
 | --- | --- | --- | --- |
+| [RackVector Starter VPS](https://rackvector.com/awesome-ny) · AMD EPYC Milan | **$0.99/mo effective** · $53.60 upfront for 54 months. 2 GB RAM, 20 GB NVMe at eligible locations. `AWESOME-NY` · Availability unconfirmed · Check RackVector before ordering | Dec 23 · Sydney time to Jan 10 · Sydney time | Listed Dec 23, 2026 |
 | [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
 
-Brand guides · [CopVPN](deals/copvpn/)
+Brand guides · [CopVPN](deals/copvpn/) · [RackVector](deals/rackvector/)
 
 ## Ongoing cloud credits
 

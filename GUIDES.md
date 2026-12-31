@@ -19,7 +19,7 @@ The $1 first-month plan costs $29.39 more over a year than the $4.50 introductor
 
 ### How much do you actually pay for a $0.99 VPS?
 
-> **AWESOME-NY** · Starter available at last check · Ends Jan 10, 2027, Sydney time.
+> **AWESOME-NY** · Availability unconfirmed · Check RackVector before ordering.
 
 The advertised $0.99 is **$53.60 divided by 54 months**, rounded to cents. If you stop using the server after a year, you have spent $4.47 per month of actual use. The 18-month option costs $23.20 less upfront for the same Starter hardware.
 
