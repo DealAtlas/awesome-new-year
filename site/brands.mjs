@@ -25,7 +25,7 @@ brand('onbiom','Onbiom','Onbiom Plus',
   'Select Get Plus at [Onbiom pricing](https://onbiom.com/pricing), sign in and enter STUDIO100 at Polar checkout. Confirm the first month shows US$0 before paying.',
   'Who can use the code?',
   'New customers can redeem it once. The offer ends after 20 uses across all channels or at midnight as January 13 begins in Amsterdam, whichever comes first.',
-  'A card is required. Plus renews at US$19 per month plus applicable tax. Cancel in your account before renewal to avoid the next charge.',
+  'A card is required. Plus renews automatically at US$19 per month with VAT included for EU customers. Cancel in your account before renewal to avoid the next charge.',
   'check-engine-seo')
 
 brand('maccleaner-pro','MacCleaner Pro','MacCleaner Pro',
