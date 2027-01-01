@@ -116,7 +116,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Kiro](kiro/) | Kiro Free | Free tier |
 | [Kit](kit/) | Kit Newsletter | Free tier |
 | [LambdaTest](lambdatest/) | LambdaTest Student | Student benefit |
-| [Learners Ink](learners-ink/) | Learners Ink | Seasonal |
+| [Learners Ink](learners-ink/) | Learners Ink | Archived |
 | [Leonardo AI](leonardo-ai/) | Leonardo Free | Free tier |
 | [Lightning AI](lightning-ai/) | Lightning CPU Studio | Free tier |
 | [Linear](linear/) | Linear Free | Free tier |

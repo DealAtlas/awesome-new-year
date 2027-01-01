@@ -2,13 +2,13 @@
 
 Instructor-led training with scheduled online sessions across multiple time zones.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [Learners Ink](https://www.learnersink.com/blog/holidays15-live-online-training-lvc-discount-2026) · live instructor-led online training
 
-**Ends Dec 31 · 11:59 p.m. PT** · Listed Dec 24, 2026
+**Ended Dec 31 · 11:59 p.m. PT** · Listed Dec 24, 2026
 
 **15% off tuition**
 
@@ -16,7 +16,7 @@ Apply `HOLIDAYS15` for a live online course in a supported currency. Check the c
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Choose a live online cohort and apply `HOLIDAYS15` before paying. Confirm your country and currency on the enrolment page.
 

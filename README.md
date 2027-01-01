@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![307 listings](https://img.shields.io/badge/listings-307-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![123 seasonal](https://img.shields.io/badge/seasonal-123-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![306 listings](https://img.shields.io/badge/listings-306-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![122 seasonal](https://img.shields.io/badge/seasonal-122-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -19,7 +19,7 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | 🤖 [AI and automation (7)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
 | 🛠️ [Developer tools (22)](#developer-tools) | 🎧 [Audio and music (10)](#audio-and-music) |
 | ☁️ [Hosting and domains (16)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
-| 🔒 [Security and storage (1)](#security-and-storage) | 📚 [Learning (3)](#learning) |
+| 🔒 [Security and storage (1)](#security-and-storage) | 📚 [Learning (2)](#learning) |
 | ⌨️ [Hardware (1)](#hardware) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 |  | 🎮 [Gaming (23)](#gaming) |
 
@@ -59,7 +59,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[Learners Ink](deals/learners-ink/) (Dec 31 · 11:59 p.m. PT) · [Arahoster WHMCS tools](deals/arahoster/) (Jan 1) · [Arahoster VPS](deals/arahoster/) (Jan 1) · [TT Espina](deals/typetype/) (Jan 1) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[Arahoster WHMCS tools](deals/arahoster/) (Jan 1) · [Arahoster VPS](deals/arahoster/) (Jan 1) · [TT Espina](deals/typetype/) (Jan 1) · [Plugin Boutique Holiday Sale](deals/plugin-boutique/) (Jan 1) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -210,11 +210,10 @@ Brand guides · [AtlasAiDev](deals/atlasaidev/) · [CopVPN](deals/copvpn/) · [D
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Learners Ink](https://www.learnersink.com/blog/holidays15-live-online-training-lvc-discount-2026) · live instructor-led online training | **15% off tuition** | Apply `HOLIDAYS15` for a live online course in a supported currency. Check the class time zone. | Dec 31 · 11:59 p.m. PT | Listed Dec 24, 2026 |
 | [pointblank Basic Audio Programming](https://www.pluginboutique.com/deals/24989) · four-hour course | **£14.99** advertised UK sale price | Sold through Plugin Boutique. Use your storefront for the local price. | Jan 4 | Listed Dec 23, 2026 |
 | [Slanted Warehouse Sale](https://www.slanted.de/slanted-winter-break-2026-2027-warehouse-sale/) · design books and magazines | **From €5** | Selected physical publications, online while supplies last. | Jan 6 | Listed Dec 23, 2026 |
 
-Brand guides · [Learners Ink](deals/learners-ink/) · [pointblank](deals/pointblank/) · [Slanted](deals/slanted/)
+Brand guides · [pointblank](deals/pointblank/) · [Slanted](deals/slanted/)
 
 [Back to categories](#browse-by-category)
 
@@ -611,6 +610,7 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [Learners Ink](https://www.learnersink.com/blog/holidays15-live-online-training-lvc-discount-2026) · live instructor-led online training | **15% off tuition** | Apply `HOLIDAYS15` for a live online course in a supported currency. Check the class time zone. | Dec 31 · 11:59 p.m. PT | Listed Dec 24, 2026 |
 | [serverserv n8n](https://serverserv.com/new-year-hosting-deals) · self-hosted workflow automation | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |
 | [serverserv OpenClaw](https://serverserv.com/new-year-hosting-deals) · personal AI agent hosting | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |
 | [Namecheap High Assurance SSL](https://www.namecheap.com/promos/coupons/) · SSL certificate | **$31.99 for one year** | `WRAPSSL`. Longer terms have different annual rates. | Dec 31 | Listed Dec 23, 2026 |
