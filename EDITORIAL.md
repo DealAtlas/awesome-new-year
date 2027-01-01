@@ -1,6 +1,6 @@
 # How DealAtlas reviews deals
 
-The featured RackVector campaign has a dedicated promotional panel. RackVector is affiliated with DealAtlas. The panel is separate from Editor’s picks. Its position does not reflect sales, community votes or a comparison of all providers.
+The featured RackVector campaign has a dedicated promotional panel. The panel is separate from Editor’s picks. Its position does not reflect sales, community votes or a comparison of all providers.
 
 [Report a problem](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Browse source changes](https://github.com/DealAtlas/awesome-new-year/commits/main/README.md) · [See the data](https://dealatlas.github.io/awesome-new-year/deals.json)
 

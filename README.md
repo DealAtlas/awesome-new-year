@@ -50,7 +50,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | **[Spark VPS](https://rackvector.com/new-year-sale)** | **$0.98/mo effective** · $35.20 upfront for 3 years | Same sale price | Ends Jan 10, 2027, Sydney time |
 | **[Blaze VPS](https://rackvector.com/new-year-sale)** · AMD EPYC Milan | **$5.56/mo effective** · $200 upfront for 3 years | Same sale price | Ends Jan 10, 2027, Sydney time |
 
-[Compare all nine plans](deals/rackvector/) · RackVector is affiliated with DealAtlas.
+[Compare all nine plans](deals/rackvector/)
 <!-- /featured -->
 
 ### Recently added · UTC

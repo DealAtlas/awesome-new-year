@@ -13,7 +13,7 @@ export function feature(source, now) {
     '| --- | --- | --- | --- |',
     '| **[Spark VPS](' + url + ')** | **$0.98/mo effective** · $35.20 upfront for 3 years | Same sale price | ' + deadline + ' |',
     '| **[Blaze VPS](' + url + ')** · AMD EPYC Milan | **$5.56/mo effective** · $200 upfront for 3 years | Same sale price | ' + deadline + ' |',
-    '', '[Compare all nine plans](deals/rackvector/) · RackVector is affiliated with DealAtlas.'
+    '', '[Compare all nine plans](deals/rackvector/)'
   ].join('\n')
   return source.replace(/<!-- featured -->[^]*?<!-- \/featured -->/, () =>
     '<!-- featured -->\n' + featured + '\n<!-- /featured -->')
@@ -30,6 +30,6 @@ export function highlights(now) {
     ${card('spark-vps', 'Spark VPS', '$0.98', '$35.20')}
     ${card('blaze-vps', 'Blaze VPS', '$5.56', '$200')}
     </div>
-    <small><a href="deals/rackvector/">Compare all nine plans →</a> RackVector is affiliated with DealAtlas.</small>
+    <small><a href="deals/rackvector/">Compare all nine plans →</a></small>
   </aside>`
 }

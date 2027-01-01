@@ -47,7 +47,7 @@ Every plan includes one dedicated IPv4 address, KVM virtualization and full root
 
 ### Sources and corrections
 
-RackVector is affiliated with DealAtlas. The prices and plan details come from the [seller's sale page](https://rackvector.com/new-year-sale), read on Jan 1, 2027. The sale closes at 13:00 UTC on Jan 10. No purchase was made.
+The prices and plan details come from the [seller's sale page](https://rackvector.com/new-year-sale), read on Jan 1, 2027. The sale closes at 13:00 UTC on Jan 10. No purchase was made.
 
 [Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [All brands](../) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 

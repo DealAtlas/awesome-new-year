@@ -27,7 +27,7 @@ The advertised $0.98 is **$35.20 divided by 36 months**, rounded to cents. If yo
 
 Going from 12 to 36 months costs another $15.20. That works out to $0.63 for each of the 24 extra months if you use them all.
 
-[Compare all nine VPS plans](https://dealatlas.github.io/awesome-new-year/deals/rackvector/). NY27-SPARK-1G includes 1 GB RAM and 40 GB SSD. Both terms renew at the same sale price. The sale ends Jan 10, 2027, Sydney time. RackVector is affiliated with DealAtlas.
+[Compare all nine VPS plans](https://dealatlas.github.io/awesome-new-year/deals/rackvector/). NY27-SPARK-1G includes 1 GB RAM and 40 GB SSD. Both terms renew at the same sale price. The sale ends Jan 10, 2027, Sydney time.
 
 ## When does a lifetime software licence pay off?
 
