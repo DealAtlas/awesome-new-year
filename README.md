@@ -55,7 +55,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Recently added · UTC
 
-[Glowbridge Premium](deals/glowbridge/) (Dec 30) · [MacCleaner Pro](deals/maccleaner-pro/) (Dec 30) · [Onbiom Plus](deals/onbiom/) (Dec 30) · [Slashtype](deals/slashtype/) (Dec 30) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
+[RackVector Blaze VPS](deals/rackvector/) (Jan 1) · [RackVector Spark VPS](deals/rackvector/) (Jan 1) · [Glowbridge Premium](deals/glowbridge/) (Dec 30) · [MacCleaner Pro](deals/maccleaner-pro/) (Dec 30) · [All additions this week](https://dealatlas.github.io/awesome-new-year/#type=recent)
 
 ### Ending soon
 
