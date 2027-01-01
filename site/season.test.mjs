@@ -22,32 +22,21 @@ test('scheduled and expired rows move once and retain source checks', () => {
   }
 })
 
-import { start, end, feature, detect, updateDetails } from './rackvector.mjs'
+import { end, feature, updateDetails } from './rackvector.mjs'
 
-test('a live price requires a Starter order link and a matching price', () => {
-  const card = '<article>$0.99 $53.60 <a href="/checkout/core-vps-pro-2?term=36&amp;offer=awesome-ny&amp;location=ams">Choose Starter</a></article>'
-  assert.equal(detect(card), 'open')
-  assert.equal(detect(card.replace('Choose Starter','Choose <!-- -->Starter')), 'open')
-  assert.equal(detect(card.replace('$53.60','$59.00')), 'pending')
-  assert.equal(detect('Campaign preview' + card), 'pending')
-  assert.equal(detect('All 100 offers claimed'), 'closed')
-  assert.equal(detect(''), 'pending')
-})
-
-test('preview, launch, stock changes and expiration keep campaign rows separate', () => {
+test('the RackVector sale is featured and listed until its deadline, then archived', () => {
   let source = readFileSync('README.md','utf8')
   if (source.includes('[Archive](#expired-offers)')) return
-  for (const [state, time] of [['preview',start-1],['open',start],['pending',start+1],['open',start+2],['closed',start+3],['open',start+4],['open',Date.parse('2027-01-02')],['ended',end]]) {
-    const render = md => rotate(feature(md, state), time)
+  for (const time of [Date.parse('2027-01-01T01:00Z'), end - 1, end]) {
+    const render = md => rotate(feature(md, time), time)
     source = render(source)
     assert.equal(render(source), source)
     const active = source.split('## Expired offers')[0]
-    assert.equal(active.match(/^\| \[RackVector Starter VPS\]/gm)?.length || 0, ['closed','ended'].includes(state) ? 0 : 1)
-    assert.equal(active.includes('DealAtlas exclusives'), state !== 'ended')
-    assert.equal(active.includes('\n## GPU & AI Infrastructure\n'), state !== 'ended')
-    assert.equal(active.split('## Hosting and domains\n')[1]?.split('\n## ')[0].includes('RackVector Starter VPS') || false, state === 'open')
+    assert.equal(active.match(/^\| \[RackVector (Spark|Blaze) VPS\]/gm)?.length || 0, time < end ? 2 : 0)
+    assert.equal(active.includes('### Featured: RackVector New Year Sale'), time < end)
+    assert.doesNotMatch(active, /AWESOME-(NY|GPU)/)
   }
-  assert.match(updateDetails('> **AWESOME-NY** · Preview','ended'), /Offer ended/)
+  assert.match(updateDetails('> **New Year Sale** · Through Jan 10', end), /Offer ended/)
 })
 
 import { profiles, linkCategories, owner } from './profiles.mjs'

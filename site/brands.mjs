@@ -352,8 +352,8 @@ brand('amd','AMD Developer Cloud','AMD Developer Cloud',
   'Divide your available credit by the eligible hourly cost. At a hypothetical $2 per GPU hour, $100 covers 50 GPU hours before storage or other charges. This is an example, not an AMD rate.',
   'Check credit expiry and charges after depletion in your account. This standing benefit is separate from the seasonal sale.', 'rackvector')
 
-brand('rackvector','RackVector','RackVector Starter VPS|RackVector Year-End VPS|RackVector Yearly GPU',
-  'Compare four Linux VPS plans, bonus months and the first annual invoice on six dedicated GPUs.',
+brand('rackvector','RackVector','RackVector Spark VPS|RackVector Blaze VPS|RackVector Starter VPS|RackVector Year-End VPS|RackVector Yearly GPU',
+  'Compare nine Linux VPS plans made for the New Year sale, with upfront totals and renewal terms.',
   '', '', '', '', 'amd')
 
 brand('massed-compute','Massed Compute','Massed Compute RTX PRO 6000',

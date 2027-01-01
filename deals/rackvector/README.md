@@ -1,61 +1,53 @@
 # RackVector New Year Deals 2027
 
-Compare four AMD EPYC Linux VPS plans and six dedicated GPUs. Prices are in USD before taxes and optional extras.
+Compare nine Linux VPS plans made for the New Year sale. Prices are in USD before taxes and optional extras.
 
-**[VPS plans](#linux-vps)** · **[Dedicated GPUs](#dedicated-gpus)** · [Check the VPS offer](https://rackvector.com/awesome-ny) · [Check the GPU offer](https://rackvector.com/awesome-gpu)
+**[Spark VPS](#spark-vps)** · **[Blaze VPS](#blaze-vps)** · [Check the offer](https://rackvector.com/new-year-sale)
 
-## Year-End VPS
+## New Year Sale
 
-[Standard Year-End offer](https://rackvector.com/year-end-special) · Through Dec 30, 2026, Sydney time. The 2 GB plan with 10 GB NVMe costs $38 for 18 months including the bonus. Send your order number to support after your first eligible purchase or renewal. One VPS per account. Compare the separate promotion below before paying.
+> **New Year Sale** · Through Jan 10, 2027, Sydney time. No code needed.
 
-## Linux VPS
+**$0.98/month effective** means paying **$35.20 upfront** for 36 months of NY27-SPARK-1G. The monthly figure is rounded. There is no $0.98 monthly payment option.
 
-> **AWESOME-NY** · Availability unconfirmed · Check RackVector before ordering.
+Renewals stay at the sale price for the same term. Discount codes do not apply, and sale plans do not qualify for the 7-day refund.
 
-**$0.99/month effective** means paying **$53.60 upfront** for Starter. You pay for 36 months at 20% off and receive another 18 months. The monthly figure is rounded. There is no $0.99 monthly payment option.
+### Spark VPS
 
-| Plan | RAM | NVMe | Transfer per month | 54 months upfront | Monthly equivalent |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Starter | 2 GB | 20 GB | 1 TB | $53.60 | **$0.99** |
-| Developer | 4 GB | 40 GB | 1 TB | $80 | **$1.48** |
-| Pro | 8 GB | 70 GB | 3 TB | $120 | **$2.22** |
-| Power | 12 GB | 100 GB | 5 TB | $160 | **$2.96** |
+SSD or NVMe storage with 3 TB transfer per month. Suited to small websites, bots and light APIs.
 
-Starter has one fair-shared AMD EPYC Milan vCPU. Developer and Pro each have two fair-shared vCPUs. Power has one dedicated and three fair-shared vCPUs. Check NVMe capacity for your selected location before payment.
+| Plan | vCPU | RAM | Storage | Regular monthly price | 1 year upfront | 3 years upfront | Monthly equivalent, 3 years |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| NY27-SPARK-1G | 1 | 1 GB | 40 GB SSD | $3.30 | $20.00 | $35.20 | **$0.98** |
+| NY27-SPARK-4G | 2 | 4 GB | 60 GB NVMe | $7.25 | $44.80 | $76.80 | **$2.13** |
+| NY27-SPARK-6G | 4 | 6 GB | 120 GB SSD | $6.90 | $42.40 | $72.80 | **$2.02** |
+| NY27-SPARK-8G | 4 | 8 GB | 120 GB NVMe | $8.80 | $53.60 | $93.60 | **$2.60** |
+| NY27-SPARK-12G | 6 | 12 GB | 160 GB SSD | $13.55 | $83.20 | $144.00 | **$4.00** |
+| NY27-SPARK-16G | 8 | 16 GB | 160 GB NVMe | $18.75 | $115.20 | $199.20 | **$5.53** |
 
-### Compare all prepaid terms
+SSD plans: United States, Netherlands, United Kingdom, France, Spain, Italy, Switzerland, Poland and Finland. NVMe plans: Netherlands, United Kingdom, France, Spain, Switzerland and Iceland. Asia Pacific: Singapore, Hong Kong, Japan and South Korea.
 
-Each column shows the full payment including the discount. Service time includes the bonus.
+### Blaze VPS
 
-| Plan | 12 + 6 months | 24 + 12 months | 36 + 18 months |
-| --- | ---: | ---: | ---: |
-| Starter | $30.40 | $46.40 | $53.60 |
-| Developer | $46.40 | $70.40 | $80 |
-| Pro | $68.80 | $104.80 | $120 |
-| Power | $92 | $140 | $160 |
+AMD EPYC Milan cores, partly dedicated, with NVMe storage. Suited to heavier apps.
 
-Choose your billing cycle on the [RackVector VPS page](https://rackvector.com/awesome-ny). For renewals, sign in and select an eligible VPS. Confirm the code, disk size and new paid-through date before paying. The discount applies once per account, with 100 redemptions shared across all plans. Availability depends on location. Future renewals use the standard rate at that time.
+| Plan | CPU | RAM | NVMe | Transfer per month | Regular monthly price | 1 year upfront | 3 years upfront | Monthly equivalent, 3 years |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| NY27-BLAZE-16G | 4 cores (2 dedicated) | 16 GB | 75 GB | 4 TB | $21.75 | $115.20 | $200.00 | **$5.56** |
+| NY27-BLAZE-24G | 6 cores (2 dedicated) | 24 GB | 100 GB | 6 TB | $31.90 | $168.80 | $292.80 | **$8.13** |
+| NY27-BLAZE-32G | 8 cores (3 dedicated) | 32 GB | 125 GB | 8 TB | $42.05 | $222.40 | $385.60 | **$10.71** |
 
-## Dedicated GPUs
+Chicago, Los Angeles, New York, Amsterdam, London, Oslo, Stockholm, Vienna, Zurich, Hong Kong, Seoul, Singapore, Sydney and Tokyo.
 
-> **AWESOME-GPU** · $200 off the first yearly invoice through Jan 10, 2027, Sydney time.
+Every plan includes one dedicated IPv4 address, KVM virtualization and full root access. Check your plan and location on the order page before paying.
 
-[Choose a GPU](https://rackvector.com/awesome-gpu) and review the annual checkout. The discount applies once per qualifying order, even if you select several GPUs. It does not add money to your wallet. Hourly and monthly rentals are excluded.
+## Withdrawn offers
 
-| GPU | VRAM | First year | Standard annual price |
-| --- | ---: | ---: | ---: |
-| RTX 4090 | 24 GB | **$1,299** | $1,499 |
-| RTX 5090 | 32 GB | **$1,799** | $1,999 |
-| A100 | 80 GB | **$4,399** | $4,599 |
-| RTX PRO 6000 | 96 GB | **$5,699** | $5,899 |
-| H100 | 80 GB | **$10,699** | $10,899 |
-| H200 | 141 GB | **$15,799** | $15,999 |
-
-At the listed rates, an RTX 4090 costs $1,299 for the first year and $1,499 for the next, or **$2,798 over two years**. Confirm the renewal price and stock for your region at checkout.
+`AWESOME-NY` and `AWESOME-GPU` no longer work at RackVector checkout. Both were withdrawn on Jan 1, 2027. The Year-End VPS offer ended on Dec 30, 2026, Sydney time.
 
 ### Sources and corrections
 
-Both promotions have a Jan 10, 2027 deadline in Sydney (12:59 UTC on Jan 10). The VPS promotion may close sooner. The VPS figures come from the plans announced Dec 23, 2026. DealAtlas checked the six GPU totals on Dec 28, 2026 at public USD checkout for one GPU per plan. Region unrecorded. No purchase was made.
+RackVector is affiliated with DealAtlas. The prices and plan details come from the [seller's sale page](https://rackvector.com/new-year-sale), read on Jan 1, 2027. The sale closes at 13:00 UTC on Jan 10. No purchase was made.
 
 [Compare VPS costs](https://dealatlas.github.io/awesome-new-year/2027/vps-deals/) · [All brands](../) · [Browse all deals](https://dealatlas.github.io/awesome-new-year/) · [Report a correction](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml)
 

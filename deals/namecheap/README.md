@@ -2,13 +2,13 @@
 
 Build a first-year budget for a new .dev or .app domain, a Launch mailbox and a High Assurance SSL certificate.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [Namecheap High Assurance SSL](https://www.namecheap.com/promos/coupons/) · SSL certificate
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **$31.99 for one year**
 
@@ -16,7 +16,7 @@ Build a first-year budget for a new .dev or .app domain, a Launch mailbox and a 
 
 ### [Namecheap](https://www.namecheap.com/promos/coupons/) · domain registration and transfers
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **$10.98 for year one** on a new `.dev` or `.app`, including the ICANN fee
 
@@ -24,7 +24,7 @@ Build a first-year budget for a new .dev or .app domain, a Launch mailbox and a 
 
 ### [Namecheap Business Email](https://www.namecheap.com/promos/coupons/) · business mailboxes
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **$11.30 for one year** on Launch
 
@@ -32,7 +32,7 @@ Build a first-year budget for a new .dev or .app domain, a Launch mailbox and a 
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Search for an eligible new name. Price the domain, mailbox and certificate separately with the matching codes below. Check whether your host already includes TLS before adding SSL.
 

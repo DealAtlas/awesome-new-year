@@ -1,5 +1,9 @@
 # Directory updates
 
+## January 1, 2027
+
+Added RackVector’s New Year sale with six Spark and three Blaze VPS plans. Withdrew the `AWESOME-NY` and `AWESOME-GPU` offers because neither code works at checkout.
+
 ## December 24, 2026
 
 Published [13 collections](https://dealatlas.github.io/awesome-new-year/collections/) and filters covering AI coding, GPU cloud, lifetime licences, student benefits and more. Added 40 seasonal listings and 158 standing benefits across the directory, including a pilot for hardware and games. The updated directory has 143 seasonal listings, 183 ongoing benefits and one upcoming offer across 206 brand guides.

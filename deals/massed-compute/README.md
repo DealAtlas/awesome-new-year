@@ -2,13 +2,13 @@
 
 Rent a four or eight GPU instance with 384 GB or 768 GB of aggregate GPU memory.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [Massed Compute RTX PRO 6000](https://massedcompute.com/rtx-pro-6000-year-end/) · Blackwell, 96 GB per GPU
 
-**Ends Dec 31 · 23:59 UTC** · Listed Dec 24, 2026
+**Ended Dec 31 · 23:59 UTC** · Listed Dec 24, 2026
 
 **$7.97/hr for 4 GPUs or $15.94/hr for 8**
 
@@ -16,7 +16,7 @@ New deployments with `RTXP6K-YE26`. One code per account while capacity lasts. S
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Select 4× or 8× RTX PRO 6000 Blackwell and apply `RTXP6K-YE26` before creating the instance. Existing deployments and smaller configurations are excluded.
 

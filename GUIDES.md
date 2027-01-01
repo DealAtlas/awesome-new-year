@@ -1,6 +1,6 @@
 # New Year pricing comparisons
 
-These examples use advertised US dollar prices on December 23, 2026. They illustrate billing commitments before taxes and extras. [Check the offer deadlines](README.md).
+These examples use advertised US dollar prices on December 23, 2026. RackVector prices are from January 1, 2027. They illustrate billing commitments before taxes and extras. [Check the offer deadlines](README.md).
 
 ## What does a $1 VPS cost over a year?
 
@@ -11,27 +11,23 @@ A first-month discount applies to one invoice. For monthly plans, add eleven ren
 | [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) | $1 | $11.99 monthly from month two | $132.89 |
 | [OwnWebServers Linux VPS-II](https://ownwebservers.com/vps-new-year-offer) | $4.50 | $9 monthly from month two | $103.50 |
 | [Truobox Pro M](https://www.truobox.com/en/new-year/) | $83.40 | $83.40 after 12 months | $83.40 |
-| [RackVector Year-End, 10 GB NVMe](https://rackvector.com/year-end-special) | $38 | Standard rate after 18 months | $38 |
-| [RackVector Starter, 18 months](https://rackvector.com/awesome-ny) | $30.40 | Standard rate after 18 months | $30.40 |
-| [RackVector Starter, 54 months](https://rackvector.com/awesome-ny) | $53.60 | Standard rate after 54 months | $53.60 |
+| [RackVector NY27-SPARK-1G, 1 year](https://rackvector.com/new-year-sale) | $20 | $20 after 12 months | $20 |
+| [RackVector NY27-SPARK-1G, 3 years](https://rackvector.com/new-year-sale) | $35.20 | $35.20 after 36 months | $35.20 |
 
 The $1 first-month plan costs $29.39 more over a year than the $4.50 introductory plan. For a one-month experiment it saves $3.50. Compare the RAM, location and cancellation terms too.
 
-### How much do you actually pay for a $0.99 VPS?
+### How much do you actually pay for a $0.98 VPS?
 
-> **AWESOME-NY** · Availability unconfirmed · Check RackVector before ordering.
+The advertised $0.98 is **$35.20 divided by 36 months**, rounded to cents. If you stop using the server after a year, you have spent $2.93 per month of actual use. The 1-year option costs $15.20 less upfront for the same NY27-SPARK-1G hardware.
 
-The advertised $0.99 is **$53.60 divided by 54 months**, rounded to cents. If you stop using the server after a year, you have spent $4.47 per month of actual use. The 18-month option costs $23.20 less upfront for the same Starter hardware.
+| Service | Cash due | Cost per month if fully used |
+| ---: | ---: | ---: |
+| 12 months | $20.00 | $1.67 |
+| 36 months | $35.20 | $0.98 |
 
-| Paid months | Bonus months | Total service | Cash due | Cost per month if fully used |
-| ---: | ---: | ---: | ---: | ---: |
-| 12 | 6 | 18 months | $30.40 | $1.69 |
-| 24 | 12 | 36 months | $46.40 | $1.29 |
-| 36 | 18 | 54 months | $53.60 | $0.99 |
+Going from 12 to 36 months costs another $15.20. That works out to $0.63 for each of the 24 extra months if you use them all.
 
-Going from 36 to 54 months of service costs another $7.20. That works out to $0.40 for each of the 18 extra months if you use them all.
-
-[Compare all four VPS plans](https://dealatlas.github.io/awesome-new-year/deals/rackvector/#linux-vps). Starter includes 2 GB RAM and promotional 20 GB NVMe at eligible locations. The separate $38 Year-End offer has 10 GB NVMe and requires a support request for the bonus by the seller’s terms. Its payment deadline is Dec 30, 2026. The DealAtlas offer ends Jan 10, 2027 or after 100 redemptions. Both dates use Sydney time.
+[Compare all nine VPS plans](https://dealatlas.github.io/awesome-new-year/deals/rackvector/). NY27-SPARK-1G includes 1 GB RAM and 40 GB SSD. Both terms renew at the same sale price. The sale ends Jan 10, 2027, Sydney time. RackVector is affiliated with DealAtlas.
 
 ## When does a lifetime software licence pay off?
 

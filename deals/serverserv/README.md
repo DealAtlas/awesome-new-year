@@ -2,13 +2,13 @@
 
 Compare first-month hosting for websites, Windows desktops, AI agents and workflows. The introductory rate is limited to one service per new customer.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [serverserv n8n](https://serverserv.com/new-year-hosting-deals) · self-hosted workflow automation
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **$1 first month**
 
@@ -16,7 +16,7 @@ Then $13.39/mo. New customers on monthly billing. One introductory service per c
 
 ### [serverserv OpenClaw](https://serverserv.com/new-year-hosting-deals) · personal AI agent hosting
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **$1 first month**
 
@@ -24,7 +24,7 @@ Then $13.39/mo. New customers on monthly billing. One introductory service per c
 
 ### [serverserv KVM Mini](https://serverserv.com/new-year-hosting-deals) · VPS
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **$1 first month**, then $11.99/mo
 
@@ -32,7 +32,7 @@ New customers on monthly billing. One service per customer.
 
 ### [serverserv Windows RDP 1](https://serverserv.com/new-year-hosting-deals) · remote Windows desktop
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **$1 first month**
 
@@ -40,7 +40,7 @@ Then $33.19/mo. New customers on monthly billing. One introductory service per c
 
 ### [serverserv Web Hosting Starter](https://serverserv.com/new-year-hosting-deals) · shared web hosting
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **$1 first month**
 
@@ -48,7 +48,7 @@ Then $11.99/mo. New customers on monthly billing. One introductory service per c
 
 ### [serverserv KVM 1](https://serverserv.com/new-year-hosting-deals) · virtual private server
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **$1 first month**
 
@@ -56,7 +56,7 @@ Then $19.39/mo. New customers on monthly billing. One introductory service per c
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Choose one eligible monthly plan as a new customer. Verify that the first invoice is $1 and note the next billing date.
 

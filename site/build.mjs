@@ -2,7 +2,7 @@ import { standing, collections, memberships, collectionPage } from './collection
 import { kitBuilder, kitDirectory } from './sharing.mjs'
 import { firstSeen, overview, readmeTop, summary, policy, feeds } from './overview.mjs'
 import { profiles, makeDirectory, owner, linkCategories } from './profiles.mjs'
-import { availability, feature, highlights, updateDetails } from './rackvector.mjs'
+import { feature, highlights, updateDetails } from './rackvector.mjs'
 import { rotate, boundary } from './season.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { marked } from 'marked'
@@ -10,12 +10,10 @@ import { marked } from 'marked'
 const source = await readFile('README.md', 'utf8')
 const now = Date.now()
 const publish = process.argv.includes('--rotate')
-const state = await availability(now, publish, source)
-console.log('RackVector Starter:', state)
-const rotated = linkCategories(rotate(feature(source, state), now))
+const rotated = linkCategories(rotate(feature(source, now), now))
 async function documentSource(path) {
   const original = await readFile(path, 'utf8')
-  const updated = updateDetails(original, state)
+  const updated = updateDetails(original, now)
   if (publish && original !== updated) await writeFile(path, updated)
   return updated
 }
@@ -179,7 +177,7 @@ ${stackPanel}
 <div><div class="line"><h2>Ending soon</h2><a href="#type=soon">Next 72h →</a></div><div id="closing"></div></div>
 </div>
 ${picks}
-${highlights(state)}
+${highlights(now)}
 <div id="tray" hidden><span></span><button id="review">Compare</button><button id="clear">Clear</button></div>
 <dialog id="compare-dialog" aria-labelledby="compare-title"><div class="line"><h2 id="compare-title">Compare deals</h2><button id="close">Close ×</button></div>
 <label>Add up to four offers <select id="add"></select></label>

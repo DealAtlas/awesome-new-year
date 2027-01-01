@@ -26,7 +26,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Astra Security](astra-security/) | Astra Security Student | Student benefit |
 | [AtlasAiDev](atlasaidev/) | AtlasMCP Pro, AtlasVoice Pro | Seasonal |
 | [Atlassian](atlassian/) | Bitbucket Free, Trello Free, Jira Free, Confluence Free | Free tier |
-| [AudioThing](audiothing/) | AudioThing | Seasonal |
+| [AudioThing](audiothing/) | AudioThing | Archived |
 | [Auth0](auth0/) | Auth0 Free | Free tier |
 | [AWS](aws/) | AWS Activate, AWS Free Tier | Ongoing |
 | [beehiiv](beehiiv/) | beehiiv Launch | Free tier |
@@ -95,7 +95,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Google Cloud](google-cloud/) | Google Cloud Free Trial, Google for Startups Cloud Program | Ongoing |
 | [GoRails](gorails/) | GoRails Student | Student benefit |
 | [Grafana Labs](grafana-labs/) | Grafana Cloud Free | Free tier |
-| [Great Learning](great-learning/) | Great Learning | Seasonal |
+| [Great Learning](great-learning/) | Great Learning | Archived |
 | [Grid Hound](grid-hound/) | Grid Hound Pro | Seasonal |
 | [Groq](groq/) | GroqCloud Free | Free tier |
 | [Harvard CS50](harvard-cs50/) | CS50 Introduction to Computer Science, CS50 Python, CS50 SQL, CS50 Artificial Intelligence with Python, CS50 Web Programming, CS50 Cybersecurity, CS50 R Programming, CS50 Computer Science for Business Professionals, CS50 Scratch, CS50 Computer Science for Lawyers, CS50 Understanding Technology | Free tier |
@@ -106,7 +106,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Honeycomb](honeycomb/) | Honeycomb Free | Free tier |
 | [Host4Biz](host4biz/) | Host4Biz VPS, Host4Biz hosting | Seasonal |
 | [Hugging Face](hugging-face/) | Hugging Face ZeroGPU | Free tier |
-| [IBM Cloud](ibm-cloud/) | IBM Cloud container runtimes, IBM Cloud regional VPC, IBM Cloud bare metal, IBM Cloud Backup and Recovery, IBM Cloud trial | Seasonal · Ongoing |
+| [IBM Cloud](ibm-cloud/) | IBM Cloud trial, IBM Cloud container runtimes, IBM Cloud regional VPC, IBM Cloud bare metal, IBM Cloud Backup and Recovery | Ongoing · Archived |
 | [Icons8](icons8/) | Icons8 Student | Student benefit |
 | [IconScout](iconscout/) | IconScout Student | Student benefit |
 | [IK Multimedia](ik-multimedia/) | IK Multimedia Total VI Max 2 | Seasonal |
@@ -127,7 +127,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Lovable](lovable/) | Lovable Free | Free tier |
 | [MacCleaner Pro](maccleaner-pro/) | MacCleaner Pro | Seasonal |
 | [Mailchimp](mailchimp/) | Mailchimp Free | Free tier |
-| [Massed Compute](massed-compute/) | Massed Compute RTX PRO 6000 | Seasonal |
+| [Massed Compute](massed-compute/) | Massed Compute RTX PRO 6000 | Archived |
 | [McDSP](mcdsp/) | McDSP upgrades | Seasonal |
 | [MCPMate](mcpmate/) | MCPMate | Seasonal |
 | [Melody Sauce](melody-sauce/) | Melody Sauce 3 | Seasonal |
@@ -137,8 +137,8 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Modal](modal/) | Modal Starter | Ongoing |
 | [MyFonts](myfonts/) | Linotype BioPlasm | Seasonal |
 | [Name.com](name-com/) | Name.com Student | Student benefit |
-| [Namecheap](namecheap/) | Namecheap High Assurance SSL, Namecheap, Namecheap Business Email | Seasonal |
-| [Native Instruments](native-instruments/) | Native Instruments Kontakt 8, Native Instruments Session Series | Seasonal |
+| [Namecheap](namecheap/) | Namecheap High Assurance SSL, Namecheap, Namecheap Business Email | Archived |
+| [Native Instruments](native-instruments/) | Native Instruments Kontakt 8, Native Instruments Session Series | Archived |
 | [Nebius](nebius/) | Nebius AI Builder | Ongoing |
 | [Neon](neon/) | Neon for Startups, Neon Free | Ongoing · Free tier |
 | [Netlify](netlify/) | Netlify Free | Free tier |
@@ -166,7 +166,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Proof](proof/) | Proof developer tools | Seasonal |
 | [Proton](proton/) | Proton VPN Free, Proton Mail Free | Free tier |
 | [QloudHost](qloudhost/) | QloudHost dedicated servers, QloudHost VPS | Seasonal |
-| [RackVector](rackvector/) | RackVector Yearly GPU, RackVector Starter VPS, RackVector Year-End VPS | Seasonal · Upcoming · Archived |
+| [RackVector](rackvector/) | RackVector Spark VPS, RackVector Blaze VPS, RackVector Starter VPS, RackVector Yearly GPU, RackVector Year-End VPS | Seasonal · Archived |
 | [Railway](railway/) | Railway Free | Ongoing |
 | [Raycast](raycast/) | Raycast Free | Free tier |
 | [Redis](redis/) | Redis Cloud Free | Free tier |
@@ -176,7 +176,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Runpod](runpod/) | Runpod Startup Program | Startup benefit |
 | [Scrimba](scrimba/) | Scrimba Student | Student benefit |
 | [Sentry](sentry/) | Sentry Student | Student benefit |
-| [serverserv](serverserv/) | serverserv n8n, serverserv OpenClaw, serverserv KVM Mini, serverserv Windows RDP 1, serverserv Web Hosting Starter, serverserv KVM 1 | Seasonal |
+| [serverserv](serverserv/) | serverserv n8n, serverserv OpenClaw, serverserv KVM Mini, serverserv Windows RDP 1, serverserv Web Hosting Starter, serverserv KVM 1 | Archived |
 | [Shapekode](shapekode/) | RT Mega Menu, ShapeTranslate, ShapeBlock, ShapeOptions, ShapeKode Combo Pack | Seasonal |
 | [Simple Analytics](simple-analytics/) | Simple Analytics Student | Student benefit |
 | [Slack](slack/) | Slack Free | Free tier |
@@ -221,7 +221,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Working Copy](working-copy/) | Working Copy Student | Student benefit |
 | [Wpmet](wpmet/) | ShopEngine Pro, Wpmet 11-in-1 Bundle, ElementsKit, GutenKit, Dynamic Fields Engine, MetForm, TableKit, Rox Appointment Booking, PopupKit, EmailKit, WP Social | Seasonal |
 | [xCloud](xcloud/) | xCloud VPS 6 GB, xCloud VPS 16 GB, xCloud VPS 24 GB, xCloud VPS 48 GB | Archived |
-| [XLC](xlc/) | XLC dedicated servers | Seasonal |
+| [XLC](xlc/) | XLC dedicated servers | Archived |
 | [Xojo](xojo/) | Xojo Student | Student benefit |
 | [Zed](zed/) | Zed Personal | Free tier |
 | [Zipline](zipline/) | Zipline Free | Free tier |

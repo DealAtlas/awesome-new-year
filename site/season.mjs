@@ -27,7 +27,7 @@ export function rotate(markdown, now) {
       const fields = line.split('|')
       const label = fields.at(-3).trim().split(' to ').at(-1)
       if (name !== 'Expired offers' && boundary(label) > now) {
-        if (name !== 'Upcoming' || line.includes('https://rackvector.com/awesome-ny')) return true
+        if (name !== 'Upcoming') return true
         const opening = fields[3].trim().split(' to ')[0]
         if (boundary(opening, true) > now) return true
         fields.splice(3, 1, ' Direct web checkout ', ' ' + label + ' ')

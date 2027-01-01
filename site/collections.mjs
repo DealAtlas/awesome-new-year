@@ -21,14 +21,13 @@ const coding = byCategory('AI coding assistants')
 const ai = r=>r.category==='AI chat and inference'||['Adobe Firefly Free','ElevenLabs Free','Leonardo Free'].includes(r.name)
 const gpu = names('AMD Developer Cloud|Modal Starter|Runpod Startup Program|Vast.ai Startup Match|Nebius AI Builder')
 const big = names('github|microsoft|google-cloud|google|azure|aws|openai|anthropic|cloudflare|dropbox|adobe|notion|docker|figma|logitech|epic-games|steam|jetbrains|gitlab|postman')
-const exclusive = names('rackvector-starter-vps|rackvector-yearly-gpu')
 export const collections = [
   ['ai-coding','AI Coding Deals','Compare coding assistants by editor, monthly quota and eligibility. A completion and an agent request can consume different allowances.',r=>coding(r)||['GitHub Copilot Student','Camber Student','MCPMate'].includes(r.name)],
   ['free-ai','Free AI Tools','Start with a small prompt, a short clip or a single API request. Compare how often each allowance resets before moving a project into production.',r=>r.status==='ongoing'&&(coding(r)||ai(r)||r.category==='GPU notebooks')],
   ['gpu-cloud','GPU Cloud Deals','Compare on-demand GPUs, prepaid rentals, notebooks and compute credits. Check the GPU count, storage fees and whether stopped instances still cost money.',r=>byCategory('GPU & AI Infrastructure','GPU notebooks')(r)||gpu.has(r.name)],
   ['lifetime','Lifetime Deals','Compare the one-time licence with annual billing for the same number of seats. Check which updates and devices are covered.',r=>/\blifetime\b/i.test(r.price)],
   ['big-brands','Big Brands','Explore well-known vendors across coding, cloud and creative work. This is an editorial selection. The order does not measure popularity.',r=>big.has(r.brand)],
-  ['exclusives','New Year Exclusives','Campaigns with a DealAtlas redemption code. Verify the required term and the full first invoice before paying.',r=>exclusive.has(r.id)],
+  ['exclusives','New Year Exclusives','Campaigns with a DealAtlas redemption code. Verify the required term and the full first invoice before paying.',()=>false], // No live offer has one.
   ['free-forever','Free Forever','Ongoing no-cost plans with no published trial deadline. Plans can change. Stay within usage caps and check whether commercial work qualifies.',r=>standing.get(r.category)==='Free tier'],
   ['privacy','VPN & Security','Compare data caps, device limits, encrypted mail and password management. Check server locations before choosing a VPN.',byCategory('VPN and security')],
   ['storage','Cloud Storage','Compare personal file space with object storage. Check download, operation and retention charges separately.',byCategory('Cloud storage','Security and storage')],

@@ -2,13 +2,13 @@
 
 Compare dedicated hardware across three cities and two introductory periods.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [XLC dedicated servers](https://xlc.com/promotions/christmas/) · Los Angeles, Tokyo or Hong Kong
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **50% off the first 1 or 2 months**
 
@@ -16,7 +16,7 @@ Eligible listings apply `DECHALF1` or `DECHALF2` automatically. Standard monthly
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Pick an in-stock server. Verify the location, network route and number of discounted invoices at checkout.
 

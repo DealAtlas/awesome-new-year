@@ -1,13 +1,13 @@
 # How DealAtlas reviews deals
 
-The featured campaign has a dedicated promotional panel and an automated check for the Starter offer. The panel is separate from Editor’s picks. Its position does not reflect sales, community votes or a comparison of all providers.
+The featured RackVector campaign has a dedicated promotional panel. RackVector is affiliated with DealAtlas. The panel is separate from Editor’s picks. Its position does not reflect sales, community votes or a comparison of all providers.
 
 [Report a problem](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Browse source changes](https://github.com/DealAtlas/awesome-new-year/commits/main/README.md) · [See the data](https://dealatlas.github.io/awesome-new-year/deals.json)
 
 ## What the labels mean
 
 - **Listed** means a reviewer read the published terms on the date shown. It gives no assurance that a coupon will work in your region.
-- **Checkout checked** means a reviewer saw a discounted total before payment. The check covers only the stated configuration and context. For example, the RackVector GPU check used a quantity of one at public USD checkout. The region was not recorded. No purchase was made.
+- **Checkout checked** means a reviewer saw a discounted total before payment. The check covers only the stated configuration and context. For example, a check can cover one unit at public USD checkout without a purchase.
 - **Latest check** is the most recent check anywhere in the directory. Each listing has its own date. An automated rebuild or a link check does not renew that date.
 - **Upcoming**, **seasonal** and **ongoing** describe timing. Stock, eligibility and redemption limits can change before a deadline. When the seller omits the time zone, we use UTC for archiving and leave the original deadline visible.
 
@@ -21,7 +21,7 @@ Listing is free. Stars, badges, backlinks, articles and social posts are optiona
 
 ## Reading the price
 
-Check the payment due today, how long it covers and what renews. For example, $53.60 paid upfront for 54 months rounds to $0.99 per month. The full $53.60 counts toward first-year cash outlay. The buyer cannot pay $0.99 month by month on that offer.
+Check the payment due today, how long it covers and what renews. For example, $35.20 paid upfront for 36 months rounds to $0.98 per month. The full $35.20 counts toward first-year cash outlay. The buyer cannot pay $0.98 month by month on that offer.
 
 - **Under $10** refers to the first invoice. A renewal may be higher.
 - **Free** can include trials and limited plans. Credits can expire. Student offers require eligibility. Use **No credit card** only where the provider explicitly says so.

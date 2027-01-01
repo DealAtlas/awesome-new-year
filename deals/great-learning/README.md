@@ -2,13 +2,13 @@
 
 Four AI engineering and agent programs are covered by the provider announcement. Tuition varies by selected program.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [Great Learning](https://www.globenewswire.com/news-release/2026/12/17/3423959/0/en/great-learning-launches-holiday-season-promotion-on-its-hottest-selling-courses-fde-and-agentic-ai.html) · AI engineering and agent courses
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **Up to 50% off** four programs
 
@@ -16,7 +16,7 @@ See the provider's announcement for eligible programs and follow through to enro
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Find the program in the announcement and follow through to enrollment. Request a written total for your cohort, currency and payment schedule.
 

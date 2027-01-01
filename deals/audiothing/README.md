@@ -2,13 +2,13 @@
 
 Effects and sample libraries sold through Plugin Boutique. The largest saving applies to selected titles.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [AudioThing](https://www.pluginboutique.com/deals/24828) · effects and sample libraries
 
-**Ends Dec 31** · Listed Dec 23, 2026
+**Ended Dec 31** · Listed Dec 23, 2026
 
 **Up to 84% off**
 
@@ -16,7 +16,7 @@ Selected titles at Plugin Boutique.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Open the retailer collection, choose a specific effect or library and check its individual sale line. For sample libraries, confirm any required player.
 

@@ -2,13 +2,13 @@
 
 Compare Kontakt software with individual Session Series instruments sold through Plugin Boutique.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [Native Instruments Kontakt 8](https://www.pluginboutique.com/deals/24698) · sampling platform
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **Up to 52% off**
 
@@ -16,7 +16,7 @@ Plugin Boutique lists upgrades alongside full licences. Check your qualifying ve
 
 ### [Native Instruments Session Series](https://www.pluginboutique.com/deals/24701) · virtual instruments
 
-**Ends Dec 31** · Listed Dec 24, 2026
+**Ended Dec 31** · Listed Dec 24, 2026
 
 **From $32 or £29.50**
 
@@ -24,7 +24,7 @@ Selected titles at Plugin Boutique. Check player and library requirements per in
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Choose your instrument and read the required player version. If upgrading Kontakt, verify the licence already registered to your account.
 
