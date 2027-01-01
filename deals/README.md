@@ -54,7 +54,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [CodeScene](codescene/) | CodeScene Student | Student benefit |
 | [ConfigCat](configcat/) | ConfigCat Student | Student benefit |
 | [Convex](convex/) | Convex Free | Free tier |
-| [CopVPN](copvpn/) | CopVPN | Upcoming |
+| [CopVPN](copvpn/) | CopVPN | Seasonal |
 | [Crisp Video](crisp/) | Crisp Pro | Seasonal |
 | [Dashlane](dashlane/) | Dashlane Student | Student benefit |
 | [DataCamp](datacamp/) | DataCamp Student | Student benefit |

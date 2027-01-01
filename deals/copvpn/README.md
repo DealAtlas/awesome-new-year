@@ -2,15 +2,17 @@
 
 Compare long-term VPN commitments using the total prepaid amount and any confirmed bonus months.
 
-> **Upcoming**
+> **Seasonal**
 
 ## Offer details
 
 ### [CopVPN](https://copvpn.com/new-year/)
 
-**Scheduled for Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC** · Listed Dec 23, 2026
+**Ends Jan 8 · 07:59 UTC** · Listed Dec 23, 2026
 
 Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout.
+
+Direct web checkout
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

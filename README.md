@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![307 listings](https://img.shields.io/badge/listings-307-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![122 seasonal](https://img.shields.io/badge/seasonal-122-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![307 listings](https://img.shields.io/badge/listings-307-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![123 seasonal](https://img.shields.io/badge/seasonal-123-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -18,14 +18,14 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 | --- | --- |
 | 🤖 [AI and automation (7)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
 | 🛠️ [Developer tools (22)](#developer-tools) | 🎧 [Audio and music (10)](#audio-and-music) |
-| ☁️ [Hosting and domains (16)](#hosting-and-domains) | 📋 [Business and productivity (18)](#business-and-productivity) |
+| ☁️ [Hosting and domains (16)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
 | 🔒 [Security and storage (1)](#security-and-storage) | 📚 [Learning (3)](#learning) |
 | ⌨️ [Hardware (1)](#hardware) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 |  | 🎮 [Gaming (23)](#gaming) |
 
 **Year-round programs** · [Ongoing cloud credits](#ongoing-cloud-credits) · [Free developer tools](#free-developer-tools) · [GitHub Student Deals](#github-student-deals) · [AI coding assistants](#ai-coding-assistants) · [AI chat and inference](#ai-chat-and-inference) · [Creative AI and video](#creative-ai-and-video) · [VPN and security](#vpn-and-security) · [Cloud storage](#cloud-storage) · [GPU notebooks](#gpu-notebooks) · [Startup programs](#startup-programs) · [Desktop and productivity](#desktop-and-productivity) · [Marketing and SEO](#marketing-and-seo) · [Free learning](#free-learning)
 
-[Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Upcoming deals](#upcoming) · [Archive](#expired-offers)
+[Free developer stack](https://dealatlas.github.io/awesome-new-year/#starter) · [Build & share a stack](https://dealatlas.github.io/awesome-new-year/#stack) · [Savings calculator](https://dealatlas.github.io/awesome-new-year/#calculator) · [Under $10](https://dealatlas.github.io/awesome-new-year/#type=under10) · [Lifetime](https://dealatlas.github.io/awesome-new-year/#type=lifetime) · [Student deals](#github-student-deals) · [No card required](https://dealatlas.github.io/awesome-new-year/#type=nocard) · [Community votes](https://dealatlas.github.io/awesome-new-year/#votes) · [Trending deals](https://dealatlas.github.io/awesome-new-year/#trending) · [Compare deals](https://dealatlas.github.io/awesome-new-year/#compare) · [Saved deals](https://dealatlas.github.io/awesome-new-year/#type=saved) · [Under $25 upfront](https://dealatlas.github.io/awesome-new-year/#type=cheap) · [One-time purchases](https://dealatlas.github.io/awesome-new-year/#type=once) · [Ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon) · [Cloud & GPU credits](#ongoing-cloud-credits) · [Archive](#expired-offers)
 
 ### Editor’s picks
 
@@ -182,6 +182,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [Eventide](deals/eventide
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
+| [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Direct web checkout | Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
 | [MacCleaner Pro](https://nektony.com/mac-cleaner-pro/buy) · Mac cleanup tools | **US$29.95 for the first year**, down from US$39.95 | Annual plan for 1 Mac. Local prices vary. Auto-renews unless cancelled. Renewal price unspecified. | Jan 4 | Listed Dec 31, 2026 |
 | [Rox Appointment Booking](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · scheduling and deposits | **Up to 57% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
 | [PopupKit](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WordPress popups | **Up to 35% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
@@ -201,7 +202,7 @@ Brand guides · [Acon Digital](deals/acon-digital/) · [Eventide](deals/eventide
 | [Slashtype](https://slashtype.co/deal/newyear) · text expander | **US$19 once**, down from US$39 | Code `NEWYEAR27` for a personal lifetime licence on up to five Macs or Windows PCs. No renewal. | Jan 31 | Listed Dec 31, 2026 |
 | [Grid Hound Pro](https://gridhound.app/pricing/) · MGRS land navigation planning | **US$21.17 once** (27% off), down from US$29 | Apple silicon Mac or 64-bit Windows. No account required. Code `NEWYEAR27`. | Jan 31 · ET | Listed Dec 28, 2026 |
 
-Brand guides · [AtlasAiDev](deals/atlasaidev/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Glowbridge](deals/glowbridge/) · [Grid Hound](deals/grid-hound/) · [MacCleaner Pro](deals/maccleaner-pro/) · [Slashtype](deals/slashtype/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [CopVPN](deals/copvpn/) · [Degird](deals/degird/) · [DEVONtechnologies](deals/devontechnologies/) · [FibAlgo](deals/fibalgo/) · [Fore Studio](deals/fore/) · [Glowbridge](deals/glowbridge/) · [Grid Hound](deals/grid-hound/) · [MacCleaner Pro](deals/maccleaner-pro/) · [Slashtype](deals/slashtype/) · [Start Page HQ](deals/start-page-hq/) · [t0ggles](deals/t0ggles/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -275,14 +276,6 @@ Brand guides · [Logitech](deals/logitech/)
 | [Borderlands4](https://store.epicgames.com/sales-and-specials/holiday-sale?lang=en-US) | **$23.09 once, down from $69.99** | US PC store. 67% off the base game. Regional prices vary. | Jan 7 · 10:59 ET | Listed Dec 24, 2026 |
 
 Brand guides · [Epic Games](deals/epic-games/) · [GOG](deals/gog/) · [PlayStation](deals/playstation/) · [Steam](deals/steam/)
-
-## Upcoming
-
-| Product | Announced offer | Deal window | Source check |
-| --- | --- | --- | --- |
-| [CopVPN](https://copvpn.com/new-year/) | Advertised **up to 88% off** with the largest headline discount on a five-year commitment. Longer plans include bonus time with direct web checkout. | Jan 1 · 05:00 UTC to Jan 8 · 07:59 UTC | Listed Dec 23, 2026 |
-
-Brand guides · [CopVPN](deals/copvpn/)
 
 ## Ongoing cloud credits
 
