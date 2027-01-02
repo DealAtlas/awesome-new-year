@@ -2,17 +2,9 @@
 
 Compare single-style and family prices across the winter font sale. Each typeface has its own deadline.
 
-> **Seasonal**
+> **Seasonal · Archived**
 
 ## Compare the offers
-
-### [TT Espina](https://typetype.org/fonts/tt-espina/) · 7-style font family
-
-**Ends Jan 1** · Listed Dec 24, 2026
-
-**From $19.25 per style**
-
-Family from $54.45. Match licence use and duration when comparing quotes.
 
 ### [TT Fors](https://typetype.org/fonts/tt-fors/) · 50-style font family
 
@@ -77,6 +69,14 @@ Family from $209.30. Match licence use and duration when comparing quotes.
 **From $23.40 per style**
 
 Family from $209.40. Match licence use and duration when comparing quotes.
+
+### [TT Espina](https://typetype.org/fonts/tt-espina/) · 7-style font family
+
+**Ended Jan 1** · Listed Dec 24, 2026
+
+**From $19.25 per style**
+
+Family from $54.45. Match licence use and duration when comparing quotes.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

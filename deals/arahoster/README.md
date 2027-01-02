@@ -2,13 +2,13 @@
 
 Different holiday rates apply to shared hosting, virtual machines and WHMCS add-ons.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Compare the offers
 
 ### [Arahoster WHMCS tools](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · AraTheme and eligible modules
 
-**Ends Jan 1** · Listed Dec 24, 2026
+**Ended Jan 1** · Listed Dec 24, 2026
 
 **50% off**
 
@@ -16,7 +16,7 @@ Use `XMAS50` for eligible themes or modules. First year on annual billing. Regul
 
 ### [Arahoster VPS](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux or Windows
 
-**Ends Jan 1** · Listed Dec 24, 2026
+**Ended Jan 1** · Listed Dec 24, 2026
 
 **20% off**
 
@@ -24,7 +24,7 @@ Use `XMAS20` on selected plans. First year on annual billing. Regular renewal.
 
 ### [Arahoster hosting](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux, Windows, cPanel or WordPress
 
-**Ends Jan 1** · Listed Dec 24, 2026
+**Ended Jan 1** · Listed Dec 24, 2026
 
 **40–60% off**
 
@@ -32,7 +32,7 @@ Select a qualifying hosting plan. First year on annual billing. Regular renewal.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Choose yearly billing. Match the code to the product and verify the first invoice against the same plan at renewal.
 

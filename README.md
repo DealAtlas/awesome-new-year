@@ -4,7 +4,7 @@
 
 Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your product sale to reach developers, creators and small teams.
 
-[![306 listings](https://img.shields.io/badge/listings-306-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![122 seasonal](https://img.shields.io/badge/seasonal-122-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
+[![301 listings](https://img.shields.io/badge/listings-301-2546ed?style=flat-square)](https://dealatlas.github.io/awesome-new-year/) [![117 seasonal](https://img.shields.io/badge/seasonal-117-2546ed?style=flat-square)](#browse-by-category) [![184 ongoing](https://img.shields.io/badge/ongoing-184-6045be?style=flat-square)](#browse-by-category) [![221 brands](https://img.shields.io/badge/brands-221-147357?style=flat-square)](deals/) [![24 categories](https://img.shields.io/badge/categories-24-101d44?style=flat-square)](#browse-by-category) [![2027.01.01 latest check](https://img.shields.io/badge/latest%20check-2027.01.01-495872?style=flat-square)](CONTRIBUTING.md#review-policy)
 
 **[Search all deals](https://dealatlas.github.io/awesome-new-year/)** · **[Brands A–Z](deals/)** · [Submit or fix a deal](https://github.com/DealAtlas/awesome-new-year/issues/new?template=deal.yml) · [Seller sharing kits](https://dealatlas.github.io/awesome-new-year/share/) · [Subscribe via RSS](https://dealatlas.github.io/awesome-new-year/feed.xml)
 
@@ -16,9 +16,9 @@ Compare New Year 2027 deals on software, AI tools and cloud hosting. Submit your
 
 | Build & deploy | Create & work |
 | --- | --- |
-| 🤖 [AI and automation (7)](#ai-and-automation) | 🎨 [Design and video (15)](#design-and-video) |
-| 🛠️ [Developer tools (22)](#developer-tools) | 🎧 [Audio and music (10)](#audio-and-music) |
-| ☁️ [Hosting and domains (16)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
+| 🤖 [AI and automation (7)](#ai-and-automation) | 🎨 [Design and video (14)](#design-and-video) |
+| 🛠️ [Developer tools (21)](#developer-tools) | 🎧 [Audio and music (9)](#audio-and-music) |
+| ☁️ [Hosting and domains (14)](#hosting-and-domains) | 📋 [Business and productivity (19)](#business-and-productivity) |
 | 🔒 [Security and storage (1)](#security-and-storage) | 📚 [Learning (2)](#learning) |
 | ⌨️ [Hardware (1)](#hardware) | 📈 [Marketing and sales (6)](#marketing-and-sales) |
 |  | 🎮 [Gaming (23)](#gaming) |
@@ -59,7 +59,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 
 ### Ending soon
 
-[Arahoster WHMCS tools](deals/arahoster/) (Jan 1) · [Arahoster VPS](deals/arahoster/) (Jan 1) · [TT Espina](deals/typetype/) (Jan 1) · [Plugin Boutique Holiday Sale](deals/plugin-boutique/) (Jan 1) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
+[image2ai](deals/image2ai/) (Jan 2 · 11:59 p.m. ET) · [GOG Winter Sale](deals/gog/) (Jan 3 · 08:59 CET) · [QloudHost dedicated servers](deals/qloudhost/) (Jan 3 · Amsterdam time) · [QloudHost VPS](deals/qloudhost/) (Jan 3 · Amsterdam time) · [All offers ending in 72 hours](https://dealatlas.github.io/awesome-new-year/#type=soon)
 
 **How we check deals** · Listed means we reviewed the published terms. Checkout checked means we confirmed the discounted total before payment. Prices are USD unless marked otherwise. December dates are in 2026 and January dates in 2027. [Review standards and corrections](EDITORIAL.md).
 
@@ -83,7 +83,6 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MC
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Arahoster WHMCS tools](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · AraTheme and eligible modules | **50% off** | Use `XMAS50` for eligible themes or modules. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
 | [RT Mega Menu](https://shapekode.com/shapekode-holiday-new-year-sale/) · WordPress navigation | **Up to 85% off** | Sale price on eligible plans. | Jan 5 | Listed Dec 23, 2026 |
 | [ShopEngine Pro](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · WooCommerce page builder | **Up to 35% off** | Auto-applied. Also available in the Wpmet bundle. | Jan 5 | Listed Dec 23, 2026 |
 | [Proof developer tools](https://www.proof.sh/blog/proof-holiday-sale-2026) · FileMaker development utilities | **20% off** paid tools | `PROOFHOLIDAY26`. New customers. Claris FileMaker licences are excluded. | Jan 5 | Listed Dec 23, 2026 |
@@ -106,7 +105,7 @@ Brand guides · [Degird](deals/degird/) · [GetGenie AI](deals/getgenie/) · [MC
 | [E-ICEBLUE Spire](https://www.e-iceblue.com/christmas-sale.html) · document SDKs | **10% off** eligible SDKs and bundles | `GIFT10`. Buy directly from E-ICEBLUE. | Jan 15 | Listed Dec 23, 2026 |
 | [ThemeAtelier](https://themeatelier.net/deals/) · WordPress plugins for chat, events and dark mode | **From US$27.30/year** | Automatic. Up to 50% off yearly or 70% off lifetime. Unlimited-site bundle US$299.70 once or US$199.50/year. Annual plans renew at regular prices. | Jan 15 · 23:59 UTC | Listed Dec 28, 2026 |
 
-Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Swiper Studio](deals/swiper-studio/) · [ThemeAtelier](deals/themeatelier/) · [Themewinter](deals/themewinter/) · [UI Initiative](deals/ui-initiative/) · [Wpmet](deals/wpmet/)
+Brand guides · [AtlasAiDev](deals/atlasaidev/) · [E-ICEBLUE](deals/e-iceblue/) · [Fore Studio](deals/fore/) · [Proof](deals/proof/) · [Shapekode](deals/shapekode/) · [Swiper Studio](deals/swiper-studio/) · [ThemeAtelier](deals/themeatelier/) · [Themewinter](deals/themewinter/) · [UI Initiative](deals/ui-initiative/) · [Wpmet](deals/wpmet/)
 
 [Back to categories](#browse-by-category)
 
@@ -114,8 +113,6 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Arahoster VPS](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux or Windows | **20% off** | Use `XMAS20` on selected plans. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
-| [Arahoster hosting](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux, Windows, cPanel or WordPress | **40–60% off** | Select a qualifying hosting plan. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
 | [QloudHost dedicated servers](https://qloudhost.com/holiday-hosting-sale) · bare metal | **10% off** the first term | `HOLIDAY26`. Monthly through annual billing where offered. Regular-price renewal. | Jan 3 · Amsterdam time | Listed Dec 23, 2026 |
 | [QloudHost VPS](https://qloudhost.com/holiday-hosting-sale) · annual or two-year VPS | **10% off** the first term, plus two bonus months on the two-year plan | `CHEERS10`. Renews at the regular price for the billing cycle. | Jan 3 · Amsterdam time | Listed Dec 23, 2026 |
 | [VividVPS Linux VPS 1024](https://vividvps.com/holiday-deals/) · 2 vCPU, 1 GB RAM and 50 GB SSD | **$95.19 upfront for one year** | 15% off the advertised annual option. Automatic discount. Check renewal in cart. [Sale dates](https://vividvps.com/whats-new/). | Jan 3 | Listed Dec 24, 2026 |
@@ -131,7 +128,7 @@ Brand guides · [Arahoster](deals/arahoster/) · [AtlasAiDev](deals/atlasaidev/)
 | [Host4Biz hosting](https://host4.biz/en/promo/winter) · web or WordPress hosting | **50% off** | `XMAS2026-HOST` for 24 or 36 months. New orders only. First term at the discounted rate, then regular pricing. | Jan 14 · Warsaw time | Listed Dec 24, 2026 |
 | [Truobox VPS Pro M](https://www.truobox.com/en/new-year/) · 8 GB VPS with daily backups | **$83.40 upfront for 12 months** | Select annual billing on the offer page. The same annual price applies at renewal. | Jan 18 | Listed Dec 23, 2026 |
 
-Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [Arahoster](deals/arahoster/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/)
+Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-hosting/) · [DomainMarket](deals/domainmarket/) · [Host4Biz](deals/host4biz/) · [Ottomatic](deals/ottomatic/) · [OwnWebServers](deals/ownwebservers/) · [QloudHost](deals/qloudhost/) · [RackVector](deals/rackvector/) · [Truobox](deals/truobox/) · [VividVPS](deals/vividvps/)
 
 [Back to categories](#browse-by-category)
 
@@ -139,7 +136,6 @@ Brand guides · [Adapt Cloud](deals/adapt-cloud/) · [ALTN Hosting](deals/altn-h
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [TT Espina](https://typetype.org/fonts/tt-espina/) · 7-style font family | **From $19.25 per style** | Family from $54.45. Match licence use and duration when comparing quotes. | Jan 1 | Listed Dec 24, 2026 |
 | [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale) · AI image generator and photo editor | **$190.80 for one year** of Pro, down from $226.80, before tax | Auto-applied. Renews at $190.80. Max is $334.80, down from $418.80. Monthly plans and credit packs are not included. | Jan 2 · 11:59 p.m. ET | Listed Dec 24, 2026 |
 | [DxO holiday sale](https://www.dxo.com/en/news/introducing-holiday-season) · photo editing software and upgrades | **Up to 50% off** | Automatic, bundles excluded. Eligible new or free Canva users can claim three months of Canva Pro within three days of a qualifying purchase. No bonus on gift cards. | Jan 3 | Listed Dec 24, 2026 |
 | [PaneFlow](https://paneflow.com/blog/christmas-new-year-sale-2027) · presentations and interactive slides | **$48 once** for Solo Lifetime, down from $96 | Auto-applied. Solo subscriptions also drop to $4/mo or $24/year, with the discount retained while subscribed. | Jan 8 | Listed Dec 23, 2026 |
@@ -163,7 +159,6 @@ Brand guides · [Crisp Video](deals/crisp/) · [Degird](deals/degird/) · [DxO](
 
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
-| [Plugin Boutique Holiday Sale](https://www.pluginboutique.com/deals/24933) · selected effects and instruments | **Up to 94% off** | Use the retailer listing to check the title, format and any expansion requirements. | Jan 1 | Listed Dec 24, 2026 |
 | [Acon Digital](https://www.pluginboutique.com/manufacturers/106-Acon-Digital?shortcut=deals&sort=popularity) · audio editing and repair | **31% off** Restoration Suite 3 and **36% off** Mix & Mastering Suite | Prices shown by Plugin Boutique. See the [retailer's sale notes](https://www.pluginboutique.com/articles/2098-The-Best-Music-Software-Deals-This-Week-Live-List-). | Jan 4 | Listed Dec 23, 2026 |
 | [IK Multimedia Total VI Max 2](https://www.pluginboutique.com/product/81-Bundles/97-Various-Category/16798-TOTAL-VI-MAX-2) · virtual instruments | **96% off** the bundle | Sold by Plugin Boutique. Includes SampleTank, MODO Bass, and MODO Drum. See the [sale dates](https://www.pluginboutique.com/articles/2098-The-Best-Music-Software-Deals-This-Week-Live-List-). | Jan 4 | Listed Dec 23, 2026 |
 | [Melody Sauce 3](https://www.pluginboutique.com/deals/24954) · melody and chord generation | **Up to 25% off** | Plugin Boutique holiday pricing. | Jan 4 | Listed Dec 23, 2026 |
@@ -174,7 +169,7 @@ Brand guides · [Crisp Video](deals/crisp/) · [Degird](deals/degird/) · [DxO](
 | [Tokyo Dawn Labs](https://www.pluginboutique.com/deals/24929) · mixing and mastering plugins | **Up to 70% off** | Plugin Boutique sale. The retailer advertises selected plugins from £8 or $9, depending on storefront. | Jan 8 | Listed Dec 23, 2026 |
 | [FreqTube FT1-EMU](https://www.pluginboutique.com/deals/25086) · tube emulation plugin | **$49.50 or £43** | 50% off at Plugin Boutique. Check local pricing and supported plugin formats. | Jan 25 | Listed Dec 24, 2026 |
 
-Brand guides · [Acon Digital](deals/acon-digital/) · [Eventide](deals/eventide/) · [Fore Studio](deals/fore/) · [FreqTube](deals/freqtube/) · [IK Multimedia](deals/ik-multimedia/) · [McDSP](deals/mcdsp/) · [Melody Sauce](deals/melody-sauce/) · [Plugin Boutique](deals/plugin-boutique/) · [Soundtoys](deals/soundtoys/) · [Tokyo Dawn Labs](deals/tokyo-dawn-labs/)
+Brand guides · [Acon Digital](deals/acon-digital/) · [Eventide](deals/eventide/) · [Fore Studio](deals/fore/) · [FreqTube](deals/freqtube/) · [IK Multimedia](deals/ik-multimedia/) · [McDSP](deals/mcdsp/) · [Melody Sauce](deals/melody-sauce/) · [Soundtoys](deals/soundtoys/) · [Tokyo Dawn Labs](deals/tokyo-dawn-labs/)
 
 [Back to categories](#browse-by-category)
 
@@ -610,6 +605,11 @@ The 2027 edition is the first in this series. No repository-wide licence has bee
 
 | Product | Previous offer | Terms | Ended | Source check |
 | --- | --- | --- | --- | --- |
+| [Arahoster WHMCS tools](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · AraTheme and eligible modules | **50% off** | Use `XMAS50` for eligible themes or modules. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
+| [Arahoster VPS](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux or Windows | **20% off** | Use `XMAS20` on selected plans. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
+| [Arahoster hosting](https://me.arahoster.com/announcements/38/holiday-offers-are-live-up-to-60-off-hosting-until-1-january.html) · Linux, Windows, cPanel or WordPress | **40–60% off** | Select a qualifying hosting plan. First year on annual billing. Regular renewal. | Jan 1 | Listed Dec 24, 2026 |
+| [TT Espina](https://typetype.org/fonts/tt-espina/) · 7-style font family | **From $19.25 per style** | Family from $54.45. Match licence use and duration when comparing quotes. | Jan 1 | Listed Dec 24, 2026 |
+| [Plugin Boutique Holiday Sale](https://www.pluginboutique.com/deals/24933) · selected effects and instruments | **Up to 94% off** | Use the retailer listing to check the title, format and any expansion requirements. | Jan 1 | Listed Dec 24, 2026 |
 | [Learners Ink](https://www.learnersink.com/blog/holidays15-live-online-training-lvc-discount-2026) · live instructor-led online training | **15% off tuition** | Apply `HOLIDAYS15` for a live online course in a supported currency. Check the class time zone. | Dec 31 · 11:59 p.m. PT | Listed Dec 24, 2026 |
 | [serverserv n8n](https://serverserv.com/new-year-hosting-deals) · self-hosted workflow automation | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |
 | [serverserv OpenClaw](https://serverserv.com/new-year-hosting-deals) · personal AI agent hosting | **$1 first month** | Then $13.39/mo. New customers on monthly billing. One introductory service per customer, applied automatically. | Dec 31 | Listed Dec 24, 2026 |

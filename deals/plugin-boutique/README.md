@@ -2,13 +2,13 @@
 
 A seasonal selection of music software and expansion packs from the retailer.
 
-> **Seasonal**
+> **Archived · The advertised window has closed. Prices below are historical.**
 
 ## Offer details
 
 ### [Plugin Boutique Holiday Sale](https://www.pluginboutique.com/deals/24933) · selected effects and instruments
 
-**Ends Jan 1** · Listed Dec 24, 2026
+**Ended Jan 1** · Listed Dec 24, 2026
 
 **Up to 94% off**
 
@@ -16,7 +16,7 @@ Use the retailer listing to check the title, format and any expansion requiremen
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
-## How to redeem
+## How the offer worked
 
 Choose an individual product from the campaign and check the local storefront total.
 

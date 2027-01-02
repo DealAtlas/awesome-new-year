@@ -18,7 +18,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [Anthropic](anthropic/) | Claude Free | Free tier |
 | [Appfigures](appfigures/) | Appfigures Student | Student benefit |
 | [Appwrite](appwrite/) | Appwrite Student | Student benefit |
-| [Arahoster](arahoster/) | Arahoster WHMCS tools, Arahoster VPS, Arahoster hosting | Seasonal |
+| [Arahoster](arahoster/) | Arahoster WHMCS tools, Arahoster VPS, Arahoster hosting | Archived |
 | [Arduino](arduino/) | Arduino Student | Student benefit |
 | [Asana](asana/) | Asana Personal | Free tier |
 | [ASO Atlas](aso-atlas/) | ASO Atlas | Seasonal |
@@ -155,7 +155,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [PaneFlow](paneflow/) | PaneFlow | Seasonal |
 | [pCloud](pcloud/) | pCloud Family 2 TB, pCloud Family 5 TB, pCloud Family 10 TB, pCloud Family 3-in-1 | Archived |
 | [PlayStation](playstation/) | EA Sports FC 27 Standard | Seasonal |
-| [Plugin Boutique](plugin-boutique/) | Plugin Boutique Holiday Sale | Seasonal |
+| [Plugin Boutique](plugin-boutique/) | Plugin Boutique Holiday Sale | Archived |
 | [POEditor](poeditor/) | POEditor Student | Student benefit |
 | [pointblank](pointblank/) | pointblank Basic Audio Programming | Seasonal |
 | [Polypane](polypane/) | Polypane Student | Student benefit |
@@ -208,7 +208,7 @@ Browse 221 brand guides. Each guide lists prices, eligibility, sources and what 
 | [TunnelBear](tunnelbear/) | TunnelBear Free | Free tier |
 | [Turso](turso/) | Turso Free | Free tier |
 | [Tuta](tuta/) | Tuta Free | Free tier |
-| [TypeType](typetype/) | TT Espina, TT Fors, TT Carvist, TT Odellia, TT Ricordi Greto, TT Trailers, TT Paplane, TT Regins, TT Livret | Seasonal |
+| [TypeType](typetype/) | TT Fors, TT Carvist, TT Odellia, TT Ricordi Greto, TT Trailers, TT Paplane, TT Regins, TT Livret, TT Espina | Seasonal · Archived |
 | [UI Initiative](ui-initiative/) | UI Initiative | Seasonal |
 | [Upstash](upstash/) | Upstash Redis Free | Free tier |
 | [UptimeRobot](uptimerobot/) | UptimeRobot Free | Free tier |
