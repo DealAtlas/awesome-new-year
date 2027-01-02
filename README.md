@@ -68,6 +68,7 @@ Selected for clear pricing and practical use cases. Follow the product links for
 | Product | Deal | Terms and redemption | Ends | Source check |
 | --- | --- | --- | --- | --- |
 | [GetGenie AI](https://wpmet.com/best-wordpress-new-year-deals-and-discount/) · SEO research and writing for WordPress | **Up to 50% off** | Automatic on eligible tiers. Check the licence period and renewal rate before paying. | Jan 5 | Listed Dec 24, 2026 |
+| [BuildItOmi](https://builditomi.com/sale) · one plan for four AI products: Omi CLI (an AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp | **$20** for a year of Plus, paid once. Regular price $200 a year; $20 was also the lowest price of the last 30 days | Applied at checkout, no code. Nothing renews. Includes $400 of Arka API usage, once per account, valid for 90 days. | Jan 6 | Listed Jan 2, 2027 |
 | [Cliedesk Pro](https://degird.com/blog/degird-new-year-deals-2027) · AI customer support | **60% off** Pro | `NEWYEAR60` at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Replyzoo Pro](https://degird.com/blog/degird-new-year-deals-2027) · Facebook message automation | **60% off** Pro | `NEWYEAR60` at checkout. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
 | [Revoye](https://degird.com/blog/degird-new-year-deals-2027) · model API and desktop app | **60% off** paid plans | `NEWYEAR60`. Select a cloud or desktop plan before applying the code. | Jan 10 · 11:59 p.m. PT | Listed Dec 23, 2026 |
