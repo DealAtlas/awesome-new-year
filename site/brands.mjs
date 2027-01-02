@@ -700,4 +700,11 @@ for (const [slug,name,products,category,tip,related] of [
   brands.push({slug,name,products,category,tip,related,compact:true})
 }
 
+brand('builditomi','BuildItOmi','BuildItOmi',
+      'One plan for Omi CLI, Omi Work, Omi Done and Omi TeamUp.',
+      'Open the sale page, choose a plan and pay once. No code is needed.',
+      'What comes with a year of Plus?',
+      'All four products and $400 of Arka API usage, once per account, valid for 90 days.',
+      'Nothing renews. Each payment is made once.', 'image2ai')
+  
 brands.sort((a,b) => a.name.localeCompare(b.name, 'en'))
