@@ -8,11 +8,11 @@ Run AI models locally and work with code on a Mac.
 
 ### [Outlier Pro](https://outlier.host/pricing/) · local AI and coding agent
 
-**Ends Jan 31 · ET** · Listed Dec 28, 2026
+**Ends Jan 31 · ET** · Listed Dec 30, 2026
 
-**US$28.47 once** (27% off), down from US$39
+**Only $16.99 until January 31. Then $39.**
 
-Coding agent on Apple silicon Macs. Windows runs Nano and Lite only. Code `NEWYEAR27`.
+Coding agent on Apple silicon Macs. Windows runs Nano and Lite only.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 

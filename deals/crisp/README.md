@@ -8,11 +8,11 @@ Restore noisy video and upscale footage locally.
 
 ### [Crisp Pro](https://crispvideo.app/pricing/) · offline video restoration and upscaling
 
-**Ends Jan 31 · ET** · Listed Dec 28, 2026
+**Ends Jan 31 · ET** · Listed Dec 30, 2026
 
-**US$13.87 once** (27% off), down from US$19
+**Only $9.99 until January 31. Then $29.99.**
 
-Mac and Windows. Up to three computers. Includes 1.x updates. Code `NEWYEAR27`.
+Mac and Windows. Up to three computers. Includes 1.x updates.
 
 Prices are in USD unless marked otherwise. December dates refer to 2026 and January dates to 2027.
 
